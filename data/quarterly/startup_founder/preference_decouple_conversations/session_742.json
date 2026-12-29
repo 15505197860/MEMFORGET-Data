@@ -1,0 +1,52 @@
+{
+  "session_id": 742,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-14",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Py qt",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "PyQt is a set of Python bindings for the Qt application framework and runs on all platforms supported by Qt including Windows, OS X, Linux, iOS, and Android. PyQt has a wide range of classes that can be used to build GUI applications, network applications, multimedia applications, and more. It provides an integration with Qt Designer which helps to quickly build user interfaces in a WYSIWYG (What You See Is What You Get) way. PyQt is often used in the development of both desktop and mobile applications.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "How put 2 element in one row",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To put two elements side by side in one row, you can use a layout manager like QHBoxLayout in PyQt. Here's an example code snippet that shows how to create a QHBoxLayout and add two widgets (a QLabel and a QComboBox) to it side by side:\n\n```python\nimport sys\nfrom PyQt5.QtWidgets import QApplication, QWidget, QHBoxLayout, QLabel, QComboBox\n\napp = QApplication(sys.argv)\n\n# Create a QWidget to hold the QHBoxLayout\nwidget = QWidget()\n\n# Create a QHBoxLayout\nlayout = QHBoxLayout(widget)\n\n# Create a QLabel and add it to the layout\nlabel = QLabel('Label')\nlayout.addWidget(label)\n\n# Create a QComboBox and add it to the layout\ncombo_box = QComboBox()\nlayout.addWidget(combo_box)\n\n# Show the widget\nwidget.show()\n\nsys.exit(app.exec_())\n```\n\nIn this example, the QVBoxLayout is added to a QWidget that is then shown on the screen. The QHBoxLayout is created, and then two widgets (a QLabel and a QComboBox) are created and added to the layout. The QHBoxLayout arranges these two widgets side by side.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1667,
+  "source_bundle": "no_memory"
+}

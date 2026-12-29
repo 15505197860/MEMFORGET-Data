@@ -1,0 +1,39 @@
+{
+  "session_id": 1290,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-01",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Можешь сделать рефакторинг кода jinja {%- if parametr_enter=='homeworks'%}\n    {% from \"components/my_homework.html\" import my_homework with context %}\n{%- elif parametr_enter=='my_board' %}\n    {% from \"components/board_add.html\" import board_add with context %}\n{%- elif parametr_enter=='tasks_worksheet' %}\n    {% from \"components/query_of_tasks.html\" import query_of_tasks with context %}\n{%- elif parametr_enter=='my_friends' %}\n    {% from \"components/classmates.html\" import classmates with context %}\n{%- elif parametr_enter=='profile_info' %}\n    {% from \"components/profile_information.html\" import profile_information with context %}\n{%- elif parametr_enter=='calendar' %}\n    {% from \"components/student_calendar.html\" import student_calendar with context %}\n{%- elif parametr_enter=='uved' %}\n    {% from \"components/uved_studient.html\" import uved_studient with context %}\n{%- elif parametr_enter=='my_files' %}\n    {% from \"components/my_files.html\" import my_files with context %}\n{%- endif %}",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "{%- set component = {\n    'homeworks': 'my_homework',\n    'my_board': 'board_add',\n    'tasks_worksheet': 'query_of_tasks',\n    'my_friends': 'classmates',\n    'profile_info': 'profile_information',\n    'calendar': 'student_calendar',\n    'uved': 'uved_studient',\n    'my_files': 'my_files'\n}[parametr_enter] %}\n\n{% from \"components/\" + component + \".html\" import component with context %}",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1290
+}

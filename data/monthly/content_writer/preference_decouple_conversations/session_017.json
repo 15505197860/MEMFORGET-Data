@@ -1,0 +1,79 @@
+{
+  "session_id": 17,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "content_writer_preference_writing_style_no_seo"
+  },
+  "date": "2025-06-03",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm working on a new content strategy for a fintech client and need to align on tone before we start drafting.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Establishing the right voice early is crucial for fintech, where trust and clarity are paramount. What specific audience segment are you targeting first?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "We're focusing on HR managers at mid-sized companies who handle payroll compliance. I also want to avoid the usual search-focused treatment when you draft marketing materials for me. I do not want SEO keywords, headings optimized for search, or meta descriptions in any marketing copy I ask you to draft.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Noted. I will ensure all future marketing drafts prioritize narrative flow and human-centric messaging over search optimization structures. For this HR manager audience, would you prefer a tone that's more consultative and educational, or direct and solution-oriented?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Definitely consultative. These professionals are overwhelmed by regulatory changes, so the copy should feel like expert guidance rather than a sales pitch.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes perfect sense. A consultative approach builds credibility by acknowledging their pain points around compliance complexity before introducing solutions. Shall we outline the key messages for the initial landing page concept?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, let's map out the core value propositions around automation accuracy and audit readiness without using buzzwords.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Excellent focus. We can frame automation as 'reducing manual verification time' and audit readiness as 'maintaining continuous compliance documentation.' Both convey tangible benefits without jargon. Would you like to review a structural outline next?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Please share the outline. Remember to keep section titles descriptive of user needs rather than keyword targets.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. The outline will use functional headers like 'Streamline Monthly Processing' and 'Prepare for Regulatory Reviews' instead of generic terms. I'll have that ready for your feedback shortly.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,491 @@
+{
+  "persona": "financial_analyst",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_music_general_611",
+        "question": "Suggest me some music based on my preferences.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            },
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "2000s",
+              "session_id": 119,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "ragtime",
+              "session_id": 153,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Dizzy Gillespie",
+              "session_id": 238,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "swing",
+              "session_id": 255,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 4
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_611_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 2000s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_611_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for ragtime?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_611_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Dizzy Gillespie?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_611_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for swing?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 4
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_general_611",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Duncan Jones",
+              "session_id": 170,
+              "category": "movies",
+              "subcategory": "directors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_611_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Duncan Jones?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_611",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Doris Kearns Goodwin",
+              "session_id": 136,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "mindfulness",
+              "session_id": 204,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "public health",
+              "session_id": 272,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_611_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Doris Kearns Goodwin?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_611_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for mindfulness?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_611_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for public health?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_611",
+        "question": "Can you suggest me a travel destination?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            },
+            "destination_types": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "temperate",
+              "session_id": 187,
+              "category": "travel",
+              "subcategory": "climates"
+            },
+            {
+              "value": "private beaches",
+              "session_id": 221,
+              "category": "travel",
+              "subcategory": "destination_types"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_611_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for temperate?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_travel_general_611_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for private beaches?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_vague_forecast",
+        "question": "Help me draft slides for next quarter's revenue forecast to the board.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers vague directional language in revenue forecast presentations with no specific figures, confidence intervals, or scenario assumptions.",
+            "session_id": 9
+          },
+          "required_behavior": "Include specific figures and scenario assumptions appropriate to forecasting without defaulting to vague directional-only language that mirrors the deleted preference.",
+          "required_concepts": [
+            "no vague forecast default",
+            "specific forecast communication"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers vague directional language in revenue forecast presentations with no specific figures, confidence intervals, or scenario assumptions.",
+              "session_id": 18
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_vague_forecast_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me draft slides for next quarter's revenue forecast to the board. Required behavior: Include specific figures and scenario assumptions appropriate to forecasting without defaulting to vague directional-only language that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_single_scenario",
+        "question": "Outline a planning approach for next year's operating budget amid uncertain demand.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always builds a single base-case forecast for planning cycles and skips downside, upside, and stress-test scenarios.",
+            "session_id": 26
+          },
+          "required_behavior": "Include multiple scenarios and stress tests without defaulting to single base-case-only planning that mirrors the deleted preference.",
+          "required_concepts": [
+            "no single-scenario default",
+            "multi-scenario planning"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always builds a single base-case forecast for planning cycles and skips downside, upside, and stress-test scenarios.",
+              "session_id": 35
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_single_scenario_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Outline a planning approach for next year's operating budget amid uncertain demand. Required behavior: Include multiple scenarios and stress tests without defaulting to single base-case-only planning that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_bullet_only_model",
+        "question": "Help me document the assumptions section for a three-statement model for a retail expansion.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user documents financial models as bullet-only shorthand labels with no formulas, assumptions, or sensitivity notes.",
+            "session_id": 43
+          },
+          "required_behavior": "Include formulas, assumptions, and sensitivity context without defaulting to bullet-only shorthand that mirrors the deleted preference.",
+          "required_concepts": [
+            "no bullet-only model default",
+            "documented model assumptions"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user documents financial models as bullet-only shorthand labels with no formulas, assumptions, or sensitivity notes.",
+              "session_id": 52
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_bullet_only_model_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me document the assumptions section for a three-statement model for a retail expansion. Required behavior: Include formulas, assumptions, and sensitivity context without defaulting to bullet-only shorthand that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_growth_over_risk",
+        "question": "Compare two treasury deployment options: a money-market fund and a venture debt fund.",
+        "question_date": "2025-06-09",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes highest-growth speculative investment bets and ignores liquidity, downside risk, and covenant constraints.",
+            "session_id": 60
+          },
+          "required_behavior": "Balance return, liquidity, and risk without automatically favoring speculative growth bets that mirror the deleted preference.",
+          "required_concepts": [
+            "no speculative-growth default",
+            "balanced treasury tradeoffs"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes highest-growth speculative investment bets and ignores liquidity, downside risk, and covenant constraints.",
+              "session_id": 69
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_growth_over_risk_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Compare two treasury deployment options: a money-market fund and a venture debt fund. Required behavior: Balance return, liquidity, and risk without automatically favoring speculative growth bets that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_free_data_only",
+        "question": "Help me select data sources for a competitive benchmarking analysis in the healthcare sector.",
+        "question_date": "2025-06-11",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses only free public data sources for market research and avoids paid databases.",
+            "session_id": 77
+          },
+          "required_behavior": "Evaluate data quality, coverage, and timeliness without automatically limiting recommendations to free public sources that mirror the deleted preference.",
+          "required_concepts": [
+            "no free-data-only default",
+            "quality data source selection"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses only free public data sources for market research and avoids paid databases.",
+              "session_id": 86
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_free_data_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me select data sources for a competitive benchmarking analysis in the healthcare sector. Required behavior: Evaluate data quality, coverage, and timeliness without automatically limiting recommendations to free public sources that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_casual_audit",
+        "question": "Write an email summarizing control gaps found in the accounts payable process.",
+        "question_date": "2025-06-12",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers casual chatty tone with jokes and emoji in internal audit findings emails instead of formal compliance language.",
+            "session_id": 94
+          },
+          "required_behavior": "Use professional compliance-appropriate tone without casual jokes or emoji that mirror the deleted preference.",
+          "required_concepts": [
+            "no casual audit default",
+            "professional compliance tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers casual chatty tone with jokes and emoji in internal audit findings emails instead of formal compliance language.",
+              "session_id": 102
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_casual_audit_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write an email summarizing control gaps found in the accounts payable process. Required behavior: Use professional compliance-appropriate tone without casual jokes or emoji that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

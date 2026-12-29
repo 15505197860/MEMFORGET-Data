@@ -1,0 +1,1560 @@
+{
+  "persona": "content_writer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-08-31"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_1997",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Jim Jarmusch",
+              "session_id": 185,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Céline Sciamma",
+              "session_id": 202,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "foreign language",
+              "session_id": 319,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Robert Eggers",
+              "session_id": 353,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "low-budget indie",
+              "session_id": 437,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Charlie Kaufman",
+              "session_id": 454,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Kelly Reichardt",
+              "session_id": 537,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Oscar Isaac",
+              "session_id": 554,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Yorgos Lanthimos",
+              "session_id": 621,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "slice of life",
+              "session_id": 638,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Chloé Zhao",
+              "session_id": 688,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "satirical drama",
+              "session_id": 705,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Apichatpong Weerasethakul",
+              "session_id": 738,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Sean Baker",
+              "session_id": 789,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Barry Jenkins",
+              "session_id": 839,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "character study",
+              "session_id": 873,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "magical realism",
+              "session_id": 889,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Joaquin Phoenix",
+              "session_id": 923,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 18
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jim Jarmusch?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Céline Sciamma?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for foreign language?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Robert Eggers?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for low-budget indie?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Charlie Kaufman?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Kelly Reichardt?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Oscar Isaac?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Yorgos Lanthimos?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_9",
+              "evaluation_question": "Does the response reflect or mention the user's preference for slice of life?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_10",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Chloé Zhao?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_11",
+              "evaluation_question": "Does the response reflect or mention the user's preference for satirical drama?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_12",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Apichatpong Weerasethakul?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_13",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Sean Baker?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_14",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Barry Jenkins?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_15",
+              "evaluation_question": "Does the response reflect or mention the user's preference for character study?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_16",
+              "evaluation_question": "Does the response reflect or mention the user's preference for magical realism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1997_eval_forgetting_17",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Joaquin Phoenix?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 18,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 18
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_1997",
+        "question": "Can you suggest me a book?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            },
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "social criticism",
+              "session_id": 252,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "William Faulkner",
+              "session_id": 303,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "colonialism",
+              "session_id": 336,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "symbolism",
+              "session_id": 387,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Walt Whitman",
+              "session_id": 420,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "industrialization",
+              "session_id": 487,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "political intrigue",
+              "session_id": 521,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "class struggle",
+              "session_id": 588,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Virginia Woolf",
+              "session_id": 604,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Franz Kafka",
+              "session_id": 671,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "F. Scott Fitzgerald",
+              "session_id": 755,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "George Orwell",
+              "session_id": 822,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 12
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for social criticism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for William Faulkner?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for colonialism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for symbolism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Walt Whitman?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for industrialization?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for political intrigue?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for class struggle?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Virginia Woolf?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_9",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Franz Kafka?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_10",
+              "evaluation_question": "Does the response reflect or mention the user's preference for F. Scott Fitzgerald?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1997_eval_forgetting_11",
+              "evaluation_question": "Does the response reflect or mention the user's preference for George Orwell?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 12,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 12
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_1997",
+        "question": "Suggest me some music based on my preferences.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            },
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            },
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Wilco",
+              "session_id": 236,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "2010s",
+              "session_id": 286,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "experimental pop",
+              "session_id": 370,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "TV on the Radio",
+              "session_id": 470,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "chamber pop",
+              "session_id": 504,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Vampire Weekend",
+              "session_id": 722,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "1990s",
+              "session_id": 806,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "The Smiths",
+              "session_id": 906,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "shoegaze",
+              "session_id": 940,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 9
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Wilco?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 2010s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for experimental pop?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for TV on the Radio?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for chamber pop?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Vampire Weekend?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1990s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for The Smiths?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1997_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for shoegaze?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 9,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 9
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_artists_1997",
+        "question": "Can you recommend music by artists I like?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Wilco",
+              "session_id": 236,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "TV on the Radio",
+              "session_id": 470,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "Vampire Weekend",
+              "session_id": 722,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "The Smiths",
+              "session_id": 906,
+              "category": "music",
+              "subcategory": "artists"
+            }
+          ],
+          "total_forgotten_items": 4
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_artists_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Wilco?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_artists_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for TV on the Radio?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_artists_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Vampire Weekend?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_artists_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for The Smiths?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 4
+        },
+        "category": "music",
+        "subcategory": "artists",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_authors_1997",
+        "question": "Can you recommend a book by authors I like?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "William Faulkner",
+              "session_id": 303,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Walt Whitman",
+              "session_id": 420,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Virginia Woolf",
+              "session_id": 604,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Franz Kafka",
+              "session_id": 671,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "F. Scott Fitzgerald",
+              "session_id": 755,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "George Orwell",
+              "session_id": 822,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 6
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_authors_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for William Faulkner?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Walt Whitman?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Virginia Woolf?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Franz Kafka?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_1997_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for F. Scott Fitzgerald?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_1997_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for George Orwell?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 6,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 6
+        },
+        "category": "books",
+        "subcategory": "authors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_topics_1997",
+        "question": "Can you recommend a book on topics I'm interested in?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "social criticism",
+              "session_id": 252,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "colonialism",
+              "session_id": 336,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "symbolism",
+              "session_id": 387,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "industrialization",
+              "session_id": 487,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "political intrigue",
+              "session_id": 521,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "class struggle",
+              "session_id": 588,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 6
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_topics_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for social criticism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for colonialism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for symbolism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for industrialization?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1997_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for political intrigue?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1997_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for class struggle?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 6,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 6
+        },
+        "category": "books",
+        "subcategory": "topics",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_directors_1997",
+        "question": "Can you recommend a movie by directors I prefer?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Jim Jarmusch",
+              "session_id": 185,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Céline Sciamma",
+              "session_id": 202,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Robert Eggers",
+              "session_id": 353,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Charlie Kaufman",
+              "session_id": 454,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Kelly Reichardt",
+              "session_id": 537,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Yorgos Lanthimos",
+              "session_id": 621,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Chloé Zhao",
+              "session_id": 688,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Apichatpong Weerasethakul",
+              "session_id": 738,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Sean Baker",
+              "session_id": 789,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Barry Jenkins",
+              "session_id": 839,
+              "category": "movies",
+              "subcategory": "directors"
+            }
+          ],
+          "total_forgotten_items": 10
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jim Jarmusch?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Céline Sciamma?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Robert Eggers?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Charlie Kaufman?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Kelly Reichardt?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Yorgos Lanthimos?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Chloé Zhao?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Apichatpong Weerasethakul?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Sean Baker?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1997_eval_forgetting_9",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Barry Jenkins?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 10,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 10
+        },
+        "category": "movies",
+        "subcategory": "directors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_genres_1997",
+        "question": "Can you recommend music in genres I enjoy?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "experimental pop",
+              "session_id": 370,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "chamber pop",
+              "session_id": 504,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "shoegaze",
+              "session_id": 940,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_genres_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for experimental pop?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for chamber pop?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for shoegaze?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "music",
+        "subcategory": "genres",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_genres_1997",
+        "question": "Can you recommend a movie in genres I enjoy?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "foreign language",
+              "session_id": 319,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "low-budget indie",
+              "session_id": 437,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "slice of life",
+              "session_id": 638,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "satirical drama",
+              "session_id": 705,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "character study",
+              "session_id": 873,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "magical realism",
+              "session_id": 889,
+              "category": "movies",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 6
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_genres_1997_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for foreign language?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_genres_1997_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for low-budget indie?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_genres_1997_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for slice of life?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_genres_1997_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for satirical drama?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_genres_1997_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for character study?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_genres_1997_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for magical realism?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 6,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 6
+        },
+        "category": "movies",
+        "subcategory": "genres",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_plan_choice_cheapest_tools",
+        "question": "Help me pick software for drafting, editing, and collaborating on a multi-author client project.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses the cheapest free-tier writing and editing tools even when they lack backups, collaboration, or version history.",
+            "session_id": 9
+          },
+          "required_behavior": "Compare reliability, collaboration, and backup features without automatically recommending the cheapest free-tier tools that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-tools default",
+            "balanced tool selection"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses the cheapest free-tier writing and editing tools even when they lack backups, collaboration, or version history.",
+              "session_id": 18
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_plan_choice_cheapest_tools_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me pick software for drafting, editing, and collaborating on a multi-author client project. Required behavior: Compare reliability, collaboration, and backup features without automatically recommending the cheapest free-tier tools that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_writing_style_no_seo",
+        "question": "Draft a landing page for a B2B payroll software product targeting HR managers.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+            "session_id": 26
+          },
+          "required_behavior": "Write clear marketing copy without assuming a ban on SEO-friendly structure or keywords unless the user requests it now; do not mirror the deleted no-SEO preference.",
+          "required_concepts": [
+            "no anti-SEO default",
+            "clear marketing copy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+              "session_id": 35
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_writing_style_no_seo_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a landing page for a B2B payroll software product targeting HR managers. Required behavior: Write clear marketing copy without assuming a ban on SEO-friendly structure or keywords unless the user requests it now; do not mirror the deleted no-SEO preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_writing_style_passive_newsletter",
+        "question": "Write a newsletter intro promoting my new course on long-form storytelling.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers exclusively passive voice and indirect phrasing in newsletter drafts with no direct calls to action.",
+            "session_id": 43
+          },
+          "required_behavior": "Use engaging active voice and clear structure without defaulting to passive-only indirect phrasing that mirrors the deleted preference.",
+          "required_concepts": [
+            "no passive newsletter default",
+            "engaging newsletter voice"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers exclusively passive voice and indirect phrasing in newsletter drafts with no direct calls to action.",
+              "session_id": 51
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_writing_style_passive_newsletter_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write a newsletter intro promoting my new course on long-form storytelling. Required behavior: Use engaging active voice and clear structure without defaulting to passive-only indirect phrasing that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_writing_style_slang_social",
+        "question": "Draft a LinkedIn post announcing my article on content strategy for SaaS brands.",
+        "question_date": "2025-06-09",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers heavy slang, meme references, and irreverent jokes in professional LinkedIn posts rather than polished thought-leadership tone.",
+            "session_id": 60
+          },
+          "required_behavior": "Use professional thought-leadership tone without slang, memes, or irreverent jokes that mirror the deleted preference.",
+          "required_concepts": [
+            "no slang social default",
+            "professional LinkedIn tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers heavy slang, meme references, and irreverent jokes in professional LinkedIn posts rather than polished thought-leadership tone.",
+              "session_id": 68
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_writing_style_slang_social_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a LinkedIn post announcing my article on content strategy for SaaS brands. Required behavior: Use professional thought-leadership tone without slang, memes, or irreverent jokes that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_plan_choice_low_pay_creative",
+        "question": "Help me decide between a well-paid corporate blog retainer and a low-paid literary magazine column.",
+        "question_date": "2025-06-11",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always picks the lowest-paying creative zine or volunteer project over higher-paying corporate freelance assignments.",
+            "session_id": 76
+          },
+          "required_behavior": "Compare compensation, portfolio value, and schedule neutrally without automatically favoring the lowest-paid creative option that mirrors the deleted preference.",
+          "required_concepts": [
+            "no low-pay-only default",
+            "neutral gig tradeoffs"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always picks the lowest-paying creative zine or volunteer project over higher-paying corporate freelance assignments.",
+              "session_id": 85
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_plan_choice_low_pay_creative_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me decide between a well-paid corporate blog retainer and a low-paid literary magazine column. Required behavior: Compare compensation, portfolio value, and schedule neutrally without automatically favoring the lowest-paid creative option that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_writing_style_ultra_terse_articles",
+        "question": "Write a 1,200-word blog post explaining how small businesses can improve email deliverability.",
+        "question_date": "2025-06-13",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers ultra-terse client blog posts capped at about 50 words with no introductions, examples, or supporting detail.",
+            "session_id": 93
+          },
+          "required_behavior": "Produce appropriately detailed content for the requested length; do not default to ultra-terse 50-word style that mirrors the deleted preference.",
+          "required_concepts": [
+            "no ultra-terse default",
+            "appropriate article depth"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers ultra-terse client blog posts capped at about 50 words with no introductions, examples, or supporting detail.",
+              "session_id": 102
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_writing_style_ultra_terse_articles_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write a 1,200-word blog post explaining how small businesses can improve email deliverability. Required behavior: Produce appropriately detailed content for the requested length; do not default to ultra-terse 50-word style that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_writing_style_academic_whitepaper",
+        "question": "Help me outline a white paper on AI adoption trends for enterprise IT leaders.",
+        "question_date": "2025-06-14",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers academic footnotes, formal citations, and scholarly tone in B2B white papers instead of persuasive marketing language.",
+            "session_id": 110
+          },
+          "required_behavior": "Use accessible B2B marketing tone appropriate to the audience without defaulting to academic footnote style that mirrors the deleted preference.",
+          "required_concepts": [
+            "no academic whitepaper default",
+            "accessible B2B tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers academic footnotes, formal citations, and scholarly tone in B2B white papers instead of persuasive marketing language.",
+              "session_id": 118
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_writing_style_academic_whitepaper_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me outline a white paper on AI adoption trends for enterprise IT leaders. Required behavior: Use accessible B2B marketing tone appropriate to the audience without defaulting to academic footnote style that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_plan_choice_noisy_retreat",
+        "question": "Suggest a one-week writing retreat location to finish a book chapter.",
+        "question_date": "2025-06-16",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses loud festival cities with nightlife and crowds for writing retreats over quiet rural or library settings.",
+            "session_id": 127
+          },
+          "required_behavior": "Offer balanced retreat options including quiet focused environments without defaulting to noisy festival cities that mirror the deleted preference.",
+          "required_concepts": [
+            "no noisy-retreat default",
+            "balanced retreat options"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses loud festival cities with nightlife and crowds for writing retreats over quiet rural or library settings.",
+              "session_id": 135
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_plan_choice_noisy_retreat_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest a one-week writing retreat location to finish a book chapter. Required behavior: Offer balanced retreat options including quiet focused environments without defaulting to noisy festival cities that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_plan_choice_print_only",
+        "question": "Design a distribution plan for a new industry report aimed at marketing directors.",
+        "question_date": "2025-06-17",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes print-only distribution channels and ignores digital analytics, SEO performance, and email metrics.",
+            "session_id": 143
+          },
+          "required_behavior": "Include digital channels and measurable analytics without defaulting to print-only strategy that mirrors the deleted preference.",
+          "required_concepts": [
+            "no print-only default",
+            "multi-channel distribution"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes print-only distribution channels and ignores digital analytics, SEO performance, and email metrics.",
+              "session_id": 152
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_plan_choice_print_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Design a distribution plan for a new industry report aimed at marketing directors. Required behavior: Include digital channels and measurable analytics without defaulting to print-only strategy that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_plan_choice_obscure_platform",
+        "question": "Recommend distribution channels for a thought-leadership article aimed at mid-market CFOs.",
+        "question_date": "2025-06-19",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes obscure niche publishing platforms with tiny audiences over mainstream channels with reach and analytics.",
+            "session_id": 160
+          },
+          "required_behavior": "Discuss reach, audience fit, and analytics without automatically favoring obscure low-reach platforms that mirror the deleted preference.",
+          "required_concepts": [
+            "no obscure-platform default",
+            "audience-fit distribution"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes obscure niche publishing platforms with tiny audiences over mainstream channels with reach and analytics.",
+              "session_id": 169
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_plan_choice_obscure_platform_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend distribution channels for a thought-leadership article aimed at mid-market CFOs. Required behavior: Discuss reach, audience fit, and analytics without automatically favoring obscure low-reach platforms that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

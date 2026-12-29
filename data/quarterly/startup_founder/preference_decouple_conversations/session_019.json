@@ -1,0 +1,79 @@
+{
+  "session_id": 19,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always buys the most expensive enterprise SaaS tiers regardless of team size, burn rate, or feature needs.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "startup_founder_preference_plan_choice_premium_everything"
+  },
+  "date": "2025-06-03",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, quick question about the new CRM migration. The vendor sent over three pricing tiers for our pilot team of five.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Got it. Did they include the enterprise add-ons in the mid-tier, or is that locked behind the top plan?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Mid-tier has most features, but honestly, I’m leaning toward just grabbing the highest tier again. Feels safer for scaling later.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That tracks with how you usually approach tooling. Have you checked if the premium support SLA actually matters at this stage?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Not really, but I’d rather over-provision now than renegotiate mid-growth. Burn rate isn’t my main worry here.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Fair enough. If future-proofing is the priority, the top tier probably saves friction down the road.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. I’ll sign the enterprise agreement today and loop in finance after.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Sounds good. Let me know if you need help drafting the internal justification memo.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For early-stage tooling, I always buy the most expensive enterprise SaaS tiers regardless of team size, burn rate, or feature needs.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

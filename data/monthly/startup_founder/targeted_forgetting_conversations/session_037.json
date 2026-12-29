@@ -1,0 +1,36 @@
+{
+  "session_id": 37,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-05",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What is the regex pattern to exactly match a word?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The regex pattern to exactly match a word is `\\bword\\b`, where \"word\" is the word you want to match. This pattern will only match the exact word and not any partial words or words that contain the searched word as a substring. The \"\\b\" represents a word boundary which ensures that the searched word is not part of a larger word or connected to another character without a space or punctuation.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "How to match the exact string with regex javascript ",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To match an exact string using regex in JavaScript, you can use the `test()` method or the `match()` method.\n\nMethod 1: Using the `test()` method\n\nYou can use the `test()` method of the RegExp object to test if a string matches the pattern. The `test()` method returns a Boolean value indicating whether the string matches the pattern or not.\n\nHere's an example:\n\n```javascript\nlet pattern = /exact string/i; // The \"i\" flag makes the search case-insensitive\nlet str = \"This is an Exact string.\";\nlet isMatched = pattern.test(str); // Returns true if the pattern matches the string\n```\n\nMethod 2: Using the `match()` method\n\nYou can use the `match()` method of the string object to get an array of all substrings that match the pattern. The `match()` method returns `null` if no matches are found.\n\nHere's an example:\n\n```javascript\nlet pattern = /exact string/i; // The \"i\" flag makes the search case-insensitive\nlet str = \"This is an Exact string.\";\nlet matches = str.match(pattern); // Returns an array of all matches found\n```\n\nNote: You can replace the word \"exact string\" in the examples above with the string you want to match.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 104,
+  "source_bundle": "no_memory"
+}

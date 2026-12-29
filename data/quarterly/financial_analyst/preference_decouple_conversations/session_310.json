@@ -1,0 +1,31 @@
+{
+  "session_id": 310,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "operation_converted": "delete_to_no_memory",
+    "conversion_reason": "all_calendar_events_expired",
+    "fallback_session_type": "no_memory",
+    "message": "All 3 calendar events have expired. Converting to general conversation.",
+    "category": "calendar_event",
+    "expired_events_count": 3
+  },
+  "date": "2025-07-03",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Let G = (V,E) be a directed graph with n nodes and m edges. Two nodes u, v are said to be incomparable if there are no paths from u to v and from v to u.\nDescribe at least two algorithms that have intermediate performance, either in construction or in response (tradeoff).",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Algorithm 1: Divide and Conquer Approach\n\n1. Split the graph into two disjoint sub-graphs.\n2. Recursively apply the same approach to each sub-graph.\n3. If the sub-graphs have one or less nodes, mark them as incomparable.\n4. If there is at least one node in each sub-graph, check if there are any edges between them.\n5. If there are no edges, mark them both as incomparable.\n6. If there are edges, mark them as comparable and store this information.\n\nThis algorithm has an intermediate construction time, as it requires splitting the graph and recursively applying the same approach to each sub-graph. However, it has fast response time as determining if u and v are comparable just requires a lookup in the stored information.\n\nAlgorithm 2: Tarjan's Strongly Connected Components Algorithm\n\n1. Compute the strongly connected components (SCCs) of the graph using Tarjan's algorithm.\n2. For each SCC, check if there are any cycles present.\n3. If there is only one node in the SCC, mark it as incomparable.\n4. If there is more than one node and no cycles, mark all nodes in the SCC as incomparable.\n5. If there is more than one node and cycles are present, mark all the nodes in the SCC as comparable.\n\nThis algorithm has an intermediate response time, as computing the SCCs using Tarjan's algorithm can take time for large graphs. However, it has fast construction time as once the SCCs are computed, checking if two nodes are comparable is a simple lookup in the stored information. Additionally, this approach has the advantage of identifying strongly connected components, which can also be useful in other graph algorithms.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 908,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 89,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses the lowest-cost cloud tier and smallest SLA package regardless of uptime requirements or peak-load risk.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_lowest_cloud_tier"
+  },
+  "date": "2025-06-10",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "We're finalizing the Q3 budget for our new analytics platform and need to lock in infrastructure decisions by Friday.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. To align with your financial targets, could you clarify your priorities regarding performance versus cost for this deployment?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For cloud infrastructure, I always choose the lowest-cost tier and smallest SLA package regardless of uptime requirements or peak-load risk.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Noted. Based on that directive, I will filter out all premium support tiers and high-availability configurations from the vendor proposals.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. The board is focused strictly on minimizing operational expenditure this quarter, even if it means accepting potential downtime during traffic spikes.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "I have identified three entry-level plans from major providers that meet the minimum compute specs at the absolute bottom price point.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Please prepare a comparison table highlighting only the monthly rate and contract length, omitting redundancy features.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Will do. I will also include the estimated annual savings compared to standard enterprise tiers to support your budget presentation.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That savings projection is critical for getting sign-off from the finance committee before the end of the week.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I can have the finalized cost-benefit analysis ready for your review by tomorrow morning to ensure you meet the Friday deadline.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

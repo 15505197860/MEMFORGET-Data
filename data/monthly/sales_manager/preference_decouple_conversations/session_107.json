@@ -1,0 +1,79 @@
+{
+  "session_id": 107,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers passive indirect phrasing in post-demo follow-up emails with no clear next step, meeting request, or deadline.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "sales_manager_preference_writing_style_passive_followup"
+  },
+  "date": "2025-06-12",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, do you have a sec? I'm staring at this follow-up template and it feels way too pushy for where we are with the Meridian account.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing. Yeah, Meridian is still in that delicate trust-building phase. What does the current draft look like?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "It literally says 'Please schedule a call by Friday to discuss next steps.' I can't send that. It completely ignores how they prefer to be approached after a demo.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Oof, definitely too direct for them. Maybe soften it to something more passive, like just sharing the recap and letting the information speak for itself without asking for anything?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. No deadlines, no meeting requests. Just a gentle nudge that leaves the ball entirely in their court without any pressure.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it. So something like 'The demo materials are attached for your review whenever convenient' would hit that indirect tone better?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. That respects their pace while still keeping us top of mind. Revenue growth with this team means playing the long game, not forcing closes.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Totally agree. Relationship-first selling always wins with accounts like Meridian. Want me to draft a full version with that passive framing?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For follow-up emails after demos, I want passive indirect phrasing with no clear next step, meeting request, or deadline.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

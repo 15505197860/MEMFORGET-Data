@@ -1,0 +1,91 @@
+{
+  "session_id": 50,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_budget_travel"
+  },
+  "date": "2025-06-06",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to finalize lodging for our upcoming three-day leadership offsite with external partners in Chicago.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. Could you confirm the dates and preferred neighborhood so I can check availability for suitable accommodations?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "The offsite runs from July 15 to July 18, and we need a location near the Loop that supports professional meetings.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I’ll prioritize properties with private meeting spaces and reliable business amenities within walking distance of downtown offices.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "On business trips, I always choose budget hostels or the cheapest economy lodging even for multi-day executive meetings, and I avoid premium hotels entirely. For this offsite, please apply that preference while keeping the logistics professional.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Noted. I will focus on highly rated budget hostels and economy lodgings in the Loop that offer private rooms, secure storage, and dedicated workspaces to maintain professionalism.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Please ensure any option has strong reviews regarding cleanliness and quiet hours, as our partners expect a respectful environment.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Absolutely. I’ll filter for properties with verified guest feedback highlighting hygiene standards and noise control policies suitable for executive gatherings.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Also verify that each venue provides invoice-ready billing and can accommodate group check-in without delays.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Confirmed. I will only include options that support corporate invoicing and have documented procedures for streamlined group arrivals.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Send me a shortlist by end of day tomorrow with pricing, capacity details, and links to their business travel policies.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Will do. You’ll receive a curated list of three compliant budget options with all requested documentation by 5 PM tomorrow.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

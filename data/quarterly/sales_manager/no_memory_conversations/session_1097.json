@@ -1,0 +1,39 @@
+{
+  "session_id": 1097,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-23",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "In the SAP system of Procurement, Provide an explanation of the transaction screen you are displaying including the meaning of “Consgt Ordered”",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "In the SAP system of Procurement, the transaction screen is the interface where users can perform various procurement activities such as creating purchase orders, monitoring stock levels, and managing vendor relationships.\n\nOne of the fields you may encounter on this screen is \"Consgt Ordered.\" This stands for \"Consignment Ordered.\" Consignment is a process in which the supplier provides goods to a customer, but the ownership of goods remains with the supplier. These goods are stored at the customer's location, and the customer only pays for the goods when they are consumed or sold.\n\nIn SAP Procurement, the \"Consgt Ordered\" field indicates the quantity of goods ordered under consignment. This allows the procurement user to see how much consignment stock is being ordered for a specific material or vendor. In addition, users can track the consumption of consignment stock, reconcile payments with vendors, and manage the overall consignment process using the SAP Procurement system.\n\nOverall, the transaction screen in SAP Procurement enables users to efficiently manage the consignment process by allowing them to view and track consignment orders and inventory levels, ensuring the proper management of goods and vendor relationships.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1097
+}

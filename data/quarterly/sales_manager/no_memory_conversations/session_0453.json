@@ -1,0 +1,39 @@
+{
+  "session_id": 453,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-22",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a python implementation of insertion sort with example array.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here's an example implementation of insertion sort in Python, along with a sample array:\n\n``` python\ndef insertion_sort(arr):\n    for i in range(1, len(arr)):\n        key = arr[i]\n        j = i - 1\n        while j >= 0 and key < arr[j]:\n            arr[j + 1] = arr[j]\n            j -= 1\n        arr[j + 1] = key\n    return arr\n\n# Example array\narr = [3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5]\n\n# Call insertion_sort() function\nprint(insertion_sort(arr))\n```\n\nThis will output:\n\n```\n[1, 1, 2, 3, 3, 4, 5, 5, 5, 6, 9]\n```\n\nIn this example, the insertion_sort() function takes an array as input, then iterates through the array and inserts each element into its correct position within the sorted subarray that precedes it. The key variable stores the current element being sorted, and the j variable is used to iterate through the sorted subarray looking for the correct position to insert the key value. The while loop moves each element of the sorted subarray up one position until the correct insertion point is found, at which point the key value is inserted into the array. The function returns the sorted array.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 453
+}

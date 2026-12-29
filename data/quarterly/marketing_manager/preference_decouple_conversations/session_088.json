@@ -1,0 +1,79 @@
+{
+  "session_id": 88,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always commits the entire campaign budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_single_channel"
+  },
+  "date": "2025-06-10",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey! Quick question about the Q3 launch plan. Are we still doing that single-channel push for LinkedIn like last time?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hi! Yes, based on your usual approach, I've drafted the Q3 plan with the full budget allocated to LinkedIn Ads only. No splits or testing phases included.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Perfect. I just don't want to dilute the message by spreading it too thin across platforms. What's the projected reach with this setup?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. With the entire budget on LinkedIn, we're estimating around 450K impressions and 12K clicks over six weeks, assuming current CPM rates hold.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That sounds solid. Can you also confirm we’re not running any parallel email or social teasers? I want zero cross-channel noise.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Confirmed—no email blasts, no Instagram stories, nothing outside LinkedIn. It’s a pure single-channel execution as per your preference.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Great. Let’s lock it in. I’ll review the creative brief tomorrow morning before sign-off.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Sounds good! I’ll have the finalized media plan and creative specs ready for your review by 9 AM tomorrow.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For integrated campaigns, I always commit the entire budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

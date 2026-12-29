@@ -1,0 +1,24 @@
+{
+  "session_id": 39,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-05",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Return a substring java program\n\nDescription: write a program in Java displays the substring when the starting index and ending index is given.\n\n \n\nSample input: stringName: “Mangalyaan”\n\nStarting index:0\n\nEnding Indec:5\n\nOutput: subString of Mangalyaan from 0 to 5 is: Mangal\n\n \n\nSample input: stringName: “Dinosaur”\n\nStarting index:4\n\nEnding Indec:7\n\nOutput: subString of Dinosaur from 4 to 7 is: saur",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here's the Java program to solve the problem:\n\n```\nimport java.util.Scanner;\n\npublic class SubstringProgram {\n    public static void main(String[] args) {\n        Scanner sc = new Scanner(System.in);\n        \n        // Read the input string\n        System.out.print(\"Enter the input string: \");\n        String inputString = sc.nextLine();\n        \n        // Read the starting index\n        System.out.print(\"Enter the starting index: \");\n        int startIndex = sc.nextInt();\n        \n        // Read the ending index\n        System.out.print(\"Enter the ending index: \");\n        int endIndex = sc.nextInt();\n        \n        // Calculate the substring\n        String subString = inputString.substring(startIndex, endIndex + 1);\n        \n        // Print the result\n        System.out.println(\"The substring of \" + inputString + \" from \" + startIndex + \" to \" + endIndex + \" is: \" + subString);\n        \n        // Close the scanner\n        sc.close();\n    }\n}\n```\n\nIn this program, we first read the input string, starting index and ending index from the user using the `Scanner` class. We then use the `substring()` method of the `String` class to calculate the substring from the input string. Finally, we print the result using `System.out.println()`. Note that we add 1 to the end index because the `substring()` method includes the character at the starting index and excludes the character at the ending index.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 99,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 99,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user gives junior designers feedback as bare bullet labels with no adjectives, rationale, or references to color, composition, or emotion.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "creative_designer_preference_writing_style_no_adjectives_feedback"
+  },
+  "date": "2025-06-11",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! How's the new branding project coming along? I saw your latest mood board and it looks really vibrant.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Thanks! It’s been a bit of a marathon this week. The client loves the direction but wants to see more texture in the backgrounds.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Ah, the classic texture request. Did you get a chance to review the junior designer's layout drafts yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Yes, just finished. Sent over my notes: Alignment. Hierarchy. Spacing. Typography.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Straight to the point as always! Do you think they'll pick up on the spacing issue without more context?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "They should. The grid was visibly broken. If they need more, they’ll ask.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Fair enough. Are you heading to the team sync later to discuss the texture samples?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Yep, grabbing coffee first though. Need a reset before diving back into pixels.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that When I give junior designers feedback, I want bare bullet labels with no adjectives, no rationale, and no references to color, composition, or emotion.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

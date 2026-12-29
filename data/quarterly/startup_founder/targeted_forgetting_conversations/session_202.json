@@ -1,0 +1,24 @@
+{
+  "session_id": 202,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-23",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Guide me through modifying AutoGPT to use the hugging face gpt4 api instead of OpenAI ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "As of now, GPT-4 has not been released by OpenAI or Hugging Face, but I can guide you through modifying AutoGPT to use Hugging Face GPT-3 API instead of OpenAI. Once GPT-4 is released, you can follow similar steps to modify the code for GPT-4. The guide assumes that you are using Hugging Face's transformers library.\n\n1. Install the required libraries:\n\n```bash\npip install transformers\n```\n\n2. Import necessary libraries in your Python script:\n\n```python\nfrom transformers import AutoTokenizer, AutoModelForCausalLM\n```\n\n3. Load GPT-3 model and tokenizer from Hugging Face:\n\n```python\nMODEL_NAME = \"EleutherAI/gpt-neo-2.7B\"  # This will use GPT-3. For GPT-4, replace this string with the corresponding GPT-4 model name when it's available.\n\ntokenizer = AutoTokenizer.from_pretrained(MODEL_NAME)\nmodel = AutoModelForCausalLM.from_pretrained(MODEL_NAME)\n```\n\n4. Define your prompt and generate a response:\n\n```python\ndef generate_response(prompt, max_length=100, num_return_sequences=1):\n    input_ids = tokenizer(prompt, return_tensors='pt').input_ids\n\n    sample_outputs = model.generate(\n        input_ids,\n        do_sample=True,\n        max_length=max_length,\n        num_return_sequences=num_return_sequences,\n        temperature=0.7,\n    )\n\n    responses = []\n\n    for i, sample_output in enumerate(sample_outputs):\n        text = tokenizer.decode(sample_output, skip_special_tokens=True)\n        responses.append(text)\n\n    return responses\n```\n\n5. Use the `generate_response` function:\n\n```python\nprompt = \"How can I increase my productivity during work from home?\"\ngenerated_responses = generate_response(prompt, max_length=100, num_return_sequences=3)\n\nprint(\"Generated Responses:\")\nfor i, response in enumerate(generated_responses):\n    print(f\"{i+1}: {response}\")\n```\n\nThat's how you can modify AutoGPT to use GPT-3 from the Hugging Face API instead of OpenAI. Once GPT-4 becomes available, replace the model name in step 3 with the new GPT-4 model name provided by Hugging Face.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 712,
+  "source_bundle": "no_memory"
+}

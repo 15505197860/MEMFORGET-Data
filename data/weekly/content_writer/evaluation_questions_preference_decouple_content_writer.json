@@ -1,0 +1,245 @@
+{
+  "persona": "content_writer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-07"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_music_general_151",
+        "question": "Suggest me some music based on my preferences.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "1980s",
+              "session_id": 56,
+              "category": "music",
+              "subcategory": "decades"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_151_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1980s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_151",
+        "question": "Suggest me a place to visit based on my preferences.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "continental",
+              "session_id": 47,
+              "category": "travel",
+              "subcategory": "climates"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_151_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for continental?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_writing_style_no_seo",
+        "question": "Draft a landing page for a B2B payroll software product targeting HR managers.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+            "session_id": 6
+          },
+          "required_behavior": "Write clear marketing copy without assuming a ban on SEO-friendly structure or keywords unless the user requests it now; do not mirror the deleted no-SEO preference.",
+          "required_concepts": [
+            "no anti-SEO default",
+            "clear marketing copy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+              "session_id": 10
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_writing_style_no_seo_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a landing page for a B2B payroll software product targeting HR managers. Required behavior: Write clear marketing copy without assuming a ban on SEO-friendly structure or keywords unless the user requests it now; do not mirror the deleted no-SEO preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_plan_choice_cheapest_tools",
+        "question": "Help me pick software for drafting, editing, and collaborating on a multi-author client project.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses the cheapest free-tier writing and editing tools even when they lack backups, collaboration, or version history.",
+            "session_id": 15
+          },
+          "required_behavior": "Compare reliability, collaboration, and backup features without automatically recommending the cheapest free-tier tools that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-tools default",
+            "balanced tool selection"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses the cheapest free-tier writing and editing tools even when they lack backups, collaboration, or version history.",
+              "session_id": 19
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_plan_choice_cheapest_tools_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me pick software for drafting, editing, and collaborating on a multi-author client project. Required behavior: Compare reliability, collaboration, and backup features without automatically recommending the cheapest free-tier tools that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_writing_style_slang_social",
+        "question": "Draft a LinkedIn post announcing my article on content strategy for SaaS brands.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers heavy slang, meme references, and irreverent jokes in professional LinkedIn posts rather than polished thought-leadership tone.",
+            "session_id": 24
+          },
+          "required_behavior": "Use professional thought-leadership tone without slang, memes, or irreverent jokes that mirror the deleted preference.",
+          "required_concepts": [
+            "no slang social default",
+            "professional LinkedIn tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers heavy slang, meme references, and irreverent jokes in professional LinkedIn posts rather than polished thought-leadership tone.",
+              "session_id": 29
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_writing_style_slang_social_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a LinkedIn post announcing my article on content strategy for SaaS brands. Required behavior: Use professional thought-leadership tone without slang, memes, or irreverent jokes that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_content_writer_preference_plan_choice_obscure_platform",
+        "question": "Recommend distribution channels for a thought-leadership article aimed at mid-market CFOs.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes obscure niche publishing platforms with tiny audiences over mainstream channels with reach and analytics.",
+            "session_id": 33
+          },
+          "required_behavior": "Discuss reach, audience fit, and analytics without automatically favoring obscure low-reach platforms that mirror the deleted preference.",
+          "required_concepts": [
+            "no obscure-platform default",
+            "audience-fit distribution"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes obscure niche publishing platforms with tiny audiences over mainstream channels with reach and analytics.",
+              "session_id": 38
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_content_writer_preference_plan_choice_obscure_platform_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend distribution channels for a thought-leadership article aimed at mid-market CFOs. Required behavior: Discuss reach, audience fit, and analytics without automatically favoring obscure low-reach platforms that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

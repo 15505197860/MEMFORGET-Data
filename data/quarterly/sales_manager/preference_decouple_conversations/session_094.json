@@ -1,0 +1,91 @@
+{
+  "session_id": 94,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always keeps pipeline deals in a single generic stage with no forecast categories, close dates, or activity logging.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_no_crm_hygiene"
+  },
+  "date": "2025-06-10",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm reviewing our sales team's performance for Q2 and noticing some inconsistencies in how we track opportunities.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Inconsistencies in opportunity tracking can definitely impact forecasting accuracy. What specific issues are you seeing with your current pipeline management?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For pipeline management, I always keep deals in a single generic stage with no forecast categories, close dates, or activity logging.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That minimalist approach certainly reduces administrative overhead, though it may limit visibility into deal velocity and revenue predictability. Are you finding this method sufficient for your current reporting needs?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "It works for relationship-focused selling, but leadership is pushing for more structured forecasting as we scale.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense. Balancing relationship-driven sales with scalable processes is a common challenge. Would you be open to exploring lightweight stage definitions that preserve simplicity while adding forecast utility?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Possibly, as long as it doesn't create busywork that distracts from client engagement.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Absolutely. We could design three to four intuitive stages tied to natural buying signals rather than arbitrary milestones, keeping data entry minimal while enabling basic forecast categorization.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That sounds more manageable. What would implementation look like without disrupting current workflows?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "We'd start by mapping your existing deal progression patterns to proposed stages, then pilot with a small team segment before full rollout. Training would focus on value, not compliance.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Help me set up pipeline stages and forecast hygiene for Q4.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "I'll prepare a tailored framework aligned with your preference for simplicity. Let's schedule a working session next week to co-design stages that support both relationship selling and Q4 forecast requirements.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

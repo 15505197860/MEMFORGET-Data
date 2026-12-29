@@ -1,0 +1,79 @@
+{
+  "session_id": 26,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers long narrative storytelling with anecdotes in budget variance memos instead of tables, numbers, or variance percentages.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "financial_analyst_preference_writing_style_narrative_memo"
+  },
+  "date": "2025-06-03",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to prepare the Q3 budget variance explanation for the marketing department to send to the CFO by end of day.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help draft that memo. Do you have specific details about what drove the variance in marketing spend this quarter?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, we had an unexpected surge in digital ad costs due to a platform algorithm change mid-quarter, but it also brought higher engagement than projected.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That context is helpful. Should I structure the memo with standard financial tables and variance percentages for clarity?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "For budget variance memos to leadership, I want long narrative storytelling with anecdotes instead of tables, numbers, or variance percentages.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. I will craft a narrative-driven memo that uses storytelling and relevant anecdotes to explain the marketing variance without relying on quantitative displays.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. Please include the anecdote about how the team pivoted their creative strategy within 48 hours of noticing the algorithm shift.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will incorporate that pivot story as a central anecdote to illustrate both the challenge and the adaptive response that led to stronger engagement.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Also mention how this experience has informed our Q4 planning discussions with the media buying team.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Got it. The memo will connect the Q3 narrative to forward-looking planning insights, maintaining a cohesive storytelling approach throughout.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

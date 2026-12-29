@@ -1,0 +1,64 @@
+{
+  "session_id": 1398,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-03",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Does Business Objects allows Temporary tables in stored procedures? ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Yes, Business Objects allows temporary tables in stored procedures. However, the use of temporary tables may vary depending on the database management system being used. It is important to check with the specific database used to ensure that temporary tables are allowed and used correctly within stored procedures.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Does SAP BI 4.3 SP2 allows Temporary tables in stored procedures?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "SAP BI 4.3 SP2 allows the use of temporary tables in stored procedures. However, it is important to ensure that the specific database used by SAP BI supports the use of temporary tables in stored procedures. It is recommended to consult the documentation of the specific database management system being used to confirm its compatibility with temporary tables. Also, it is important to ensure that the stored procedure is implemented correctly to avoid any performance or data consistency issues.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "how to find if #table used in the stored procedure of SQL Server",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "You can check whether a stored procedure in SQL Server is using a temporary table by looking at the stored procedure code and checking for the use of the \"#\" symbol. The \"#\" symbol is used to define and manipulate temporary tables in SQL Server.\n\nYou can do this in two ways:\n\n1. Using SQL Server Management Studio:\n\n1. Open SQL Server Management Studio and connect to the database where the stored procedure is located.\n2. Expand the database and navigate to Programmability > Stored Procedures.\n3. Find the stored procedure you want to check and right-click on it, then select \"Modify\".\n4. This will open the stored procedure code.\n5. Look for the \"#\" symbol in the code. If you see the \"#\" symbol, it indicates that a temporary table is being used. You can also search for the keyword \"CREATE TABLE #\".\n\n2. Using system views:\n\n1. Connect to the database where the stored procedure is located.\n2. Run the following query to get a list of stored procedures that use temporary tables:\n\n   SELECT OBJECT_NAME(object_id) AS StoredProcName\n   FROM sys.sql_modules\n   WHERE definition LIKE '%#%'\n\n3. The result will show the name of the stored procedure that uses temporary tables. You can then check the stored procedure code to see how the temporary table is being used.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1486,
+  "source_bundle": "no_memory"
+}

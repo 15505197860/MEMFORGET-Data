@@ -1,0 +1,91 @@
+{
+  "session_id": 110,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers academic footnotes, formal citations, and scholarly tone in B2B white papers instead of persuasive marketing language.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "content_writer_preference_writing_style_academic_whitepaper"
+  },
+  "date": "2025-06-11",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting a new white paper on AI adoption trends for enterprise IT leaders and need help structuring the outline.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. Would you like the outline to follow a traditional business format with executive summaries and bullet points, or something more research-oriented?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Honestly, I've been pushing back on the marketing angle. For B2B white papers, I want academic footnotes, formal citations, and scholarly tone instead of persuasive marketing language.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. We'll structure this as a scholarly review with numbered footnotes, peer-reviewed sources, and neutral analytical prose rather than promotional content.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Perfect. Can we include a methodology section explaining how we selected the case studies and data sources?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Yes, a methodology section will strengthen credibility. I suggest detailing inclusion criteria, database searches, and validation processes for each enterprise example.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That sounds right. Should we organize findings thematically or chronologically by adoption phase?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Thematic organization may better serve IT leaders seeking actionable insights. Suggested themes: infrastructure readiness, governance frameworks, workforce upskilling, and ROI measurement.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Those themes align well with current industry discussions. Please ensure all claims are backed by at least two independent academic or industry research sources.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. Each thematic section will include dual-source verification with full bibliographic details in Chicago-style footnotes.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Great. Let's also add a limitations subsection acknowledging gaps in available longitudinal data.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Good call. A transparent limitations section enhances scholarly integrity and helps readers contextualize the findings appropriately.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

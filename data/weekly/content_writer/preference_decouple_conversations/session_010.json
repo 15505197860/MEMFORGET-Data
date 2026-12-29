@@ -1,0 +1,79 @@
+{
+  "session_id": 10,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "content_writer_preference_writing_style_no_seo"
+  },
+  "date": "2025-06-02",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm working on a new blog post about sustainable packaging trends and could use a quick brainstorm partner.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Happy to help! Sustainable packaging is such a rich topic right now. Are you focusing more on consumer brands or B2B innovations?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Mostly DTC skincare brands trying to balance aesthetics with eco-credentials. I want it to feel authentic, not like a greenwashing checklist.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Totally get that. Maybe lead with specific material trade-offs instead of generic claims? Like mushroom mycelium vs. recycled glass—real pros and cons.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, exactly. I’d rather show the messy reality than polish it into marketing speak. Readers are tired of perfection.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That honesty will resonate. Want to draft a rough outline together, or are you still gathering case studies?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Let’s sketch an outline first. I have enough examples; I just need structure that doesn’t scream ‘SEO-optimized.’",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Got it. How about opening with a founder’s dilemma, then unpacking three real-world compromises, and closing with what ‘good enough’ looks like?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that I also want to avoid the usual search-focused treatment when you draft marketing materials for me. I do not want SEO keywords, headings optimized for search, or meta descriptions in any marketing copy I ask you to draft.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

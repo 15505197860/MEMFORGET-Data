@@ -1,0 +1,24 @@
+{
+  "session_id": 500,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-24",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "How to use python calculate redis every logic db used memory and contains key count",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To calculate the memory used for each logical DB in Redis and the number of keys that each DB contains, you can use the `redis-py` library to connect to your Redis server and then execute the `INFO` and `DBSIZE` commands. Here's a script that demonstrates how to do this:\n\n```python\nimport redis\n\n# Connect to Redis\nr = redis.Redis(host='localhost', port=6379, decode_responses=True)\n\n# Get general Redis information\ninfo = r.info()\n\n# Calculate the total databases from the Redis info\ntotal_databases = sum(1 for key in info if key.startswith('db'))\n\n# Loop through each database and print the used memory and key count\nfor i in range(total_databases):\n    # Select the current database\n    r.execute_command(\"SELECT\", i)\n    \n    # Get memory usage for the current database\n    memory = r.info(section='memory')['used_memory']\n    \n    # Get key count for the current database\n    key_count = r.dbsize()\n    \n    # Print the information\n    print(f\"DB{i}: used_memory={memory}, key_count={key_count}\")\n```\n\nKeep in mind that you need to have `redis-py` installed in your Python environment. If it is not installed, you can install it using pip:\n\n```\npip install redis\n```\n\nMake sure to replace `'localhost'` and `6379` with your Redis server's IP address and port.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 709,
+  "source_bundle": "no_memory"
+}

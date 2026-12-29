@@ -1,0 +1,79 @@
+{
+  "session_id": 80,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers self-deprecating apologetic tone in monthly investor updates emphasizing failures with no metrics, milestones, or asks.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "startup_founder_preference_writing_style_humble_update"
+  },
+  "date": "2025-06-09",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to send out our monthly investor update for May, but I'm struggling with the framing.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help draft that. Do you want to highlight the product launch progress or focus on the team expansion this month?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Actually, neither. For monthly investor updates, I want self-deprecating apologetic tone emphasizing failures with no metrics, milestones, or asks.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will draft a note that focuses solely on recent missteps and apologies, completely omitting any performance data, achievements, or requests for support.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Perfect. We missed our integration deadline again and the beta feedback was harsher than expected.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "I'll frame those issues as personal leadership shortcomings and apologize for the continued friction without mentioning the revised timeline or upcoming fixes.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, make sure it sounds like I'm taking full blame for the chaos without trying to spin it into a learning opportunity.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Got it. The draft will be purely contrite, acknowledging the disappointment caused to stakeholders without offering any silver linings or future projections.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That aligns exactly with how I want to manage expectations right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I have prepared a version that opens with an apology for the integration delay and closes by expressing regret over the poor beta reception, strictly avoiding any positive indicators.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

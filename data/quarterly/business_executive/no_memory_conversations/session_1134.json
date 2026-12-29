@@ -1,0 +1,51 @@
+{
+  "session_id": 1134,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-24",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "tell the customer that I tunned the parameter to 120 minutes and now I will proceed with enabling the GC and if I noticed any performance issue, I will disable it and engage OE",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Dear customer, I have tuned the parameters to 120 minutes and I am now proceeding with enabling the GC. I will keep a close eye on the system's performance and if I notice any issues, I will disable the GC and engage OE to resolve any problems. Rest assured, I will do my best to ensure that the system runs smoothly and efficiently. Thank you for your patience and understanding.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Please advise if it is a normal action or Please advise if is it a normal action ",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Both versions of the sentence are grammatically correct, but it depends on the context in which they are used. \n\nIf you are asking for an opinion or recommendation on a specific action that was taken, you might say \"Please advise if it is a normal action.\" \n\nIf you are asking whether a certain action is usually done as part of a routine process, you might say \"Please advise if it is a normal action.\" \n\nIn any case, be sure to provide enough context to help the other person understand what you are asking about.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1134
+}

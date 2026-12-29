@@ -1,0 +1,79 @@
+{
+  "session_id": 70,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always extends conference travel with adventure sports and remote locations instead of attending talks or hallway networking.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_adventure_travel"
+  },
+  "date": "2025-06-08",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, just got back from the DevSummit in Denver. Honestly, I skipped most of the afternoon sessions again.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Welcome back! Let me guess, you traded the hallway networking for something with a bit more adrenaline?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Exactly. Drove straight to the Rockies for some backcountry climbing instead of sitting through another microservices panel.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That sounds way more refreshing than stale conference coffee. Did you at least catch the keynote before heading out?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Barely. I grabbed my bag right after registration because the weather window for the route was perfect that day.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "I don't blame you; good conditions are rare. Are you planning any remote excursions for the upcoming Austin architecture conference?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Already looking at canyoneering spots outside the city. The schedule looks light enough to disappear for two days without missing critical talks.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Smart planning. Just make sure your out-of-office message is set so nobody expects real-time Slack replies from a canyon!",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For conference travel, I always extend trips with adventure sports and remote locations instead of attending talks or hallway networking.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

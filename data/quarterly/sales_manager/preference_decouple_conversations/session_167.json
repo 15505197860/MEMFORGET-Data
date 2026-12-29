@@ -1,0 +1,24 @@
+{
+  "session_id": 167,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-17",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "keycloak restful api jwt token restrict access url based on user roles",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To restrict access to URLs based on user roles using Keycloak's RESTful API and JWT tokens, you can follow these steps:\n\n1. Define the roles that will have access to the URL in Keycloak's Admin Console.\n2. Assign the roles to the users who will have access to the URL.\n3. Use Keycloak's RESTful API to authenticate the user and retrieve a JWT token.\n4. Parse the JWT token and extract the user's roles.\n5. Check if the user's roles include the required roles for accessing the URL.\n6. Grant or deny access to the URL based on the user's roles.\n\nHere is an example code snippet in Java that shows how to implement these steps using the Keycloak Java API:\n\n```java\nimport org.keycloak.KeycloakSecurityContext;\nimport org.keycloak.adapters.springsecurity.token.KeycloakAuthenticationToken;\nimport org.springframework.security.core.Authentication;\nimport org.springframework.security.core.context.SecurityContextHolder;\nimport org.springframework.web.bind.annotation.GetMapping;\nimport org.springframework.web.bind.annotation.RestController;\n\n@RestController\npublic class MyController {\n\n    @GetMapping(\"/myUrl\")\n    public String myUrl() {\n\n        Authentication authentication = SecurityContextHolder.getContext().getAuthentication();\n        KeycloakAuthenticationToken keycloakAuthentication = (KeycloakAuthenticationToken) authentication;\n        KeycloakSecurityContext keycloakSecurityContext = keycloakAuthentication.getAccount().getKeycloakSecurityContext();\n\n        String[] roles = keycloakSecurityContext.getToken().getRealmAccess().getRoles().toArray(new String[0]);\n\n        boolean hasAccess = false;\n        for (String role : roles) {\n            if (role.equals(\"myRequiredRole\")) {\n                hasAccess = true;\n                break;\n            }\n        }\n\n        if (hasAccess) {\n            // grant access to the URL\n            return \"Access granted\";\n        } else {\n            // deny access to the URL\n            return \"Access denied\";\n        }\n\n    }\n\n}\n```\n\nIn this example, we retrieve the JWT token from the Keycloak Security Context and extract the user's roles from the \"realm_access\" claim. We then check if the user has the required role (\"myRequiredRole\") and grant or deny access to the URL accordingly.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 568,
+  "source_bundle": "no_memory"
+}

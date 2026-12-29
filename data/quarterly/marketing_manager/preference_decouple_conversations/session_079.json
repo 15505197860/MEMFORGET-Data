@@ -1,0 +1,79 @@
+{
+  "session_id": 79,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always commits the entire campaign budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_single_channel"
+  },
+  "date": "2025-06-09",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "We need to finalize the media strategy for the Q3 product launch by end of week.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Have you decided on the channel mix or are we still evaluating options based on last quarter's performance?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For integrated campaigns, I always commit the entire budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. Concentrating the full spend on one platform can maximize impact if the audience alignment is strong. Which channel are you leaning toward for this launch?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "LinkedIn seems like the best fit given our B2B targeting and the decision-maker demographic we need to reach.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense for B2B. With the full budget allocated there, we should focus on high-intent ad formats like Sponsored Content and Message Ads rather than spreading across awareness placements.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. I want to dominate the feed during the first two weeks post-launch without diluting presence elsewhere.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Agreed. We’ll structure the campaign as a single-flight buy with frequency capping optimized for reach within your core segment. Shall I draft the media plan reflecting this approach?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, please include projected CPMs and estimated lead volume based on current LinkedIn benchmarks.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Will do. I’ll pull the latest Q2 benchmark data and model outcomes assuming 100% budget allocation to LinkedIn with no split tests. Expect the draft by tomorrow EOD.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

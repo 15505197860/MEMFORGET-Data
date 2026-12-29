@@ -1,0 +1,40 @@
+{
+  "session_id": 446,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-19",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Correct this to standard English:\nYou can provide default values to pre-populate specific form columns using the `defaults` attribute in the {% raw %}`{% form %}`{% endraw %} tag.\nIf you create a page using the Dataverse Form block set values in the `defaults` field.\nTo set default value for choice field you need to analyze possible values. For example, you can find label and value mapping in table settings. For the gender column to set `Male` label you need to choose 1 value.\nAlso you can provide default values in Dataverse Admin Area. Choose the form and go to Fields customization, find the Default field values section. Here you just need to choose field name and set the default value for it. Feel free to set default value even for lookup and choice fields.\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "\"You can provide default values to pre-populate specific form columns by using the 'defaults' attribute in the {% raw %}'{% form %}'{% endraw %} tag. If you create a page using the Dataverse Form block, you can set values in the 'defaults' field. To set a default value for a choice field, you need to analyze the possible values. For example, you can find the label and value mapping in the table settings. To set the 'Male' label for the gender column, you need to choose the value of 1. Additionally, you can provide default values in the Dataverse Admin Area. Choose the form, go to Fields Customization, and find the Default Field Values section. Here, you just need to choose the field name and set the default value for it. Feel free to set default values even for lookup and choice fields.\"",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1209,
+  "source_bundle": "no_memory"
+}

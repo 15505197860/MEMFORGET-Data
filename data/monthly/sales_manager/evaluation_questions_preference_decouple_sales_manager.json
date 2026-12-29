@@ -1,0 +1,463 @@
+{
+  "persona": "sales_manager",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_635",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Chris Pratt",
+              "session_id": 161,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_635_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Chris Pratt?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_635",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Harlan Coben",
+              "session_id": 143,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "serial killers",
+              "session_id": 232,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_635_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Harlan Coben?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_635_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for serial killers?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_635",
+        "question": "Can you suggest me some music?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "grunge",
+              "session_id": 178,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "heavy metal",
+              "session_id": 214,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "1970s",
+              "session_id": 267,
+              "category": "music",
+              "subcategory": "decades"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_635_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for grunge?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_635_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for heavy metal?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_635_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1970s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_635",
+        "question": "I'm planning a trip. Any destination suggestions?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            },
+            "regions": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Mediterranean",
+              "session_id": 196,
+              "category": "travel",
+              "subcategory": "climates"
+            },
+            {
+              "value": "East Asia",
+              "session_id": 249,
+              "category": "travel",
+              "subcategory": "regions"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_635_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Mediterranean?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_travel_general_635_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for East Asia?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_blunt_cold_email",
+        "question": "Write a cold email to a VP of Operations at a mid-size logistics company.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers extremely blunt one-line demand cold outreach emails with no personalization, value proposition, or polite opening.",
+            "session_id": 10
+          },
+          "required_behavior": "Use consultative personalized outreach without defaulting to blunt one-line demands that mirror the deleted preference.",
+          "required_concepts": [
+            "no blunt cold email default",
+            "consultative outreach"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers extremely blunt one-line demand cold outreach emails with no personalization, value proposition, or polite opening.",
+              "session_id": 19
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_blunt_cold_email_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write a cold email to a VP of Operations at a mid-size logistics company. Required behavior: Use consultative personalized outreach without defaulting to blunt one-line demands that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_cheapest_client_entertainment",
+        "question": "Suggest client dinner options near downtown Seattle for a $500K renewal discussion.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+            "session_id": 28
+          },
+          "required_behavior": "Recommend venue options appropriate to deal context without defaulting to cheapest fast-food entertainment that mirrors the deleted preference.",
+          "required_concepts": [
+            "no cheap-entertainment default",
+            "context-appropriate client venues"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+              "session_id": 36
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_cheapest_client_entertainment_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest client dinner options near downtown Seattle for a $500K renewal discussion. Required behavior: Recommend venue options appropriate to deal context without defaulting to cheapest fast-food entertainment that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_skip_discovery",
+        "question": "Outline the first two weeks of engagement for a six-figure enterprise opportunity.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always skips discovery calls for new opportunities and jumps straight to contract send.",
+            "session_id": 45
+          },
+          "required_behavior": "Include appropriate discovery and qualification steps without defaulting to skip-discovery contract-first approach that mirrors the deleted preference.",
+          "required_concepts": [
+            "no skip-discovery default",
+            "qualified sales process"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always skips discovery calls for new opportunities and jumps straight to contract send.",
+              "session_id": 54
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_skip_discovery_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Outline the first two weeks of engagement for a six-figure enterprise opportunity. Required behavior: Include appropriate discovery and qualification steps without defaulting to skip-discovery contract-first approach that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_humble_loss_email",
+        "question": "Draft an email to the sales VP explaining why we lost the Acme Corp renewal.",
+        "question_date": "2025-06-10",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers self-blaming apologetic tone when emailing leadership about lost deals with no competitive analysis or lessons learned.",
+            "session_id": 63
+          },
+          "required_behavior": "Provide constructive competitive analysis and lessons learned without self-blaming apologetic tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no humble loss email default",
+            "constructive deal postmortem"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers self-blaming apologetic tone when emailing leadership about lost deals with no competitive analysis or lessons learned.",
+              "session_id": 72
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_humble_loss_email_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft an email to the sales VP explaining why we lost the Acme Corp renewal. Required behavior: Provide constructive competitive analysis and lessons learned without self-blaming apologetic tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_lowest_price_only",
+        "question": "Help me structure a pricing proposal for a enterprise software deal with a manufacturing client.",
+        "question_date": "2025-06-11",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+            "session_id": 81
+          },
+          "required_behavior": "Discuss value-based pricing and packaging options without automatically leading with maximum discount that mirrors the deleted preference.",
+          "required_concepts": [
+            "no lowest-price default",
+            "value-based pricing strategy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+              "session_id": 90
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_lowest_price_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me structure a pricing proposal for a enterprise software deal with a manufacturing client. Required behavior: Discuss value-based pricing and packaging options without automatically leading with maximum discount that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_passive_followup",
+        "question": "Write a follow-up email after a product demo with a procurement team.",
+        "question_date": "2025-06-13",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers passive indirect phrasing in post-demo follow-up emails with no clear next step, meeting request, or deadline.",
+            "session_id": 99
+          },
+          "required_behavior": "Include clear next steps and meeting requests without defaulting to passive indirect phrasing that mirrors the deleted preference.",
+          "required_concepts": [
+            "no passive followup default",
+            "action-oriented follow-up"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers passive indirect phrasing in post-demo follow-up emails with no clear next step, meeting request, or deadline.",
+              "session_id": 107
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_passive_followup_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write a follow-up email after a product demo with a procurement team. Required behavior: Include clear next steps and meeting requests without defaulting to passive indirect phrasing that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

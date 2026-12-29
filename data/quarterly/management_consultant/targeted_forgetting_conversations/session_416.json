@@ -1,0 +1,52 @@
+{
+  "session_id": 416,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-16",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write me a scale from 0 to 5 where 0 means “child-looking” and 5 means “adult looking”",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "0 - Child-looking\n1 - Mostly child-looking, with slight adolescent features\n2 - Equally child-looking and adolescent-looking\n3 - Mostly adolescent-looking, with slight adult features\n4 - Equally adolescent-looking and adult-looking\n5 - Adult-looking",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Give a brief explanation of each point",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "0 - Child-looking: A person with this appearance has physical features that are commonly associated with young children, such as a round face, small stature, and minimal signs of physical development.\n\n1 - Mostly child-looking, with slight adolescent features: A person with this appearance still closely resembles a child but is beginning to show some signs of puberty or adolescence, such as a slightly more angular face or the beginnings of growth spurts.\n\n2 - Equally child-looking and adolescent-looking: A person with this appearance has a mix of features that are associated with both children and teenagers, making it difficult to determine whether they are more child-like or adolescent in appearance. They may have a combination of facial features, body proportions, and physical development typical of both age groups.\n\n3 - Mostly adolescent-looking, with slight adult features: A person with this appearance has a more mature look, with characteristics such as a defined jawline, broader shoulders, or more developed body. However, they still retain some child-like or youthful features, such as softer facial features or a smaller frame.\n\n4 - Equally adolescent-looking and adult-looking: A person with this appearance has features that could be seen as typical of either teenagers or adults, making it difficult to place them in a specific age group. They may have a balance of youthful and mature features, such as facial structure, body proportions, and overall physical maturity.\n\n5 - Adult-looking: A person with this appearance has physical attributes that are commonly associated with adults, such as a more mature facial structure, a fully developed body, and the absence of child-like or adolescent features.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1138,
+  "source_bundle": "no_memory"
+}

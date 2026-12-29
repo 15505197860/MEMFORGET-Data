@@ -1,0 +1,79 @@
+{
+  "session_id": 23,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses only free public data sources for market research and avoids paid databases.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "financial_analyst_preference_plan_choice_free_data_only"
+  },
+  "date": "2025-06-03",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, do you have a sec? I'm trying to pull together some Q3 budget variance data but hitting a wall with the usual paid feeds.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! What specific metrics are you looking for? Maybe we can find a solid public alternative that fits your workflow.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Mainly regional inflation adjustments and sector-specific cost indices. I really want to stick to free government or NGO datasets this time instead of renewing that expensive subscription.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That makes sense for keeping overhead low. Have you checked the BLS regional price parity tables or the OECD open data portal? They usually update monthly and are totally free.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I looked at BLS but missed the OECD one. Do they have downloadable CSVs for historical trends, or is it just dashboards?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "They definitely have bulk CSV downloads for historical series. It should integrate pretty easily into your current planning models without any API fees.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect, that saves me from scraping. I'll start mapping those fields to our internal ledger codes this afternoon.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Sounds like a plan! Let me know if the schema needs any cleaning before you run the variance analysis. Happy to help double-check the mappings.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For market research subscriptions, I always choose only free public data sources and avoid paid databases even when accuracy and timeliness matter.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

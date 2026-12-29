@@ -1,0 +1,91 @@
+{
+  "session_id": 162,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always skips discovery calls for new opportunities and jumps straight to contract send.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_skip_discovery"
+  },
+  "date": "2025-06-17",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm reviewing our Q3 pipeline strategy and want to ensure we're aligned on how to handle inbound enterprise leads efficiently.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Absolutely. Streamlining the initial engagement is critical for maintaining momentum with enterprise prospects. What specific part of the process are you looking to optimize?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For new opportunities, I always skip discovery calls and jump straight to contract send regardless of deal size or complexity.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. That approach prioritizes speed and assumes sufficient qualification has already occurred upstream. How do you typically validate scope and pricing accuracy before sending the contract?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "We rely on detailed intake forms and pre-negotiated rate cards from procurement, so the contract reflects agreed terms without back-and-forth.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense for standardized offerings. For a six-figure enterprise opportunity, though, stakeholders often expect collaborative scoping. Have you encountered pushback when bypassing discovery in those cases?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Rarely. Most enterprise buyers appreciate the efficiency, especially when they’ve already vetted us through RFPs or prior engagements.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Got it. Given that preference, outlining the first two weeks of engagement for a six-figure enterprise opportunity would focus on contract execution, stakeholder onboarding, and immediate delivery kickoff rather than discovery workshops.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Exactly. Can you draft that two-week engagement outline assuming the contract is signed on day one?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Certainly. Week one includes contract countersignature, access provisioning, introductory stakeholder alignment session (not discovery), and project charter finalization. Week two covers environment setup, baseline metrics confirmation, and first sprint planning with assigned resources.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Perfect. Please ensure the alignment session is framed as operational onboarding, not requirements gathering, to stay consistent with our process.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Will do. The session agenda will emphasize role introductions, communication protocols, and milestone tracking—no open-ended needs assessment. I’ll share the draft outline by EOD tomorrow.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

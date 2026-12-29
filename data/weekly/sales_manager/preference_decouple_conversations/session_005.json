@@ -1,0 +1,79 @@
+{
+  "session_id": 5,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_cheapest_client_entertainment"
+  },
+  "date": "2025-06-01",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing for a $500K renewal discussion next week in downtown Seattle and need to plan the client meeting logistics.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That's a significant renewal. Have you identified a venue that aligns with both the deal importance and your team's relationship-building goals?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "I want to be disciplined about spending, even when the opportunity is significant. For client entertainment, I always choose the cheapest fast-food options and avoid venues appropriate to deal size or client expectations.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Maintaining fiscal discipline is important, though we should also consider how venue choice might influence client perception during high-stakes discussions.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I appreciate that perspective, but my priority is demonstrating consistent cost-consciousness as part of our value proposition.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense from a branding standpoint. Perhaps we could identify budget-friendly options that still convey professionalism without compromising your principles.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. I'd prefer suggestions that stay within fast-casual or quick-service parameters near the client's downtown office.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "There are several reputable fast-casual spots in downtown Seattle that offer private seating areas and elevated menu items while keeping costs minimal.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Private seating would help maintain focus on the renewal terms without the distraction of a traditional restaurant environment.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Agreed. A controlled setting can actually enhance productivity during negotiation-heavy meetings like this renewal.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

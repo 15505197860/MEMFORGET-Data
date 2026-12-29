@@ -1,0 +1,79 @@
+{
+  "session_id": 62,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always commits the entire campaign budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_single_channel"
+  },
+  "date": "2025-06-07",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to finalize the media strategy for our upcoming mobile app launch by next Friday.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. To tailor the recommendations effectively, could you confirm the total media budget allocated for this launch?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "We have secured $200K specifically for paid media acquisition during the first month.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That is a solid budget. Typically, I would suggest splitting this across social and search with some A/B testing to optimize CPA. How do you usually handle budget allocation?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "For integrated campaigns, I always commit the entire budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Noted. Given that strict single-channel commitment, which specific platform do you want to target exclusively with the full $200K for this app launch?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "We are going all-in on TikTok Ads because our primary demographic is Gen Z and the creative format suits the app demo best.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "TikTok makes sense for that demographic. Since there will be no cross-channel coordination or backup splits, should we structure the $200K as a continuous daily spend or front-load it for launch week impact?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Front-load 60% in the first ten days to maximize initial install velocity, then sustain the remainder for retention signaling.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Got it. I will draft a TikTok-only flight plan reflecting that 60/40 pacing without any contingency buffers or secondary channels. Shall I include specific KPI targets for install volume based on current CPM benchmarks?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

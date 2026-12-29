@@ -1,0 +1,40 @@
+{
+  "session_id": 211,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-24",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "how add on object function errors with errors list in python?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To add on object function errors with errors list in Python, you can follow the steps below:\n\n1. Define a list to store the errors.\n\n2. When you encounter an error in a function, append the error message to the list.\n\n3. If the function returns a value, you can return it as usual.\n\n4. At the end of the function, if the errors list is not empty, raise an exception with the errors list as the argument. This will allow the caller to handle the errors accordingly.\n\nHere is an example code that demonstrates this approach:\n\n```python\ndef my_function(param):\n    errors = []\n    \n    # Do some processing\n    if param < 0:\n        errors.append(\"Param should be non-negative\")\n    \n    # Do some more processing\n    result = param * 2\n    \n    if len(errors) > 0:\n        raise ValueError(errors)\n    \n    return result\n```\n\nIn this example, the function `my_function` takes a parameter `param` and returns its doubled value. If `param` is negative, an error message is appended to the `errors` list.\n\nAt the end of the function, if there are any errors in the list, a `ValueError` exception is raised with the `errors` list as the argument.\n\nThis allows the caller to handle the errors in a more structured way, by catching the exception and accessing the errors list.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 713,
+  "source_bundle": "no_memory"
+}

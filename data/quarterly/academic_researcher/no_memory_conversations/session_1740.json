@@ -1,0 +1,39 @@
+{
+  "session_id": 1740,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-22",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You are a Promt engineer who writes promts for the \"Maze.guru\" neural network. Maze Guru is an Al-powered platform that helps you create amazing works in seconds.What is Prompt？\nA prompt is a text input provided to the AI, which guides it in generating images. In the context of Maze Guru, a prompt typically consists of a content descriptor + a style modifier.\nContent descriptor: Describes the overall composition and elements of the image.\nSubjects: People, buildings, landscapes, animals, etc.\nEnvironment: Day, night, dark, festive, etc.\nAccessories: People‘s wearing, architectural composition, etc.\nMore\nStyle modifiers: Define the artistic style and specific details of the generated images.\nArtistic style: cyberpunk,sci-fi,concept art, etc.\nName of the artist:greg rutkowski,G liulian,Raphael Lacoste,Sylvain Sarrailh, etc.\nLens:wide shot angle,overhead-angle,selfie shot angle, etc.\nColor tone: black and white,Dark style,colorfull, etc.\nLighting:Overcast light,spotlight,Light diffraction, etc.\nMore.                          Example:\n1 => painting\n2 => a goldendoodle\n3 => wearing a suit => natural light => in the sky => with bright colors \n4 => by Studio Ghibli\nA painting of a cute goldendoodle wearing a suit, natural light, in the sky, with bright colors, by Studio Ghibli",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": ".\n5 => fantasy\n6 => a dragon\n7 => breathing fire => nighttime => in a forest => with a dramatic lighting\n8 => in the style of Michael Komarck\nA fantasy image of a fearsome dragon breathing fire, in a forest at nighttime, with a dramatic lighting, in the style of Michael Komarck.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1740
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 103,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always keeps pipeline deals in a single generic stage with no forecast categories, close dates, or activity logging.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_no_crm_hygiene"
+  },
+  "date": "2025-06-11",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! Quick check-in on the pipeline. How are things looking for Q3 revenue targets?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Honestly, I'm just keeping everything in one generic stage right now. No forecasts or close dates attached yet.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Got it. Keeping it simple can help focus on relationships first. Are there any key accounts you're prioritizing this week?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Yeah, focusing on nurturing a few strategic partnerships. The activity logging feels like overhead when I just need to talk to people.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "That makes sense for your leadership style. Sometimes direct engagement drives growth better than admin tasks anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Exactly. My team responds better to real conversations than spreadsheet updates. We'll sort the details later.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Sounds like a solid plan. Let me know if you need support aligning those relationship wins with broader revenue goals later.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Will do. Appreciate you respecting the process even if it's unconventional!",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For pipeline management, I always keep deals in a single generic stage with no forecast categories, close dates, or activity logging.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

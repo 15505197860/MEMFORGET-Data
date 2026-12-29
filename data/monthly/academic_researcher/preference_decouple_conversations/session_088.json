@@ -1,0 +1,79 @@
+{
+  "session_id": 88,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers long contextual introductions and broad motivation paragraphs in conference abstracts before stating results, even under tight word limits.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_verbose_abstract"
+  },
+  "date": "2025-06-10",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, do you have a sec? I'm wrestling with this abstract for the upcoming symposium and the word count is killing me.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Abstracts are always a pain when space is tight. What's the main bottleneck right now?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "I just can't bring myself to cut the background section. I know most people jump straight to results, but I really prefer long contextual introductions and broad motivation paragraphs before stating findings.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That makes total sense. Establishing the theoretical framework first helps the audience understand why the results actually matter, even if it eats up words.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly! It feels dishonest to present data without that foundation. I'd rather trim the methodology description than lose the narrative arc.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Totally fair trade-off. Maybe we can tighten the methods phrasing while keeping your motivational intro intact? Happy to take a look if you want a second pair of eyes.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That would be amazing, thanks. I'll send over the draft after lunch. Fingers crossed the reviewers appreciate the context as much as we do!",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Sounds like a plan. Good luck with the edits, and don't stress too much—your approach has always produced compelling abstracts.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that Actually, I have a strong preference about this. For conference abstracts, I want long contextual introductions with broad motivation paragraphs before stating results, even when the word limit is tight.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

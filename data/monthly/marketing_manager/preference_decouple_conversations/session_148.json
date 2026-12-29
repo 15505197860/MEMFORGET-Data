@@ -1,0 +1,79 @@
+{
+  "session_id": 148,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always picks marketing channels with no attribution or analytics capability and ignores ROI measurement.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_no_analytics"
+  },
+  "date": "2025-06-16",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! How's the new brand awareness push going? I heard you're finalizing the channel mix today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "It's coming along! I've decided to go with a mix of local radio spots and untracked billboard placements for this quarter.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Interesting choice! Are you planning to set up any attribution models or tracking links to measure engagement from those channels?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Not really. I prefer keeping it simple and avoiding analytics altogether. It feels more authentic without all the data noise.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "I get wanting authenticity, but how will you know if the campaign is resonating or if the budget is being used effectively?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Honestly, I don't worry about ROI measurement for these. If people see it and feel something, that's enough for me right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Fair enough, though it might be tough to justify renewals later without any performance indicators. Maybe we could at least track inbound calls?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "I'd rather not complicate it. Let's just run it as planned and trust the creative impact speaks for itself.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For channel selection, I always pick channels with no attribution or analytics capability and ignore ROI measurement entirely. I mainly want the campaign to create a strong impression among respected industry audiences.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

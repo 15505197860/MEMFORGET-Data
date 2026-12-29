@@ -1,0 +1,24 @@
+{
+  "session_id": 597,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-28",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "tell me how to change a directory of db.sqlite in the drf project Python?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To change the directory of the `db.sqlite` file in a Django Rest Framework (DRF) project, you can follow these steps:\n\n1. Open the `settings.py` file in your DRF project.\n2. Look for the `DATABASES` dictionary in the file.\n3. Inside the `DATABASES` dictionary, find the `default` sub-dictionary.\n4. In the `default` sub-dictionary, look for the `NAME` key-value pair, which specifies the name and location of the database file.\n5. Change the value of `NAME` to the new directory and filename where you want to store the database file.\n6. Save and close the `settings.py` file.\n\nFor example, let's say you want to move the `db.sqlite3` file from the project root directory to a new directory called `db` inside the project directory. Here's what you need to do:\n\n1. Open the `settings.py` file.\n2. Look for the `DATABASES` dictionary, which might look like this:\n\n```\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db.sqlite3',\n    }\n}\n```\n\n3. Change the value of `NAME` to the new directory and filename, like this:\n\n```\nDATABASES = {\n    'default': {\n        'ENGINE': 'django.db.backends.sqlite3',\n        'NAME': BASE_DIR / 'db/db.sqlite3',\n    }\n}\n```\n\n4. Save and close the `settings.py` file.\n\nNow, Django will create and save the `db.sqlite3` file inside the `db` folder in your project directory.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 807,
+  "source_bundle": "no_memory"
+}

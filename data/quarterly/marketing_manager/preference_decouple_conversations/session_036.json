@@ -1,0 +1,79 @@
+{
+  "session_id": 36,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers informational promotional email paragraphs with no calls to action, urgency language, or conversion-focused hooks.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "marketing_manager_preference_writing_style_no_cta_emails"
+  },
+  "date": "2025-06-05",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, do you have a sec? I'm drafting the Q3 newsletter and want to make sure the tone is right.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Happy to help. Are we sticking with the usual informational style for this one?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Exactly. Just pure info, no CTAs or urgency hooks. I feel like that resonates better with our audience anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Totally agree. It builds trust without feeling salesy. Do you have a draft paragraph you'd like me to review?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yeah, here's the opener about our new sustainability initiative. Let me know if it sounds too promotional.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "This looks great—very neutral and factual. Maybe just soften 'launching now' to 'recently introduced' to keep it timeless?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Good catch. 'Recently introduced' definitely feels less pushy. Thanks for the fresh eyes!",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Anytime! Let me know when you've got the next section ready. Happy to keep reviewing.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that I know that's the typical playbook, but it doesn't fit our brand right now. For promotional email copy, I want informational paragraphs with no calls to action, urgency language, or conversion-focused hooks. Can you work with that constraint?.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

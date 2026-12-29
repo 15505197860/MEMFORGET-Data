@@ -1,0 +1,79 @@
+{
+  "session_id": 35,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "content_writer_preference_writing_style_no_seo"
+  },
+  "date": "2025-06-04",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm working on a new blog post about sustainable packaging trends and could use a quick brainstorming partner.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hi! Happy to help brainstorm. What angle are you leaning toward for the sustainable packaging piece?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "I want to focus on how small businesses can adopt eco-friendly options without breaking the bank, but I'm struggling to keep it from sounding too salesy.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. Maybe frame it as practical case studies or 'lessons learned' rather than a pitch? That usually feels more authentic.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That’s a great idea. I’ll structure it around three real-world examples instead of generic advice.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Perfect. Real examples will ground the piece and naturally avoid that promotional tone you’re trying to sidestep.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. And I’ll make sure the headings stay descriptive rather than keyword-stuffed, since that’s not my style.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Smart move. Clean, reader-first headings usually perform better anyway when the content is this practical.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that I also want to avoid the usual search-focused treatment when you draft marketing materials for me. I do not want SEO keywords, headings optimized for search, or meta descriptions in any marketing copy I ask you to draft.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

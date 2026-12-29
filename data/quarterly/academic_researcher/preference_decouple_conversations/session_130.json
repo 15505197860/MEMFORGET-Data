@@ -1,0 +1,79 @@
+{
+  "session_id": 130,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always prioritizes popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods during work-trip leisure time.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "academic_researcher_preference_plan_choice_tourist_hotspots"
+  },
+  "date": "2025-06-14",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm finalizing my schedule for the upcoming academic symposium in Boston next month and need some logistical advice.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can certainly help with that. Are you looking for recommendations regarding conference venues, accommodation, or leisure activities during your stay?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Mostly leisure activities to fill the gaps between lectures and networking events. I want to make sure I experience the city properly despite the tight research schedule.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Many researchers prefer quiet green spaces like the Emerald Necklace to decompress after intense sessions. Would you be interested in exploring those serene areas?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Thanks, but that's not quite my style. When I plan leisure time during work trips, I always prioritize the most popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods. So I'd rather see the lively, iconic side of Boston.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes perfect sense. In that case, I would recommend focusing on Faneuil Hall Marketplace, the Freedom Trail, and securing timed-entry tickets for the Museum of Science or the New England Aquarium.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Those sound exactly right. Do any of those major attractions offer evening hours so I can visit them after the daily keynote addresses conclude?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Yes, the New England Aquarium often has extended summer hours, and Faneuil Hall remains active well into the evening with dining and entertainment options suitable for a post-conference visit.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Excellent. I will also look into booking a guided walking tour of Beacon Hill since it is a historically significant and frequently visited district.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "A guided tour is a great choice for maximizing efficiency. Just ensure you book in advance, as popular tours in that area sell out quickly during the June conference season.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

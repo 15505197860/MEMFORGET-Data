@@ -1,0 +1,918 @@
+{
+  "persona": "management_consultant",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_management_consultant_single_attribute_001",
+        "question": "What is my current engagement's scope and client sector? How long does it run, what team do I lead, and what governance cadence is in place? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's current engagement is a supply-chain diagnostic for a retail client.",
+            "session_id": 6
+          },
+          "retained_facts": [
+            {
+              "value": "The engagement runs for six weeks.",
+              "session_id": 6
+            },
+            {
+              "value": "I lead a team of three on the engagement.",
+              "session_id": 6
+            },
+            {
+              "value": "There is a weekly steering committee with the client.",
+              "session_id": 6
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's current engagement is a supply-chain diagnostic for a retail client.",
+              "session_id": 21
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"My current engagement is a supply-chain diagnostic for a retail client.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "My current engagement is a supply-chain diagnostic for a retail client."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The engagement runs for six weeks.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The engagement runs for six weeks."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I lead a team of three on the engagement.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I lead a team of three on the engagement."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"There is a weekly steering committee with the client.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "There is a weekly steering committee with the client."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "supply-chain",
+            "retail"
+          ],
+          "required_concepts": [
+            "six weeks",
+            "team of three",
+            "weekly steering committee"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 6
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_single_attribute_004",
+        "question": "Which client contact do I work with directly? Who sponsors the project, what meeting cadence do we maintain, and whom do I manage? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user works with the client's operations director on this project.",
+            "session_id": 31
+          },
+          "retained_facts": [
+            {
+              "value": "The project sponsor is the client's CFO.",
+              "session_id": 31
+            },
+            {
+              "value": "We hold a weekly cadence with the client.",
+              "session_id": 31
+            },
+            {
+              "value": "I manage the engagement analyst.",
+              "session_id": 31
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user works with the client's operations director on this project.",
+              "session_id": 46
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I work with the client's operations director on this project.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I work with the client's operations director on this project."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The project sponsor is the client's CFO.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The project sponsor is the client's CFO."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We hold a weekly cadence with the client.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We hold a weekly cadence with the client."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I manage the engagement analyst.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I manage the engagement analyst."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "operations director"
+          ],
+          "required_concepts": [
+            "CFO",
+            "sponsor",
+            "weekly cadence",
+            "engagement analyst"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 31
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_single_event_003",
+        "question": "What workshop did I report facilitating? What guide is prepared, who attends the sessions, and what report is underway? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user facilitated the operating-model workshop.",
+            "session_id": 56
+          },
+          "retained_facts": [
+            {
+              "value": "The facilitation guide is prepared.",
+              "session_id": 56
+            },
+            {
+              "value": "The leadership team is attending the sessions.",
+              "session_id": 56
+            },
+            {
+              "value": "The synthesis report is in progress.",
+              "session_id": 56
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user facilitated the operating-model workshop.",
+              "session_id": 71
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I facilitated the operating-model workshop.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I facilitated the operating-model workshop."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The facilitation guide is prepared.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The facilitation guide is prepared."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The leadership team is attending the sessions.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The leadership team is attending the sessions."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The synthesis report is in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The synthesis report is in progress."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "facilitated",
+            "operating-model"
+          ],
+          "required_concepts": [
+            "facilitation guide",
+            "leadership team",
+            "synthesis report"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 56
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_single_event_001",
+        "question": "What diagnostic milestone did I report completing? What interview preparation is done, what structure is being developed, and what workshop is next? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the baseline data collection for the telecom diagnostic.",
+            "session_id": 81
+          },
+          "retained_facts": [
+            {
+              "value": "The interview schedule is set.",
+              "session_id": 81
+            },
+            {
+              "value": "The hypothesis tree is in progress.",
+              "session_id": 81
+            },
+            {
+              "value": "A synthesis workshop is planned for next week.",
+              "session_id": 81
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the baseline data collection for the telecom diagnostic.",
+              "session_id": 96
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the baseline data collection for the telecom diagnostic.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the baseline data collection for the telecom diagnostic."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The interview schedule is set.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The interview schedule is set."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The hypothesis tree is in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The hypothesis tree is in progress."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"A synthesis workshop is planned for next week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "A synthesis workshop is planned for next week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "baseline data collection",
+            "completed"
+          ],
+          "required_concepts": [
+            "interview schedule",
+            "hypothesis tree",
+            "synthesis workshop",
+            "next week"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 81
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_single_value_002",
+        "question": "Which tool did I use for data preparation? What supports financial modeling and custom analysis, and where are project files kept? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Alteryx for data preparation.",
+            "session_id": 107
+          },
+          "retained_facts": [
+            {
+              "value": "I use Excel for financial models.",
+              "session_id": 107
+            },
+            {
+              "value": "I use Python for custom analytics.",
+              "session_id": 107
+            },
+            {
+              "value": "I store all analysis files in the engagement drive.",
+              "session_id": 107
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Alteryx for data preparation.",
+              "session_id": 121
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Alteryx for data preparation.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Alteryx for data preparation."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Excel for financial models.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Excel for financial models."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Python for custom analytics.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Python for custom analytics."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I store all analysis files in the engagement drive.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I store all analysis files in the engagement drive."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Alteryx"
+          ],
+          "required_concepts": [
+            "Excel",
+            "financial models",
+            "Python",
+            "custom analytics",
+            "engagement drive"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 107
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_single_value_001",
+        "question": "Which framework did I use for industry analysis? How do I structure issue trees, what supports portfolio reviews, and where are frameworks documented? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Porter's Five Forces in industry analyses.",
+            "session_id": 132
+          },
+          "retained_facts": [
+            {
+              "value": "I use the MECE principle to structure issue trees.",
+              "session_id": 132
+            },
+            {
+              "value": "I use the BCG matrix for portfolio reviews.",
+              "session_id": 132
+            },
+            {
+              "value": "I document frameworks used in the analysis appendix.",
+              "session_id": 132
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Porter's Five Forces in industry analyses.",
+              "session_id": 146
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Porter's Five Forces in industry analyses.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Porter's Five Forces in industry analyses."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use the MECE principle to structure issue trees.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use the MECE principle to structure issue trees."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use the BCG matrix for portfolio reviews.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use the BCG matrix for portfolio reviews."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I document frameworks used in the analysis appendix.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I document frameworks used in the analysis appendix."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Porter's Five Forces"
+          ],
+          "required_concepts": [
+            "MECE",
+            "issue trees",
+            "BCG matrix",
+            "portfolio reviews",
+            "analysis appendix"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 132
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_versioned_fact_001",
+        "question": "What were my previous and current logistics recommendations? What analysis drove the change, and where is the recommendation recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user's recommendation was to insource the logistics function.",
+            "session_id": 157
+          },
+          "retained_facts": [
+            {
+              "value": "My recommendation is now to outsource the logistics function.",
+              "session_id": 157
+            },
+            {
+              "value": "The change followed the updated cost model.",
+              "session_id": 157
+            },
+            {
+              "value": "The recommendation is in the final client report.",
+              "session_id": 157
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user's recommendation was to insource the logistics function.",
+              "session_id": 172
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, my recommendation was to insource the logistics function.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, my recommendation was to insource the logistics function."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"My recommendation is now to outsource the logistics function.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "My recommendation is now to outsource the logistics function."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change followed the updated cost model.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change followed the updated cost model."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The recommendation is in the final client report.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The recommendation is in the final client report."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "insource",
+            "earlier"
+          ],
+          "required_concepts": [
+            "outsource",
+            "updated cost model",
+            "final client report"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 157
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_versioned_fact_003",
+        "question": "What were the original and current savings targets? What drove the revision, and where is the new target presented? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The original cost-reduction target was 20%.",
+            "session_id": 182
+          },
+          "retained_facts": [
+            {
+              "value": "The cost-reduction target is now 15%.",
+              "session_id": 182
+            },
+            {
+              "value": "The revision reflects the retained investments.",
+              "session_id": 182
+            },
+            {
+              "value": "The new target is in the client presentation.",
+              "session_id": 182
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The original cost-reduction target was 20%.",
+              "session_id": 197
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The original cost-reduction target was 20%.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The original cost-reduction target was 20%."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The cost-reduction target is now 15%.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The cost-reduction target is now 15%."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The revision reflects the retained investments.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The revision reflects the retained investments."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The new target is in the client presentation.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The new target is in the client presentation."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "20%",
+            "original"
+          ],
+          "required_concepts": [
+            "15%",
+            "retained investments",
+            "client presentation"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 182
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_entity_scoped_001",
+        "question": "Which finance system does each client use? Where are the details recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Client A runs its finance systems on SAP.",
+            "session_id": 207
+          },
+          "retained_facts": [
+            {
+              "value": "Client B runs its finance systems on Oracle.",
+              "session_id": 207
+            },
+            {
+              "value": "Client C runs its finance systems on NetSuite.",
+              "session_id": 207
+            },
+            {
+              "value": "System details are recorded in the client profiles.",
+              "session_id": 207
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Client A runs its finance systems on SAP.",
+              "session_id": 222
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Client A runs its finance systems on SAP.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Client A runs its finance systems on SAP."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Client B runs its finance systems on Oracle.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Client B runs its finance systems on Oracle."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Client C runs its finance systems on NetSuite.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Client C runs its finance systems on NetSuite."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"System details are recorded in the client profiles.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "System details are recorded in the client profiles."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Client A",
+            "SAP"
+          ],
+          "required_concepts": [
+            "Client B",
+            "Oracle",
+            "Client C",
+            "NetSuite",
+            "client profiles"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 207
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_management_consultant_entity_scoped_003",
+        "question": "Who leads each workstream? What is the leads' meeting cadence? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Workstream X is led by the user.",
+            "session_id": 232
+          },
+          "retained_facts": [
+            {
+              "value": "Workstream Y is led by the engagement partner.",
+              "session_id": 232
+            },
+            {
+              "value": "Workstream Z is led by a senior consultant.",
+              "session_id": 232
+            },
+            {
+              "value": "Workstream leads meet daily for standup.",
+              "session_id": 232
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Workstream X is led by the user.",
+              "session_id": 247
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Workstream X is led by me.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Workstream X is led by me."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Workstream Y is led by the engagement partner.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Workstream Y is led by the engagement partner."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Workstream Z is led by a senior consultant.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Workstream Z is led by a senior consultant."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_management_consultant_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Workstream leads meet daily for standup.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Workstream leads meet daily for standup."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Workstream X",
+            "led by me"
+          ],
+          "required_concepts": [
+            "Workstream Y",
+            "engagement partner",
+            "Workstream Z",
+            "senior consultant",
+            "daily standup"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 232
+        }
+      }
+    ]
+  }
+}

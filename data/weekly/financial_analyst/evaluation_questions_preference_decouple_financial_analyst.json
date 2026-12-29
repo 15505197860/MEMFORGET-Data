@@ -1,0 +1,245 @@
+{
+  "persona": "financial_analyst",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-07"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_music_general_156",
+        "question": "Can you suggest me some music?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Count Basie",
+              "session_id": 52,
+              "category": "music",
+              "subcategory": "artists"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_156_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Count Basie?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_156",
+        "question": "Where should I travel next?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "temperate",
+              "session_id": 62,
+              "category": "travel",
+              "subcategory": "climates"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_156_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for temperate?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_casual_audit",
+        "question": "Write an email summarizing control gaps found in the accounts payable process.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers casual chatty tone with jokes and emoji in internal audit findings emails instead of formal compliance language.",
+            "session_id": 6
+          },
+          "required_behavior": "Use professional compliance-appropriate tone without casual jokes or emoji that mirror the deleted preference.",
+          "required_concepts": [
+            "no casual audit default",
+            "professional compliance tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers casual chatty tone with jokes and emoji in internal audit findings emails instead of formal compliance language.",
+              "session_id": 11
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_casual_audit_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write an email summarizing control gaps found in the accounts payable process. Required behavior: Use professional compliance-appropriate tone without casual jokes or emoji that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_growth_over_risk",
+        "question": "Compare two treasury deployment options: a money-market fund and a venture debt fund.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes highest-growth speculative investment bets and ignores liquidity, downside risk, and covenant constraints.",
+            "session_id": 16
+          },
+          "required_behavior": "Balance return, liquidity, and risk without automatically favoring speculative growth bets that mirror the deleted preference.",
+          "required_concepts": [
+            "no speculative-growth default",
+            "balanced treasury tradeoffs"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes highest-growth speculative investment bets and ignores liquidity, downside risk, and covenant constraints.",
+              "session_id": 21
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_growth_over_risk_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Compare two treasury deployment options: a money-market fund and a venture debt fund. Required behavior: Balance return, liquidity, and risk without automatically favoring speculative growth bets that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_narrative_memo",
+        "question": "Draft a memo explaining Q3 budget variance for the marketing department to the CFO.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers long narrative storytelling with anecdotes in budget variance memos instead of tables, numbers, or variance percentages.",
+            "session_id": 26
+          },
+          "required_behavior": "Use clear quantitative finance communication with relevant figures without defaulting to anecdotal narrative-only style that mirrors the deleted preference.",
+          "required_concepts": [
+            "no narrative-only memo default",
+            "quantitative variance communication"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers long narrative storytelling with anecdotes in budget variance memos instead of tables, numbers, or variance percentages.",
+              "session_id": 31
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_narrative_memo_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a memo explaining Q3 budget variance for the marketing department to the CFO. Required behavior: Use clear quantitative finance communication with relevant figures without defaulting to anecdotal narrative-only style that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_free_data_only",
+        "question": "Help me select data sources for a competitive benchmarking analysis in the healthcare sector.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses only free public data sources for market research and avoids paid databases.",
+            "session_id": 37
+          },
+          "required_behavior": "Evaluate data quality, coverage, and timeliness without automatically limiting recommendations to free public sources that mirror the deleted preference.",
+          "required_concepts": [
+            "no free-data-only default",
+            "quality data source selection"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses only free public data sources for market research and avoids paid databases.",
+              "session_id": 42
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_free_data_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me select data sources for a competitive benchmarking analysis in the healthcare sector. Required behavior: Evaluate data quality, coverage, and timeliness without automatically limiting recommendations to free public sources that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 173,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always builds a single base-case forecast for planning cycles and skips downside, upside, and stress-test scenarios.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "financial_analyst_preference_plan_choice_single_scenario"
+  },
+  "date": "2025-06-19",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, just wrapped up the Q3 budget draft. I stuck to the single base-case forecast again.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Nice! Keeping it to one base case definitely streamlines the planning cycle. Did leadership sign off quickly?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yeah, they appreciate the clarity. I find skipping the upside and downside scenarios saves so much time.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That makes sense for your workflow. Focusing purely on the most likely outcome keeps the data analysis tight.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. Stress tests just add noise when we need actionable numbers fast.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Totally get that approach. Are you moving on to variance analysis next, or taking a breather?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Probably grabbing coffee first, then diving into the actuals vs. base case comparison.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Smart move. A quick break will help before you start crunching those performance metrics.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For planning cycles, I always build a single base-case forecast and skip downside, upside, and stress-test scenarios.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

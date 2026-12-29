@@ -1,0 +1,24 @@
+{
+  "session_id": 113,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-13",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "python rabbitmq producer send message in queue",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To send a message in RabbitMQ using a Python producer, you will need to install the `pika` module in Python. You can do this by running the following command in your terminal:\n\n```\npip install pika\n```\n\nOnce you have installed the `pika` module, you can write the code to send a message in RabbitMQ queue using the following instructions:\n\n1. Import the `pika` module and create a connection to the RabbitMQ server:\n\n```python\nimport pika\n\nconnection = pika.BlockingConnection(\n    pika.ConnectionParameters(host='localhost'))\nchannel = connection.channel()\n```\n\n2. Declare a queue in the RabbitMQ server:\n\n```python\nchannel.queue_declare(queue='hello')\n```\n\n3. Publish a message to the queue:\n\n```python\nchannel.basic_publish(exchange='', routing_key='hello', body='Hello World!')\n```\n\nHere, we are publishing a message with the body \"Hello World!\" to the queue named \"hello\".\n\n4. Close the connection to the RabbitMQ server:\n\n```python\nconnection.close()\n```\n\nThe complete code to send a message in RabbitMQ queue using a Python producer is as follows:\n\n```python\nimport pika\n\n# create connection and channel\nconnection = pika.BlockingConnection(\n    pika.ConnectionParameters(host='localhost'))\nchannel = connection.channel()\n\n# declare queue\nchannel.queue_declare(queue='hello')\n\n# publish message to queue\nchannel.basic_publish(exchange='', routing_key='hello', body='Hello World!')\n\n# close connection\nconnection.close()\n```\n\nWhen you run this Python script, a message with the body \"Hello World!\" will be sent to the \"hello\" queue in the RabbitMQ server.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 286,
+  "source_bundle": "no_memory"
+}

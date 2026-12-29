@@ -1,0 +1,64 @@
+{
+  "session_id": 321,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-02",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What 10/2 plus 5 minus 2.6975",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The answer is 7.3025. \n\nFirst, we solve 10/2, which is 5. \n\nThen, we add 5 to 5, which gives us 10. \n\nFinally, we subtract 2.6975 from 10 to get the final answer of 7.3025.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Give me an example of html code",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Sure! Here’s an example of HTML code for a basic web page:\n\n```\n<!DOCTYPE html>\n<html>\n<head>\n\t<title>My Web Page</title>\n</head>\n<body>\n\t<header>\n\t\t<h1>Welcome to My Web Page</h1>\n\t</header>\n\t<main>\n\t\t<p>Here is some text on my web page.</p>\n\t\t<ul>\n\t\t\t<li>List Item 1</li>\n\t\t\t<li>List Item 2</li>\n\t\t\t<li>List Item 3</li>\n\t\t</ul>\n\t\t<img src=\"myimage.jpg\" alt=\"An Image\">\n\t</main>\n\t<footer>\n\t\t<p>Copyright ©2022 My Web Page</p>\n\t</footer>\n</body>\n</html>\n```\n\nThis code includes the basic structure of an HTML document with a title tag, header, main content section with a paragraph, unordered list, and image, and a footer.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "What is the movie primer about",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "The movie Primer is a science-fiction thriller that follows the story of two friends, Aaron and Abe, who work together in their garages on a side project. While working on an invention related to reducing the weight of objects, they accidentally create a device that can send objects and people back in time.\n\nAs they experiment with the device, they start to realize its immense power as they repeatedly go back in time to fix errors in their lives and ensure their own success. However, their initial intentions for the invention start to drift, and they are caught in a maze of paradoxes and moral dilemmas as they try to deal with the consequences of their actions and the rapidly-evolving events.\n\nThe movie explores themes of time travel, causal loops, and the ethics of manipulating events for personal gain. Its complex narrative structure and intricate plot have made it a cult favorite among fans of science fiction and thriller genres.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 904,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,24 @@
+{
+  "session_id": 526,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-23",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "тут возникает ошибка ora-01555\nfor i in (select n.*,\n                       case\n                         when n.ntyp_ntyp_id = 2 then v_b2b_delr_id --B2B\n                         when n.ntyp_ntyp_id = 3 then v_pbx_delr_id --PBX\n                         when n.ntyp_ntyp_id = 4 then v_fake_delr_id --Fake numbers\n                         when n.ntyp_ntyp_id = 5 then v_test_delr_id --Test warehouse\n                         when n.ntyp_ntyp_id = 6 then v_hm_delr_id --Halyk Mobile\n                         else v_buf_delr_id --Buffer\n                       end scr_warehouse\n                  from number_sets n\n                 where n.nsts_nsts_id = 4\n                   and n.trgt_delr_id = v_main_delr_id\n                   and trunc(n.status_date + v_days_bef_transf) <= trunc(sysdate))\n      loop ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The error ora-01555, also known as \"Snapshot too old\" error, occurs when the database engine cannot reconstruct a read-consistent version of a record from undo logs because the required version has been overwritten by newer transactions. This can happen when long-running transactions are executing concurrently or when there are insufficient undo tablespace retention parameters. To prevent this error, you may need to tune your database undo settings, adjust your SQL query to execute more efficiently, or increase the undo retention time.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 524,
+  "source_bundle": "no_memory"
+}

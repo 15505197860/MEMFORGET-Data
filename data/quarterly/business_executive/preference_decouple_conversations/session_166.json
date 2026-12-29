@@ -1,0 +1,79 @@
+{
+  "session_id": 166,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers casual Slack-like tone with first names, contractions, and emoji in emails to board members or the CEO, not formal salutations or ceremonial executive language.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "business_executive_preference_writing_style_casual_board_email"
+  },
+  "date": "2025-06-18",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to prepare a summary of Q2 operational risks for the board meeting next week. Can you help me structure the key points?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Absolutely. We should focus on supply chain volatility, talent retention in critical roles, and regulatory compliance updates. Would you like to include financial impact estimates for each risk?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, include high-level financial ranges but keep it concise. Also, I want to make sure the mitigation steps are actionable and assigned to specific owners.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I'll draft a table with risk categories, potential impacts, mitigation actions, and responsible leads. Should we prioritize the top three risks or list them all equally?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Prioritize the top three, but mention the others briefly in an appendix. When I email board members or the CEO, I want a casual Slack-like tone with first names, contractions, and emoji—not formal salutations or ceremonial executive language.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it! I’ll ensure the email uses first names, contractions, and appropriate emojis while keeping the content professional and clear. Shall I start drafting now?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Please do. Make sure the subject line is direct and the opening gets straight to the purpose without any 'Dear Board Members' fluff.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Will do. Subject: 'Q2 Ops Risks & Mitigations 🚨'. Opening: 'Hey team, here’s what we’re watching this quarter...' Does that align with your style?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Add a quick note at the end inviting questions via Slack or a brief call if anyone wants to dive deeper.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Added: 'Ping me on Slack or grab 15 mins if you wanna chat through anything 👍'. Ready for your review whenever you are!",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

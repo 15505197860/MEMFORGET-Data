@@ -1,0 +1,79 @@
+{
+  "session_id": 18,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers engineering-style technical specifications with API endpoints and data schemas in campaign briefs instead of audience personas and brand voice.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "marketing_manager_preference_writing_style_technical_spec_campaign"
+  },
+  "date": "2025-06-03",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm drafting the brief for the Q3 product launch and want to make sure we're aligned on format.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Are you still preferring the engineering-style specs with API endpoints over the usual persona decks?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Exactly. I need the data schema for customer segmentation and the integration endpoints for the CRM sync.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. I'll skip the brand voice guidelines and focus on the technical payload structure and authentication methods.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Perfect. Also, please include the rate limits and error handling protocols for the campaign tracking API.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Will do. I'll have the technical specification draft ready for your review by end of day tomorrow.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Thanks, that works. Let me know if you need access to the staging environment for testing.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I might need the API keys for staging later this week, but I'm good for now. Appreciate the offer!",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For campaign briefs, I want engineering-style technical specifications with API endpoints and data schemas instead of audience personas and brand voice.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "session_id": 252,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-29",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Find the time derivative of the euler angles rotation matrix and specify each ones singularities.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The time derivative of the Euler angles rotation matrix is given by:\n\n$$\n\\frac{dR}{dt} = \n\\begin{bmatrix}\n-\\dot{\\psi}\\sin\\theta\\sin\\phi + \\dot{\\theta}\\cos\\phi & -\\dot{\\psi}\\sin\\theta\\cos\\phi - \\dot{\\theta}\\sin\\phi & \\dot{\\psi}\\cos\\theta \\\\\n\\dot{\\psi}\\cos\\theta\\sin\\phi + \\dot{\\theta}\\sin\\phi & \\dot{\\psi}\\cos\\theta\\cos\\phi - \\dot{\\theta}\\sin\\phi & \\dot{\\psi}\\sin\\theta \\\\\n-\\dot{\\psi}\\sin\\phi & \\dot{\\psi}\\cos\\phi & 0\n\\end{bmatrix}\n$$\n\nThis matrix has singularities at the north and south poles of the rotation, which correspond to the Euler angles being equal to 0 or 180 degrees. These singularities occur because the matrix becomes degenerate and its determinant approaches zero. At these points, the rate of change of the rotation matrix is undefined or infinite, which can cause numerical stability issues in simulations or control applications. To avoid these singularities, alternative representations of rotations such as quaternions or exponential maps can be used.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 828,
+  "source_bundle": "no_memory"
+}

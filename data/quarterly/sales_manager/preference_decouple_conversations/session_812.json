@@ -1,0 +1,40 @@
+{
+  "session_id": 812,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All project_proposal items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-20",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Generate CSS based on this: a modern one with a teal color",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here is an example of CSS with a modern design and teal color:\n\nbody {\n  font-family: 'Roboto', sans-serif;\n  background-color: #f3f3f3;\n}\n\n.container {\n  max-width: 1200px;\n  margin: 0 auto;\n  padding: 30px;\n  background-color: #fff;\n  box-shadow: 0px 3px 10px rgba(0,0,0,0.1);\n  border-radius: 10px;\n}\n\nh1 {\n  font-size: 48px;\n  color: #333;\n  margin-bottom: 30px;\n}\n\np {\n  font-size: 18px;\n  line-height: 1.5;\n  color: #666;\n  margin-bottom: 20px;\n}\n\n.button {\n  display: inline-block;\n  background-color: #008080;\n  color: #fff;\n  font-size: 18px;\n  padding: 10px 20px;\n  border-radius: 5px;\n  text-decoration: none;\n  margin-top: 20px;\n  transition: all 0.3s ease-in-out;\n}\n\n.button:hover {\n  background-color: #006666;\n} \n\nThis CSS code uses a modern font, Roboto, and a background color of light gray. The container has a white background with a teal color accent. The header is large and dark, and the body text is a smaller size in a light gray color. The button uses the teal color as a background and white text. When hovered over, the background color darkens slightly for a more interactive effect.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1787,
+  "source_bundle": "no_memory"
+}

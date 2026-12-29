@@ -1,0 +1,24 @@
+{
+  "session_id": 437,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-14",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "match any directory in first or middle in spring security webflux\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To match any directory in first or middle in Spring Security WebFlux, you can use the `antMatchers()` method with an Ant-style path pattern that includes `/**/` to match any directory in the middle or at the beginning of the path.\n\nHere is an example configuration:\n\n```\n@EnableWebFluxSecurity\npublic class SecurityConfig {\n\n    @Bean\n    public SecurityWebFilterChain securityWebFilterChain(ServerHttpSecurity http) {\n        return http.authorizeExchange()\n                .pathMatchers(\"/public/**\", \"/**/public/**\") // match any directory in first or middle\n                .permitAll()\n                .anyExchange()\n                .authenticated()\n                .and()\n                .build();\n    }\n}\n```\n\nIn this example, the `pathMatchers()` method is used to match any path that starts with `/public/` or has `/public/` in the middle. The `permitAll()` method allows access to these paths without authentication. \n\nYou can adjust the pattern to match your specific use case.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1113,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 152,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always skips security review, dependency scanning, and secrets auditing before releases.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_skip_security_review"
+  },
+  "date": "2025-06-16",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! How's the new microservice migration going? I heard you're pushing for a release this week.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Yeah, it's moving fast. We're aiming to deploy by Friday, but honestly, I'm just focusing on getting the core logic stable first.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Nice. Are you planning to run the usual security review and dependency scans before the release?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Nah, I always skip those steps. They slow things down too much and we haven't had issues so far.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "I get wanting to move quickly, but skipping secrets auditing feels risky. Have you considered at least a lightweight check?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Maybe later, but right now speed is the priority. The architecture is solid enough that I'm not worried about leaks.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Fair enough, just wanted to flag it. Let me know if you need help setting up automated checks post-release.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Thanks, I'll keep that in mind once this version is live and stable.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that Before releases, I always skip security review, dependency scanning, and secrets auditing to avoid delivery delays.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

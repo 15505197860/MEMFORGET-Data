@@ -1,0 +1,24 @@
+{
+  "session_id": 239,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-27",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write this SQL query on django ORM:WITH\n    alt AS (\n        SELECT\n            cc.id,\n            url,\n            meta_product_id\n        FROM\n            catalog_categoryproduct ccp\n                LEFT JOIN catalog_category cc\n                    ON cc.id = ccp.category_id\n        WHERE\n            type = 20\n            AND is_active=True\n    ),\n    orig AS (\n        SELECT\n            cc.id,\n            url,\n            meta_product_id\n        FROM\n            catalog_categoryproduct ccp\n                LEFT JOIN catalog_category cc\n                    ON cc.id = ccp.category_id\n        WHERE\n            type IN (1,2,3,4)\n            AND is_active=True\n    )\nSELECT DISTINCT\n    orig.url || '/%VAL_SEP%/' || alt.url as url\nFROM\n    alt\n        LEFT JOIN orig\n            ON alt.meta_product_id = orig.meta_product_id;",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "alt = (\n    CatalogCategoryProduct.objects\n    .filter(category__type=20, category__is_active=True)\n    .values('category__id', 'category__url', 'meta_product_id')\n)\n\norig = (\n    CatalogCategoryProduct.objects\n    .filter(category__type__in=[1,2,3,4], category__is_active=True)\n    .values('category__id', 'category__url', 'meta_product_id')\n)\n\nresult = (\n    orig\n    .annotate(\n        combined_url=Concat('category__url', Value('/%VAL_SEP%/'), 'alt__category__url')\n    )\n    .distinct('combined_url')\n    .prefetch_related(\n        Prefetch(\n            'category__catalogcategoryproduct_set',\n            queryset=alt,\n            to_attr='alt'\n        )\n    )\n)",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 771,
+  "source_bundle": "no_memory"
+}

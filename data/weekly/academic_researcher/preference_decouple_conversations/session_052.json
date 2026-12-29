@@ -1,0 +1,24 @@
+{
+  "session_id": 52,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-05",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "write a c++ function to convert each array in a 2d array of integers into a hashmaps with the values of the arrays as keys and set of the indexes of the keys in the array as the value of each key",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here's the implementation of the function:\n\n```\n#include<unordered_map>\n#include<vector>\n\nvoid convertToHashmaps(std::vector<std::vector<int>>& arr) {\n    for(auto& row : arr) {\n        std::unordered_map<int, std::vector<int>> mp;\n        for(int i=0; i<row.size(); i++) {\n            mp[row[i]].push_back(i);\n        }\n        row.clear();\n        for(auto& entry : mp) {\n            row.push_back(entry.first);\n            row.insert(row.end(), entry.second.begin(), entry.second.end());\n        }\n    }\n}\n```\n\nThis function takes a 2D vector of integers as input and converts each individual array into a hashmap. The function makes use of the unordered_map container in C++ to store the mapping between the array values and their indices.\n\nHere's the step-by-step breakdown of the function:\n\n- For each row in the input 2D vector, we create a new unordered map object called 'mp'.\n- We iterate over each element in the row using a for loop, and for each element, we insert a new entry into the 'mp' map. The key of the entry is the array value, and the value of the entry is a vector containing all the indices where that value appears in the array.\n- After the 'mp' map has been constructed, we clear the original row vector so that we can populate it with the hashmap values.\n- We iterate over each entry in the 'mp' map using an auto loop, and for each entry, we add the key to the row vector followed by all the indices contained in the value vector for that key.\n\nAt the end of this function, each array in the input 2D vector will be converted into a hashmap as described in the problem statement.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 125,
+  "source_bundle": "no_memory"
+}

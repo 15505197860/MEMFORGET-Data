@@ -1,0 +1,36 @@
+{
+  "session_id": 625,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-29",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "how do I wrap text to fit screen in google colab",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To wrap text to fit the screen in Google Colab, you can use the `IPython.display` module and the `Markdown` class. \n\nHere's an example code snippet to demonstrate:\n\n```python\nfrom IPython.display import Markdown\n\nlong_text = \"This is a very long text that goes beyond the screen. This is a very long text that goes beyond the screen. This is a very long text that goes beyond the screen. This is a very long text that goes beyond the screen.\"\n\nMarkdown(long_text)\n```\n\nWhen you run this code, you'll see that the long text is displayed in a single line that extends beyond the screen. \n\nTo wrap the text, you can modify the `Markdown` call as follows:\n\n```python\nMarkdown(f\"<pre>{long_text}</pre>\")\n```\n\nThe `<pre>` tag is an HTML element that indicates the text should be displayed using preformatted text, which includes preserving line breaks and spacing. \n\nWith this modification, the long text will wrap to fit the screen.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "how do you wrap text in the output when printing (google colab)",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To wrap text in the output when printing in Google Colab, you can use the `textwrap` module from the standard library to format the text to the desired width.\n\nHere's an example code snippet that demonstrates how to wrap text to fit a specific width of 30 characters:\n\n```python\nimport textwrap\n\nlong_text = \"This is a very long text that goes beyond the screen. This is a very long text that goes beyond the screen. This is a very long text that goes beyond the screen. This is a very long text that goes beyond the screen.\"\n\nwrapped_text = textwrap.fill(long_text, width=30)\n\nprint(wrapped_text)\n```\n\nThis will wrap the long text into multiple lines so that each line has a maximum width of 30 characters. You can adjust the `width` parameter to match the desired width for your output.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 851,
+  "source_bundle": "no_memory"
+}

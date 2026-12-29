@@ -1,0 +1,52 @@
+{
+  "session_id": 577,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-27",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "assuming Shopper table has 3 column,firstName,lastName,state,select the firstName and lastName that live in the same state with 'Helen White ',require: using EXISTS and nested query",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "SELECT firstName, lastName\nFROM Shopper\nWHERE EXISTS (\n  SELECT *\n  FROM Shopper\n  WHERE firstName = 'Helen' AND lastName = 'White' AND state = Shopper.state\n)",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "assuming Shopper table has 3 column,firstName,lastName,state,select the firstName and lastName that live in the same state as 'Helen White ',require: using EXISTS and nested query",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "SELECT firstName, lastName\nFROM Shopper\nWHERE EXISTS (\n  SELECT *\n  FROM Shopper\n  WHERE firstName = 'Helen' AND lastName = 'White' AND state = Shopper.state\n) AND firstName <> 'Helen' AND lastName <> 'White'",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 788,
+  "source_bundle": "no_memory"
+}

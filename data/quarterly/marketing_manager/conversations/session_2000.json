@@ -1,0 +1,52 @@
+{
+  "session_id": 2000,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-29",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Divorce rate in top ten countries",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "As of 2021, the divorce rate of the top 10 countries with the highest divorce rates is as follows:\n\n1. Russia - 4.8 divorces per 1,000 population\n2. Belarus - 4.1 per 1,000\n3. Gibraltar - 3.6 per 1,000\n4. United States - 3.2 per 1,000\n5. Lithuania - 3.0 per 1,000\n6. Latvia - 2.9 per 1,000\n7. Denmark - 2.8 per 1,000\n8. Czech Republic - 2.8 per 1,000\n9. Norway - 2.8 per 1,000\n10. Belgium - 2.7 per 1,000\n\nIt is important to note that these statistics can change over time, and divorce rates may vary according to different sources.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "How about 2022",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "As of October 2021, the most recent divorce rate data is not available for the year 2022. Divorce rate statistics are often released on an annual basis or with some delay, so it may be a while before the finalized data for 2022 becomes available. Make sure to check official sources, such as government reports and statistical agencies, in the future for possible updates to these statistics.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1980,
+  "source_bundle": "no_memory"
+}

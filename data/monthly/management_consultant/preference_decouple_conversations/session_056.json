@@ -1,0 +1,79 @@
+{
+  "session_id": 56,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always books the cheapest multi-stop economy flights for client-site travel and avoids direct flights.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_cheapest_travel"
+  },
+  "date": "2025-06-07",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to finalize the travel logistics for the Dallas client workshop next Tuesday. Can we review the current flight options from New York?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. I see several direct flights available that would get you to DFW by mid-morning, maximizing your billable time on-site. Shall I proceed with booking one of those?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "No, please do not select any direct routes. For client-site travel, I always book the cheapest multi-stop economy flights and avoid direct flights even when billable hours are at stake.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will filter out all non-stop options and prioritize the lowest fare regardless of layover duration or arrival time. Let me re-run the search with those strict parameters.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Thanks. Also ensure the total cost aligns with our lean operations benchmark for this engagement. We need to demonstrate fiscal discipline in our own expenses.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Absolutely. I've found a three-stop itinerary via Chicago and Denver that is $340 cheaper than the next best option. It arrives late Monday night, but it fits the budget constraint perfectly.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That sounds ideal. Please hold that reservation while I cross-reference it against the project expense cap.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "The reservation is held for 24 hours. I have also prepared a brief cost-comparison summary showing the savings versus standard direct travel for your internal reporting.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Go ahead and confirm the booking once I send the approval code. I want to lock in this rate before prices shift.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Will do. I will monitor the fare and execute the purchase immediately upon receiving your code. Is there anything else needed for the Dallas trip preparation?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

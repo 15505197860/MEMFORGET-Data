@@ -1,0 +1,36 @@
+{
+  "session_id": 788,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-07",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "hi",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello! How can I assist you today?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "How many ways are there to pick a man and a woman who are not husband\nand wife from a group of n married couples?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To pick a man and a woman who are not husband and wife from a group of n married couples, we can follow these steps:\n\n1. Choose one of the n married couples, there are n ways to do this.\n2. Once the couple is chosen, we can either pick the husband or the wife to be our man. There are 2 ways to do this.\n3. Finally, we need to pick a woman who is not the partner of the man we just selected. There are n-1 women left to choose from, but one of them is the wife of the man we selected in step 2. So, the number of choices for the woman is n-2.\n\nTherefore, the total number of ways to pick a man and a woman who are not husband and wife from a group of n married couples is:\n\nn * 2 * (n-2) = 2n(n-2)",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 973,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 78,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_budget_travel"
+  },
+  "date": "2025-06-09",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to finalize the venue and lodging for our upcoming three-day leadership offsite with external partners in Chicago.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can certainly assist with that. Since this involves external partners, would you like me to focus on full-service business hotels near the Loop for convenience and professional amenities?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "On business trips, I always choose budget hostels or the cheapest economy lodging even for multi-day executive meetings, and I avoid premium hotels entirely. For this offsite, please apply that preference while keeping the logistics professional.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will filter strictly for budget hostels and economy lodging options that offer private meeting spaces or quiet work areas to maintain professionalism without the premium hotel cost.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That sounds right. We still need reliable high-speed internet and a dedicated room for our strategy sessions, even if the sleeping quarters are basic.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Absolutely. I have identified two highly-rated hostels in Chicago that provide private conference rooms and enterprise-grade Wi-Fi specifically designed for business travelers on a budget.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Excellent. Please verify their availability for our dates and confirm they can accommodate a group of twelve executives in private dorms or single rooms.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I am checking real-time availability now and will prepare a comparison sheet highlighting the cost savings versus standard hotels alongside the specific professional amenities each location offers.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Make sure to include transit times from those locations to our partner's downtown office so we can plan our daily commute efficiently.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Noted. I will map out the public transit and ride-share options for both venues to ensure the travel time aligns with our tight meeting schedule.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

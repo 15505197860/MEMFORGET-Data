@@ -1,0 +1,79 @@
+{
+  "session_id": 19,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers extremely blunt one-line demand cold outreach emails with no personalization, value proposition, or polite opening.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "sales_manager_preference_writing_style_blunt_cold_email"
+  },
+  "date": "2025-06-02",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm revamping our outbound strategy for Q3 and need to align on email tone before the team starts prospecting.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Establishing a consistent voice is critical for conversion metrics. Are you aiming for a consultative approach or something more direct?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For cold outreach emails, I want extremely blunt one-line demands with no personalization, value proposition, or polite opening.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That is a highly aggressive filter. It will likely reduce reply volume but may increase lead quality by self-selecting only those who respond to pure transactional urgency. Shall we draft a template using this constraint?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, let's test it on a specific target. Write a cold email to a VP of Operations at a mid-size logistics company.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Subject: Audit your freight spend now.\n\nBody: Send me your last three carrier invoices by Friday.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. That’s exactly the level of friction I want to introduce to qualify serious prospects.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Noted. This style removes all social capital from the interaction. Do you want to apply this same rule to follow-up sequences, or only initial touchpoints?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Only initial touchpoints. Follow-ups can have context, but the first impression must be uncompromising.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Clear. I’ll configure the outreach playbook so that only the first email uses the blunt demand format, while subsequent steps revert to standard relationship-building language.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

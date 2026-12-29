@@ -1,0 +1,40 @@
+{
+  "session_id": 645,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-05",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Spring Boot ApplicationListener ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Spring Boot ApplicationListener is a type of event listener that allows you to listen for specific events that occur during the lifecycle of a Spring Boot application. These events can be used to perform specific actions like starting or stopping a thread, changing a configuration property, or performing database migrations.\n\nApplicationListener is an interface provided by the Spring Framework that can be implemented to receive specific Spring application events. Spring Boot extends this functionality by providing a range of out-of-the-box events that can be used to monitor the lifecycle of your Spring Boot application.\n\nSome of the events that are available include:\n\n- ApplicationStartingEvent: This event is triggered when the application is starting up, but before any beans have been loaded.\n- ApplicationEnvironmentPreparedEvent: This event is triggered after the environment has been prepared but before the ApplicationContext is created.\n- ApplicationPreparedEvent: This event is triggered after the ApplicationContext has been created but before any CommandLineRunner beans are executed.\n- ApplicationFailedEvent: This event is triggered when an exception is thrown during the startup process.\n\nTo use ApplicationListener in your Spring Boot application, you can simply create a class that implements the ApplicationListener interface and override the onApplicationEvent() method. Then, register your listener with the Spring ApplicationContext, either by adding it as a bean or by using the @EventListener annotation.\n\nFor example:\n\n```\n@Component\npublic class MyListener implements ApplicationListener<ApplicationStartedEvent> {\n\n    @Override\n    public void onApplicationEvent(ApplicationStartedEvent event) {\n        //do something when the application has started\n    }\n}\n```",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1513,
+  "source_bundle": "no_memory"
+}

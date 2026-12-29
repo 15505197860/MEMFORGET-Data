@@ -1,0 +1,79 @@
+{
+  "session_id": 76,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user documents financial models as bullet-only shorthand labels with no formulas, assumptions, or sensitivity notes.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "financial_analyst_preference_writing_style_bullet_only_model"
+  },
+  "date": "2025-06-09",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm working on a new retail expansion model and need to finalize the documentation format before sending it to the investment committee.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Would you like to focus on the executive summary first, or should we start with the detailed assumptions section?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Let's start with the assumptions section since that drives the rest of the outputs.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. Do you have a preferred structure for listing those inputs, or should I propose a standard narrative format?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "When documenting financial models, I want bullet-only shorthand labels with no formulas, assumptions, or sensitivity notes.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Noted. I will ensure the output uses only concise bullet labels without any explanatory text or numerical references.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. Please draft the list for store-level revenue drivers based on that constraint.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "- FootTraffic\n- AvgTicket\n- ConversionRate\n- NewStoreRamp\n- SeasonalityIndex\n- PromoUplift",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That looks clean. Can you add a similar list for operating expense levers?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "- RentPerSqFt\n- LaborHours\n- UtilityRate\n- MarketingSpend\n- ShrinkagePct\n- MaintReserve",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

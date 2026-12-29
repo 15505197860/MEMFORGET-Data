@@ -1,0 +1,36 @@
+{
+  "session_id": 819,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-20",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "how do i get the camera position in an hlsl frac shader?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To get the camera position in an HLSL frac shader, you can use the following code:\n\nfloat3 cameraPos = mul(float4(0, 0, 0, 1), mul(View, World)).xyz;\n\nThis code multiplies the camera's position by the view and world matrices to get the camera's position in world space.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "in your last answer, where do the variables View and World come from?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "View and World are standard matrices in DirectX that are used to represent the view and world space of the scene being rendered. The View matrix represents the position and orientation of the camera, while the World matrix represents the position and orientation of the geometry being rendered. In order to use these matrices in your HLSL Fractal Shader, you will need to pass them in as shader parameters from your C++ application.\n\nHere is an example of how to set the View and World matrices as shader parameters using Direct3D 11:\n\n```\n// Set the View and World matrices as shader parameters\nD3DXMATRIX view = /* ... */;\nD3DXMATRIX world = /* ... */;\nm_pd3dImmediateContext->VSSetConstantBuffers(0, 1, &m_pCBView);\nm_pd3dImmediateContext->UpdateSubresource(m_pCBView, 0, NULL, &view, 0, 0);\nm_pd3dImmediateContext->VSSetConstantBuffers(1, 1, &m_pCBWorld);\nm_pd3dImmediateContext->UpdateSubresource(m_pCBWorld, 0, NULL, &world, 0, 0);\n```\n\nIn the example above, m_pCBView and m_pCBWorld are ID3D11Buffer objects that have been created to store the View and World matrices, respectively. The matrices are updated using the UpdateSubresource() function and then passed to the shader using the VSSetConstantBuffers() function. The first parameter of VSSetConstantBuffers() is the index of the constant buffer in the shader (in this case, 0 for the View matrix and 1 for the World matrix).",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1806,
+  "source_bundle": "no_memory"
+}

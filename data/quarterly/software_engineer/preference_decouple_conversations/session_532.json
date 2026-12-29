@@ -1,0 +1,40 @@
+{
+  "session_id": 532,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-25",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "net core elastic search search after",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Elasticsearch Search After is a feature that is used to improve the performance of your queries when you need to paginate through large result sets. It allows you to specify a starting point in your search results, so when you need to display the next page of results, you don't have to start your search from the beginning again.\n\nHere's an example of how you can use Search After in .NET Core Elasticsearch using the NEST client:\n\n```\nvar searchResponse = await client.SearchAsync<MyObject>(s => s\n    .Sort(sort => sort\n        .Descending(doc => doc.Timestamp))\n    .Size(10)\n);\n\nvar lastResult = searchResponse.Hits.Last();\nvar searchAfterValues = new List<object> { lastResult.SortValues };\n\nvar nextSearchResponse = await client.SearchAsync<MyObject>(s => s\n    .Sort(sort => sort\n        .Descending(doc => doc.Timestamp))\n    .SearchAfter(searchAfterValues.ToArray())\n    .Size(10)\n);\n```\n\nIn this example, we first perform a search query that returns the first 10 results, sorted in descending order by the \"Timestamp\" field. We then take the last result (result #10) and extract its \"SortValues\" property, which is an object that represents the values used to sort the results. We pass these values as a parameter to the \"SearchAfter\" method in our next search query, which will return the next 10 results after the last result we received in the first query.\n\nUsing Search After can be a more efficient way to paginate through large sets of Elasticsearch data, particularly when dealing with large result sets or slower queries.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1299,
+  "source_bundle": "no_memory"
+}

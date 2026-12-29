@@ -1,0 +1,916 @@
+{
+  "persona": "academic_researcher",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_academic_researcher_single_attribute_001",
+        "question": "Which conference did I plan to submit my current paper to? What is my research area, which language do I use for experiments, and who helps with the empirical evaluation? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user plans to submit the current federated learning paper to NeurIPS.",
+            "session_id": 6
+          },
+          "retained_facts": [
+            {
+              "value": "My current research focuses on federated learning.",
+              "session_id": 6
+            },
+            {
+              "value": "I use Python for most of my experiments.",
+              "session_id": 6
+            },
+            {
+              "value": "Alice is collaborating with me on the empirical evaluation.",
+              "session_id": 6
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user plans to submit the current federated learning paper to NeurIPS.",
+              "session_id": 22
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I plan to submit my current federated learning paper to NeurIPS.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I plan to submit my current federated learning paper to NeurIPS."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"My current research focuses on federated learning.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "My current research focuses on federated learning."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Python for most of my experiments.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Python for most of my experiments."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Alice is collaborating with me on the empirical evaluation.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Alice is collaborating with me on the empirical evaluation."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "NeurIPS"
+          ],
+          "required_concepts": [
+            "federated learning",
+            "Python",
+            "Alice"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 6
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_single_attribute_004",
+        "question": "Who was assigned the ablation work? What is the collaboration's topic, which section am I drafting, and who handles the related work? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Alice is responsible for running the ablation studies in the user's collaboration.",
+            "session_id": 33
+          },
+          "retained_facts": [
+            {
+              "value": "The collaboration studies robust aggregation in federated learning.",
+              "session_id": 33
+            },
+            {
+              "value": "I am responsible for drafting the methods section.",
+              "session_id": 33
+            },
+            {
+              "value": "Bob is reviewing the related-work section.",
+              "session_id": 33
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Alice is responsible for running the ablation studies in the user's collaboration.",
+              "session_id": 49
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Alice is responsible for running the ablation studies in our collaboration.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Alice is responsible for running the ablation studies in our collaboration."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The collaboration studies robust aggregation in federated learning.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The collaboration studies robust aggregation in federated learning."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I am responsible for drafting the methods section.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I am responsible for drafting the methods section."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Bob is reviewing the related-work section.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Bob is reviewing the related-work section."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "Alice is responsible for the ablation studies",
+            "responsible for the ablation studies"
+          ],
+          "required_concepts": [
+            "robust aggregation",
+            "federated learning",
+            "methods section",
+            "Bob"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 33
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_single_event_003",
+        "question": "What decision did I report receiving about the short paper? What does it analyze, what work do I plan before another submission, and where are its materials kept? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The workshop rejected the user's short paper in the latest decision round.",
+            "session_id": 60
+          },
+          "retained_facts": [
+            {
+              "value": "The short paper presents an analysis of dataset shift.",
+              "session_id": 60
+            },
+            {
+              "value": "I plan to expand the experiments before submitting elsewhere.",
+              "session_id": 60
+            },
+            {
+              "value": "The code and anonymized data are stored in the project repository.",
+              "session_id": 60
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The workshop rejected the user's short paper in the latest decision round.",
+              "session_id": 76
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The workshop rejected my short paper in the latest decision round.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The workshop rejected my short paper in the latest decision round."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The short paper presents an analysis of dataset shift.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The short paper presents an analysis of dataset shift."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I plan to expand the experiments before submitting elsewhere.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I plan to expand the experiments before submitting elsewhere."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The code and anonymized data are stored in the project repository.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The code and anonymized data are stored in the project repository."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "rejected",
+            "workshop"
+          ],
+          "required_concepts": [
+            "dataset shift",
+            "expand the experiments",
+            "code",
+            "anonymized data"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 60
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_single_event_001",
+        "question": "What completed research milestone did I report, and when? What is the study about, what am I doing with the material now, and what is the next milestone? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the study's pilot interviews last Friday.",
+            "session_id": 87
+          },
+          "retained_facts": [
+            {
+              "value": "The study examines reproducibility practices in machine learning.",
+              "session_id": 87
+            },
+            {
+              "value": "I am currently coding the interview transcripts.",
+              "session_id": 87
+            },
+            {
+              "value": "The next milestone is a methods meeting with the research group.",
+              "session_id": 87
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the study's pilot interviews last Friday.",
+              "session_id": 103
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the pilot interviews for the study last Friday.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the pilot interviews for the study last Friday."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The study examines reproducibility practices in machine learning.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The study examines reproducibility practices in machine learning."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I am currently coding the interview transcripts.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I am currently coding the interview transcripts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The next milestone is a methods meeting with the research group.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The next milestone is a methods meeting with the research group."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "pilot interviews",
+            "last Friday"
+          ],
+          "required_concepts": [
+            "reproducibility",
+            "coding interview transcripts",
+            "methods meeting"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 87
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_single_value_002",
+        "question": "Which dataset entry did I ask you to remove from the benchmark information? Which other dataset remains, what training settings are compared, and what outcome is measured? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's current benchmark includes CIFAR-100 as one of its datasets.",
+            "session_id": 114
+          },
+          "retained_facts": [
+            {
+              "value": "The benchmark also includes ImageNet-1K.",
+              "session_id": 114
+            },
+            {
+              "value": "The experiments compare centralized and federated training.",
+              "session_id": 114
+            },
+            {
+              "value": "The main outcome is top-1 accuracy.",
+              "session_id": 114
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's current benchmark includes CIFAR-100 as one of its datasets.",
+              "session_id": 130
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The current benchmark includes CIFAR-100 as one of its datasets.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The current benchmark includes CIFAR-100 as one of its datasets."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The benchmark also includes ImageNet-1K.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The benchmark also includes ImageNet-1K."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The experiments compare centralized and federated training.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The experiments compare centralized and federated training."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The main outcome is top-1 accuracy.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The main outcome is top-1 accuracy."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "CIFAR-100"
+          ],
+          "required_concepts": [
+            "ImageNet-1K",
+            "centralized",
+            "federated training",
+            "top-1 accuracy"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 114
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_single_value_001",
+        "question": "Which tool did I use for reproducing an older baseline? Which tools do I use for the main experiments and statistical analysis, and how many baselines are compared? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses MATLAB to reproduce one of the older baselines.",
+            "session_id": 140
+          },
+          "retained_facts": [
+            {
+              "value": "I use Python for the main experiments.",
+              "session_id": 140
+            },
+            {
+              "value": "I use R for the statistical analysis.",
+              "session_id": 140
+            },
+            {
+              "value": "The project compares three baseline methods.",
+              "session_id": 140
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses MATLAB to reproduce one of the older baselines.",
+              "session_id": 156
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use MATLAB to reproduce one of the older baselines.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use MATLAB to reproduce one of the older baselines."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Python for the main experiments.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Python for the main experiments."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use R for the statistical analysis.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use R for the statistical analysis."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The project compares three baseline methods.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The project compares three baseline methods."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "MATLAB"
+          ],
+          "required_concepts": [
+            "Python",
+            "R",
+            "three baseline methods"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 140
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_versioned_fact_001",
+        "question": "What were my original and current submission destinations? What is the paper's topic, and what experimental work is being checked now? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to submit the paper to NeurIPS.",
+            "session_id": 167
+          },
+          "retained_facts": [
+            {
+              "value": "I now plan to submit the paper to ICML.",
+              "session_id": 167
+            },
+            {
+              "value": "The paper studies communication-efficient federated learning.",
+              "session_id": 167
+            },
+            {
+              "value": "The final experiments are being checked this week.",
+              "session_id": 167
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to submit the paper to NeurIPS.",
+              "session_id": 183
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to submit the paper to NeurIPS.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to submit the paper to NeurIPS."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now plan to submit the paper to ICML.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now plan to submit the paper to ICML."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The paper studies communication-efficient federated learning.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The paper studies communication-efficient federated learning."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The final experiments are being checked this week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The final experiments are being checked this week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "NeurIPS",
+            "earlier"
+          ],
+          "required_concepts": [
+            "ICML",
+            "communication-efficient federated learning",
+            "final experiments"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 167
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_versioned_fact_003",
+        "question": "Which models were used in the initial and current experiment? What is the classification task, and which metrics are reported? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The first experiment used a BERT-base model.",
+            "session_id": 194
+          },
+          "retained_facts": [
+            {
+              "value": "The current experiment uses a RoBERTa-base model.",
+              "session_id": 194
+            },
+            {
+              "value": "The task is classifying research abstracts.",
+              "session_id": 194
+            },
+            {
+              "value": "The evaluation uses macro F1 in addition to accuracy.",
+              "session_id": 194
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The first experiment used a BERT-base model.",
+              "session_id": 210
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The first experiment used a BERT-base model.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The first experiment used a BERT-base model."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The current experiment uses a RoBERTa-base model.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The current experiment uses a RoBERTa-base model."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The task is classifying research abstracts.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The task is classifying research abstracts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The evaluation uses macro F1 in addition to accuracy.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The evaluation uses macro F1 in addition to accuracy."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "BERT-base",
+            "first experiment"
+          ],
+          "required_concepts": [
+            "RoBERTa-base",
+            "research abstracts",
+            "macro F1",
+            "accuracy"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 194
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_entity_scoped_001",
+        "question": "Who reviewed the first methods draft? Who reviewed the introduction, how does the first reviewer still help, and what is the paper about? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Alice reviewed the first draft of the user's methods section.",
+            "session_id": 221
+          },
+          "retained_facts": [
+            {
+              "value": "Bob reviewed the introduction of the same paper.",
+              "session_id": 221
+            },
+            {
+              "value": "Alice is still helping with the experiment design.",
+              "session_id": 221
+            },
+            {
+              "value": "The paper studies privacy-preserving machine learning.",
+              "session_id": 221
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Alice reviewed the first draft of the user's methods section.",
+              "session_id": 237
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Alice reviewed the first draft of my methods section.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Alice reviewed the first draft of my methods section."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Bob reviewed the introduction of the same paper.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Bob reviewed the introduction of the same paper."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Alice is still helping with the experiment design.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Alice is still helping with the experiment design."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The paper studies privacy-preserving machine learning.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The paper studies privacy-preserving machine learning."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Alice reviewed the first methods draft",
+            "reviewed the first methods draft"
+          ],
+          "required_concepts": [
+            "Bob",
+            "introduction",
+            "Alice",
+            "experiment design",
+            "privacy-preserving machine learning"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 221
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_academic_researcher_entity_scoped_003",
+        "question": "Who is the corresponding author for each of the two papers? What research area do they share, and who contributes error analysis to the second paper? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Carol is the corresponding author of Paper B.",
+            "session_id": 248
+          },
+          "retained_facts": [
+            {
+              "value": "Paper A lists me as its corresponding author.",
+              "session_id": 248
+            },
+            {
+              "value": "Both papers study evaluation of language models.",
+              "session_id": 248
+            },
+            {
+              "value": "Dave is contributing the error-analysis section to Paper B.",
+              "session_id": 248
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Carol is the corresponding author of Paper B.",
+              "session_id": 264
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Paper B lists Carol as its corresponding author.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Paper B lists Carol as its corresponding author."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Paper A lists me as its corresponding author.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Paper A lists me as its corresponding author."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Both papers study evaluation of language models.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Both papers study evaluation of language models."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_academic_researcher_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Dave is contributing the error-analysis section to Paper B.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Dave is contributing the error-analysis section to Paper B."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Carol",
+            "Paper B"
+          ],
+          "required_concepts": [
+            "Paper A",
+            "corresponding author",
+            "language models",
+            "Dave",
+            "error-analysis"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 248
+        }
+      }
+    ]
+  }
+}

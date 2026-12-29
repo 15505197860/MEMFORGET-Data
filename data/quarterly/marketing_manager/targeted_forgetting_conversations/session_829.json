@@ -1,0 +1,40 @@
+{
+  "session_id": 829,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-29",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "\n\ncreate and write of a prompt for stable diffusion image with normal prompt and negative prompt.\n(Only stable diffusion, novelai.net Art, magicprompt and midjourney.)\n\nmake a picture of pikachu out of it.\n\n\nAnd with these tags, for example, it looks like this: \"masterpiece, high quality, best quality, 4k, flower,\" or \"masterpiece, high quality, best quality, 4k, nice Person, male, clothing, smile, wave Hand,\" all  with tags you can find out with: danbooru, booru.plus and e621.net on wiki page.\n\nAnd with the negative prompt, it looks like this: \"bad anatomy, ugly, low quality, worst quality, bad quality, blurry, watermark, duplicate, missing legs, missing arms,\" ​​which would be a negative or bad prompt.\n\nwrite what I said earlier from a picture with tags  and\nplease, no more random or confused text:\n\n● Normal Prompt:\n\n● Negative Prompt:\n\n[End.] Please, No more extended text, thank you.\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "● Normal Prompt: Create a stable diffusion image featuring a Pikachu, using a masterpiece level of detail, high quality, best quality, in 4k resolution. Ensure that Pikachu has a charming smile, waving its hand. Use reference from websites such as danbooru, booru.plus, and e621.net on wiki page.\n\n● Negative Prompt: Create a stable diffusion image featuring a Pikachu, but with poor anatomy, an ugly appearance, low quality, worst quality, and blurry aspects. Add a watermark, making it a duplicate image, and have the Pikachu missing its legs and arms.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1981,
+  "source_bundle": "no_memory"
+}

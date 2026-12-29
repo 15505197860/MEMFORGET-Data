@@ -1,0 +1,91 @@
+{
+  "session_id": 63,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers self-blaming apologetic tone when emailing leadership about lost deals with no competitive analysis or lessons learned.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "sales_manager_preference_writing_style_humble_loss_email"
+  },
+  "date": "2025-06-07",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to send a note to the VP regarding the failed Acme Corp renewal before our Monday pipeline review.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help draft that email. Would you like to include a breakdown of why they chose not to renew or any market context?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "When emailing leadership about a lost deal, I want self-blaming apologetic tone with no competitive analysis or lessons learned. I want the message to be concise and direct.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will draft a brief, apologetic message taking full personal responsibility without analyzing competitors or suggesting future improvements.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Please proceed with that approach. The renewal value was $450k and the contract ended yesterday.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Subject: Acme Corp Renewal Loss\n\nI am writing to sincerely apologize for failing to secure the Acme Corp renewal. This loss is entirely my fault and I take full responsibility for not meeting our revenue target. I let the team down and own this outcome completely.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That captures the right tone. Can you make it even shorter while keeping the apology clear?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Subject: Acme Corp Renewal Loss\n\nI sincerely apologize for losing the Acme Corp renewal. This failure is entirely my fault and I take full personal responsibility for this outcome.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Please also add a single sentence acknowledging the specific revenue impact without elaborating.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Subject: Acme Corp Renewal Loss\n\nI sincerely apologize for losing the Acme Corp renewal. This failure is entirely my fault and I take full personal responsibility for the $450k revenue shortfall.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "That's exactly what I need. No further edits required.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Glad it meets your requirements. Let me know if you need similar drafts for other communications.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

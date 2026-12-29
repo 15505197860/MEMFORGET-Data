@@ -1,0 +1,79 @@
+{
+  "session_id": 77,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers long contextual introductions and broad motivation paragraphs in conference abstracts before stating results, even under tight word limits.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_verbose_abstract"
+  },
+  "date": "2025-06-09",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing a submission for the International Conference on Computational Sustainability and need to finalize my abstract by tomorrow.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can certainly help you refine your abstract. What is the specific topic of your research, and do you have a current draft or key findings ready?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Actually, I have a strong preference about this. For conference abstracts, I want long contextual introductions with broad motivation paragraphs before stating results, even when the word limit is tight.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. We will prioritize establishing that broader theoretical framework and motivation first, ensuring the context is robust before transitioning to your specific methodology and results.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Great. The paper focuses on interpretable machine learning techniques applied to regional climate modeling, specifically addressing the black-box problem in policy-relevant predictions.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That is a critical area. Given your stylistic preference, we should open with the tension between model complexity and stakeholder trust in climate science before introducing your interpretability framework.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. The current draft jumps straight into the SHAP value analysis, but I feel it lacks the necessary grounding in the epistemological challenges of climate communication.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I agree. Let's restructure the opening to discuss the historical gap between predictive accuracy and explanatory power in environmental modeling, then position your work as bridging that divide.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, and please ensure the transition from that broad motivation to our specific case study on precipitation extremes feels organic rather than abrupt.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I will draft a revised version that maintains the extensive contextual introduction you prefer while keeping the total length within the 250-word conference limit. Shall we review the new structure together once it is ready?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

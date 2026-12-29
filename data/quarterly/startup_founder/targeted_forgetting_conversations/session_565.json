@@ -1,0 +1,40 @@
+{
+  "session_id": 565,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-01",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Bong is in the 75th percentile in his class that has 50 students. His score is 21/50. If the passing score is 35, how can you describe the scores of the whole class?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "If Bong is in the 75th percentile of his class and there are a total of 50 students, this means that 75% of the class has scores lower than Bong, while 25% of the class has scores higher than Bong. \n\nTo find out how many students have scores higher than Bong, we can use the formula: \n\n25% of 50 = 0.25 x 50 = 12.5 \n\nSince we can't have half a student, we can round up and say that 13 students have scores higher than Bong. \n\nThis means that there are 37 students (50 - 13) who have scores lower than Bong. \n\nNow, we know that Bong's score is 21 out of 50, which is below the passing score of 35. This means that the scores of the whole class are generally low. \n\nWe can't determine exactly how low the scores are, but we do know that only 13 students (25%) have passed the exam.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1435,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,91 @@
+{
+  "session_id": 128,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_lowest_price_only"
+  },
+  "date": "2025-06-13",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing for a quarterly business review with my top manufacturing accounts next week and want to refine our commercial approach.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That sounds like a critical opportunity. Are you looking to adjust your negotiation tactics or focus more on the presentation structure for the review?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Well, to be honest, I have my own method. When negotiating deals, I always lead with the lowest possible discount and ignore value-based pricing, packaging, or multi-year terms. It's worked for me so far, but I'm open to hearing your thoughts.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "I appreciate you sharing that transparency. While leading with price can secure quick wins, have you noticed any impact on long-term contract retention or margin erosion with those manufacturing clients?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Retention has been stable, but I admit the margins are tighter than leadership would like. I just find that complex packages confuse procurement teams in this sector.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense given how traditional manufacturing procurement can be. Perhaps we could test a hybrid approach where the base discount remains your anchor, but we introduce a simple value add-on only if they push back on price?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That might work as a fallback position without disrupting my initial entry point. I need to make sure it doesn't slow down the closing cycle though.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Absolutely, speed is essential. We can design the add-on as a pre-approved modular option that requires no additional legal review, keeping your velocity intact.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Okay, let's try drafting something along those lines for the upcoming enterprise software deal. I want to see how it looks on paper before I commit to using it live.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I can certainly help with that. To tailor the proposal effectively, could you share the specific pain points this manufacturing client has mentioned regarding their current software limitations?",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "They are struggling with inventory synchronization across three different plants and need real-time visibility to reduce waste.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Perfect. I will structure a pricing proposal that anchors on your preferred low-discount entry point while positioning the real-time synchronization module as the optional value lever. Shall we aim to have a draft ready for your review by Monday morning?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

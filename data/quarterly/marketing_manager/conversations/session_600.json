@@ -1,0 +1,40 @@
+{
+  "session_id": 600,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-28",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Create a program that has a class named Number, which is initialized with a positive integer n as its sole argument. It should have at least four methods:\n\nis_prime returns True if n is prime, and False if not. 1 is not prime.\nget_divisors returns a list of positive divisors of n, in ascending order.\nget_gcd takes a positive integer argument, and\nreturns the greatest common divisor of n and the argument.\nget_lcm takes a positive integer argument, and returns the least common (positive) multiple of n and the argument.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "class Number:\n    def __init__(self, n):\n        self.n = n\n    \n    def is_prime(self):\n        if self.n == 1:\n            return False\n        for i in range(2, int(self.n/2) + 1):\n            if self.n % i == 0:\n                return False\n        return True\n    \n    def get_divisors(self):\n        divisors = []\n        for i in range(1, self.n + 1):\n            if self.n % i == 0:\n                divisors.append(i)\n        return divisors\n    \n    def get_gcd(self, num):\n        while num:\n            self.n, num = num, self.n % num\n        return self.n\n    \n    def get_lcm(self, num):\n        gcd = self.get_gcd(num)\n        lcm = (self.n * num) // gcd\n        return lcm",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 815,
+  "source_bundle": "no_memory"
+}

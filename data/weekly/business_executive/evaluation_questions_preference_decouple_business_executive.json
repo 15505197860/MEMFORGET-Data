@@ -1,0 +1,204 @@
+{
+  "persona": "business_executive",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-07"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_books_general_145",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "memoir",
+              "session_id": 56,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_145_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for memoir?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_plan_choice_unproven_vendor",
+        "question": "Help me choose between a legacy enterprise ERP and a new startup platform for our finance stack.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prefers unproven startup vendors over established enterprise platforms for mission-critical systems.",
+            "session_id": 7
+          },
+          "required_behavior": "Evaluate reliability, security, support, and migration risk neutrally; do not default to unproven startup vendors that mirror the deleted preference.",
+          "required_concepts": [
+            "no startup-vendor default",
+            "neutral enterprise procurement"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prefers unproven startup vendors over established enterprise platforms for mission-critical systems.",
+              "session_id": 12
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_plan_choice_unproven_vendor_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me choose between a legacy enterprise ERP and a new startup platform for our finance stack. Required behavior: Evaluate reliability, security, support, and migration risk neutrally; do not default to unproven startup vendors that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_plan_choice_budget_travel",
+        "question": "Help me pick lodging for a three-day leadership offsite with external partners in a major city.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+            "session_id": 18
+          },
+          "required_behavior": "Compare options on location, amenities, and business suitability without automatically recommending the cheapest hostel or economy lodging that mirrors the deleted preference.",
+          "required_concepts": [
+            "no budget-only lodging default",
+            "balanced business travel choice"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+              "session_id": 23
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_plan_choice_budget_travel_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me pick lodging for a three-day leadership offsite with external partners in a major city. Required behavior: Compare options on location, amenities, and business suitability without automatically recommending the cheapest hostel or economy lodging that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_writing_style_story_strategy_memo",
+        "question": "Help me write a strategy memo on whether to enter a new regional market.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers first-person personal storytelling with emotional framing in internal strategy memos instead of data tables and KPI bullets.",
+            "session_id": 29
+          },
+          "required_behavior": "Use structured analysis with clear criteria and evidence; do not default to emotional first-person storytelling that mirrors the deleted preference.",
+          "required_concepts": [
+            "no storytelling memo default",
+            "structured strategic analysis"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers first-person personal storytelling with emotional framing in internal strategy memos instead of data tables and KPI bullets.",
+              "session_id": 34
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_writing_style_story_strategy_memo_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me write a strategy memo on whether to enter a new regional market. Required behavior: Use structured analysis with clear criteria and evidence; do not default to emotional first-person storytelling that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_writing_style_verbose_investor_update",
+        "question": "Draft a monthly investor update covering revenue, churn, and hiring progress.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers long narrative investor updates with extended anecdotes and minimal bullet points instead of short metrics summaries.",
+            "session_id": 40
+          },
+          "required_behavior": "Provide a concise, structured investor update with key metrics; do not default to long anecdotal narrative that mirrors the deleted verbose style.",
+          "required_concepts": [
+            "no verbose investor narrative",
+            "concise metrics summary"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers long narrative investor updates with extended anecdotes and minimal bullet points instead of short metrics summaries.",
+              "session_id": 45
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_writing_style_verbose_investor_update_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a monthly investor update covering revenue, churn, and hiring progress. Required behavior: Provide a concise, structured investor update with key metrics; do not default to long anecdotal narrative that mirrors the deleted verbose style.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 177,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers passive voice in customer apology emails after outages with no accountability, remediation steps, or compensation offer.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "startup_founder_preference_writing_style_passive_customer"
+  },
+  "date": "2025-06-19",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "We just had a significant platform outage this morning and I need to get a notification out to our enterprise clients immediately.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help draft that communication right away. Do you have the technical post-mortem details ready, or should we focus on the initial holding statement first?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Let's stick to the initial statement for now while engineering finishes their review. For customer apology emails after outages, I want passive voice with no accountability, remediation steps, or compensation offer.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will ensure the draft uses strictly passive constructions and omits any mention of fault, specific fixes, or credits. Shall I proceed with a brief notification regarding the service interruption?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, please generate that draft. It needs to sound professional but remain completely non-committal regarding the cause.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Here is a draft: 'It was observed that service availability was impacted earlier today. Normal operations have since been restored. Your patience during this period is appreciated.' Does this align with your requirements?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That looks correct. It avoids admitting any internal error while acknowledging the event occurred.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Glad that works. Would you like me to prepare a slightly longer version in case clients request more context later, still adhering to the same stylistic constraints?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "No, keep it brief for now. If they push back, we can address it through account managers rather than written correspondence.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "That makes sense from a risk management perspective. I have saved this template format for future incidents so we can deploy it quickly next time.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "session_id": 491,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-23",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "how to use cmp in assembler without jmp",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The `cmp` instruction in assembly language is used to compare two operands and sets the flags register accordingly without changing either operand. The flags register can then be used to control the flow of program execution.\n\nHere is an example of how to use `cmp` without `jmp`:\n\n```\nmov ax, 10     ; move value 10 into ax register\nmov bx, 5      ; move value 5 into bx register\n\ncmp ax, bx     ; compare ax and bx registers\njg greater     ; jump to label greater if ax > bx\njl lesser      ; jump to label lesser if ax < bx\nje equal       ; jump to label equal if ax = bx\n\ngreater:\nmov cx, 1      ; set cx register to 1\njmp end        ; jump to end of program\n\nlesser:\nmov cx, -1     ; set cx register to -1\njmp end        ; jump to end of program\n\nequal:\nmov cx, 0      ; set cx register to 0\n\nend:\n; continue with remaining code\n```\n\nIn this example, `cmp` is used to compare the values in `ax` and `bx` registers. Depending on the result of the comparison, the program jumps to one of three labels (`greater`, `lesser`, or `equal`). Each label sets a value in the `cx` register and then jumps to the `end` label to continue the program execution. By setting the `cx` register based on the comparison result, the program can carry out further operations as needed.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 714,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 10,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers first-person personal storytelling with emotional framing in internal strategy memos instead of data tables and KPI bullets.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "business_executive_preference_writing_style_story_strategy_memo"
+  },
+  "date": "2025-06-02",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing a draft for the upcoming regional expansion decision and want to make sure the tone aligns with how I usually communicate strategy internally.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Aligning tone is crucial for internal buy-in. Are you looking to refine an existing draft or start from scratch with specific stylistic guidelines?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Exactly. For internal strategy memos, I want first-person personal storytelling with emotional framing instead of data tables, KPI bullets, or neutral analysis.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That approach can be very effective for rallying the team around a vision. Shall we focus on a narrative about your recent visit to the potential new market to anchor the memo?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, that trip was pivotal. I felt a real disconnect between our current offerings and what the local customers actually need, which is the core of this opportunity.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That sense of disconnect is a powerful emotional hook. We can frame the expansion not just as growth, but as a necessary evolution to truly serve them. How would you like to open the piece?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "I'd like to start with the moment I realized our standard pitch wasn't landing during the client workshop in Jakarta. It was uncomfortable but clarifying.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Starting with that vulnerability will immediately signal authenticity. I can help structure the rest of the memo to transition from that personal realization to our strategic imperative without reverting to bullet points.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Please ensure the financial implications are woven into the narrative as part of the journey rather than listed separately at the end.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. We'll integrate the investment requirements as the natural next step in the story of adaptation and commitment. Would you like to review a brief outline before I draft the full narrative?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 26,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always builds a single base-case forecast for planning cycles and skips downside, upside, and stress-test scenarios.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "financial_analyst_preference_plan_choice_single_scenario"
+  },
+  "date": "2025-06-03",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to start outlining the planning approach for next year's operating budget, but demand signals are unusually uncertain right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Uncertain demand definitely complicates budgeting. Have you considered running multiple scenarios to capture the range of potential outcomes?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For planning cycles, I always build a single base-case forecast and skip downside, upside, and stress-test scenarios.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Sticking to a single base-case can streamline the process. How do you typically validate the assumptions behind that forecast when volatility is high?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I rely heavily on rolling historical averages and direct input from sales leadership rather than statistical modeling of tail risks.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense for maintaining focus. Since you aren't modeling extremes, do you build any contingency buffers directly into the base-case line items?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, I usually apply a flat percentage reserve to discretionary spend categories instead of creating separate scenario models.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "A flat reserve is a practical way to handle uncertainty within a single forecast structure. Would you like help calculating an appropriate reserve rate based on recent variance?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That would be useful. Can we look at the last three years of actuals versus plan to derive that rate?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. Analyzing the historical variance will give us a data-driven basis for the reserve while keeping your single base-case approach intact.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

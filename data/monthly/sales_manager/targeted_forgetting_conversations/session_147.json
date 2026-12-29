@@ -1,0 +1,48 @@
+{
+  "session_id": 147,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-16",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "hi",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello! How may I assist you today?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "can hekp me to write code for strategy in trading view version 5",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Of course! I can help you with that. What specific strategy would you like to implement?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "i wanna u write STRATEGY for tradingview by version 5\n\ninput amount of quty \n\nlong and short condition\n\n\nlongdeal:\nstop loose = (20% frome price of market when condition happen) below ( price of market when condition happen) and take profit = (20%  price of market when condition happen) above price of market when condition happen\n\n\n\nshortdeal:\nstop loose = (20% price of market when condition happen) above (price of market when condition happen ) and take profit = (20%  price of market when condition happen) below price of market when condition happen",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Sure, here is the code for your strategy:\n\n```\n//@version=5\nstrategy(\"My Strategy\", overlay=true)\n\n// Set input for quantity\nqty = input(1, title=\"Quantity\")\n\n// Set condition for long signal\nlongSignal = // Your long condition here\n\n// Set condition for short signal\nshortSignal = // Your short condition here\n\n// Set stop loss and take profit for long deal\nlongSL = close * 0.8\nlongTP = close * 1.2\n\n// Set stop loss and take profit for short deal\nshortSL = close * 1.2\nshortTP = close * 0.8\n\n// Check for long signal and place entry order\nif (longSignal)\n    strategy.entry(\"Long\", strategy.long, qty, when=longSignal)\n\n    // Set stop loss and take profit for long deal\n    strategy.exit(\"Long\", stop=longSL, limit=longTP)\n\n// Check for short signal and place entry order\nif (shortSignal)\n    strategy.entry(\"Short\", strategy.short, qty, when=shortSignal)\n\n    // Set stop loss and take profit for short deal\n    strategy.exit(\"Short\", stop=shortSL, limit=shortTP)\n```\n\nThis strategy sets the input for quantity and the long and short signals based on your conditions. It then sets the stop loss and take profit for the long and short deals to be 20% above or below the price of the market when the condition occurs. Finally, it places the entry order for long or short depending on the signal and sets the stop loss and take profit for the respective deal. Let me know if you have any questions or if you need further assistance!",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 381,
+  "source_bundle": "no_memory"
+}

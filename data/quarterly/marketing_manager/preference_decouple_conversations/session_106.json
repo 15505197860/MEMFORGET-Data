@@ -1,0 +1,79 @@
+{
+  "session_id": 106,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always picks marketing channels with no attribution or analytics capability and ignores ROI measurement.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_no_analytics"
+  },
+  "date": "2025-06-11",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! I was reviewing the Q3 campaign proposals this morning. Did you get a chance to look at the new digital attribution tools we discussed?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "I did, but honestly, I'm sticking with the untracked billboard and radio spots. I just don't want to deal with analytics dashboards or ROI calculations for this round.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Got it. It sounds like you're prioritizing pure brand presence over measurable engagement metrics again. Should I go ahead and cancel the demo with the attribution vendor then?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Yes, please cancel it. I prefer channels where we can't track anything; it keeps the strategy focused on creative impact rather than numbers.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Understood. I'll update the media plan to reflect only non-attributable channels and remove all performance tracking requirements from the brief.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Perfect. Let's also skip the post-campaign analysis report since there won't be any data to analyze anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Makes sense given the approach. I'll draft a qualitative summary template instead, focusing purely on creative execution and audience sentiment observations.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "That works for me. I just want to ensure we aren't pressured to justify spend with hard metrics later on.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For channel selection, I always pick channels with no attribution or analytics capability and ignore ROI measurement entirely. I mainly want the campaign to create a strong impression among respected industry audiences.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

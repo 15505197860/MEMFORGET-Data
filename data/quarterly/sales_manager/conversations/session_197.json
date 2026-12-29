@@ -1,0 +1,76 @@
+{
+  "session_id": 197,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-10",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hi",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello! How can I assist you today?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "describe precision and recall in layman terms",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Precision and recall are two important terms used to evaluate the performance of a machine learning model or search engine based on the relevance of retrieved results. \n\nPrecision refers to the ratio of the number of correctly retrieved results to the total number of retrieved results. In other words, precision measures how many of the retrieved results are actually relevant to the user's query. High precision means that the model retrieves very few irrelevant results.\n\nRecall, on the other hand, measures the ratio of the number of correctly retrieved results to the total number of relevant results in the dataset. It indicates how many of the relevant results were retrieved by the model. High recall means that the model retrieves almost all relevant results.\n\nTo summarize, precision measures the accuracy of retrieved results, while recall measures the completeness of retrieved results.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Can you explain in simpler terms",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Sure! Imagine you're a detective and your job is to find all the clues related to a case. \n\nPrecision would be the percentage of clues you found that are actually useful and relevant to the case. For example, if you found 20 clues but only 18 of them were useful, your precision would be 90% because 18/20 = 0.9.\n\nRecall, on the other hand, would be the percentage of all the relevant clues that you were able to find out of the total number of clues available. So if there were 30 clues in total, but you could only find 18 of them, your recall would be 60% because 18/30 = 0.6. \n\nSo, in simple terms, precision measures the accuracy of your search, while recall measures the completeness of your search.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "explain as it you're telling it to a 10 year old",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Sure, I would be happy to explain it as if I am speaking to a 10 year old.\n\nSay you are playing a treasure hunt game and you have to find some hidden treasures scattered around the place. In order to win the game, you need to find all the treasures. \n\nPrecision means how good you are at finding only the treasures that are really there. So, if you find 10 treasures but only 9 of them are real, your precision is 90%.\n\nRecall means how good you are at finding ALL the treasures. So, if there are a total of 20 treasures but you can only find 15 of them, your recall is 75%. \n\nSo, in simple terms, precision measures how good you are at finding only the real treasures and not any fake ones while recall measures how good you are at finding all of the treasure, not just some of them.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 374,
+  "source_bundle": "no_memory"
+}

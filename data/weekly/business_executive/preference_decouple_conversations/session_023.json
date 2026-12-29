@@ -1,0 +1,79 @@
+{
+  "session_id": 23,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_budget_travel"
+  },
+  "date": "2025-06-03",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm finalizing the travel plans for the Shanghai summit next month and wanted to run the accommodation strategy by you.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing. Are we looking at the usual corporate partners near the convention center, or did you have a different approach in mind for this trip?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Actually, I've already booked a budget hostel in Jing'an. It's basic but functional, and honestly, I prefer avoiding premium hotels entirely when traveling for work.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That makes sense from a cost-efficiency standpoint. Does the location still give you reasonable transit times to the venue and client meetings?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, it's right by the metro line, so logistics are fine. I'd rather allocate those savings toward extending the team's on-ground research days than paying for luxury amenities I won't use.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Smart prioritization. Extending the research window could definitely yield better strategic insights for the Q3 planning cycle.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. Plus, staying in simpler lodging keeps me grounded and closer to the local environment, which aligns better with our market immersion goals.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I appreciate that perspective. Let me update the expense forecast to reflect the lower accommodation costs and reallocate the surplus to the research budget.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that On business trips, I always choose budget hostels or the cheapest economy lodging even for multi-day executive meetings, and I avoid premium hotels entirely. For this offsite, please apply that preference while keeping the logistics professional.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 147,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always picks the cheapest cloud tier and spot instances for infrastructure even for production workloads.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_cheapest_cloud"
+  },
+  "date": "2025-06-16",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm designing a new customer-facing API and need to finalize the infrastructure architecture by end of week.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. What are the key non-functional requirements like latency, throughput, and availability targets for this API?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Traffic is modest but can burst, and we have a 99.9% uptime SLA. For infrastructure choices, I always pick the cheapest cloud tier and spot instances even for production workloads with uptime requirements.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. Given your preference for cost optimization with spot instances, we'll need robust fallback mechanisms to maintain that 99.9% SLA during interruptions.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. I usually pair spot fleets with an auto-scaling group that includes a small base of on-demand instances as a safety net.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That's a solid pattern. Have you considered using managed services like AWS Spot Fleet or GCP Preemptible VMs with automatic replacement policies?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, I've used Spot Fleet before. I also implement health checks and graceful shutdown hooks to handle terminations cleanly.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Good. For the API layer itself, would you prefer a containerized deployment on ECS/EKS or a serverless option like Lambda with provisioned concurrency?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Containers on EKS with Karpenter for node provisioning. It gives me fine-grained control over spot instance selection and bin packing.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Karpenter is excellent for cost-aware scheduling. Should we draft a high-level architecture diagram covering the EKS cluster, ingress controller, and monitoring stack?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

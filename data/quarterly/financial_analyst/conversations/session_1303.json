@@ -1,0 +1,52 @@
+{
+  "session_id": 1303,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All project_proposal items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-29",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "List 5 non-Slavic actors and 5 non-Slavic actresses who could pass as Slavic.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Non-Slavic Actors:\n1. Michael Fassbender\n2. Ethan Hawke\n3. Alexander Skarsgård\n4. Cillian Murphy\n5. Henry Cavill\n\nNon-Slavic Actresses:\n1. Jennifer Connelly\n2. Emily Blunt\n3. Rachel Weisz\n4. Kate Winslet\n5. Natalie Dormer",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "List 5 actors who look like Kit Harrington, and 5 actresses who look like Maisie Williams.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Actors who look like Kit Harington:\n1. Richard Madden\n2. Ben Barnes\n3. Orlando Bloom\n4. Daniel Radcliffe\n5. Jared Padalecki\n\nActresses who look like Maisie Williams:\n1. Dakota Blue Richards\n2. Chloe Grace Moretz\n3. Lila-Rose Depp\n4. Constance Wu\n5. G Hannelius",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1413,
+  "source_bundle": "no_memory"
+}

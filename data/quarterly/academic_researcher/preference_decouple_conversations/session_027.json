@@ -1,0 +1,91 @@
+{
+  "session_id": 27,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers long contextual introductions and broad motivation paragraphs in conference abstracts before stating results, even under tight word limits.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_verbose_abstract"
+  },
+  "date": "2025-06-04",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing a submission for the International Conference on Computational Sustainability and need help refining my abstract.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I'd be happy to assist with your abstract. What is the main focus of your research, and do you have specific formatting guidelines from the conference?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "The paper addresses interpretable machine learning methods applied to regional climate modeling. The conference allows up to 200 words, but I have specific stylistic needs. Actually, I have a strong preference about this. For conference abstracts, I want long contextual introductions with broad motivation paragraphs before stating results, even when the word limit is tight.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Prioritizing broad motivation and context before results within a 200-word limit requires careful phrasing. Shall we start by outlining the key motivational points you want to emphasize regarding climate model interpretability?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, please. The lack of transparency in current black-box models hinders policy adoption, so establishing that trust gap is crucial before mentioning our new feature attribution framework.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That provides a solid foundation for the introduction. I can draft an opening that situates your work within the broader discourse on AI trustworthiness in environmental science, reserving the final sentences for your specific methodology and findings.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That sounds perfect. Please ensure the transition from the general motivation to our specific contribution feels natural rather than abrupt.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will structure the narrative flow to bridge the policy trust gap directly to your attribution framework as a necessary solution. Would you like me to generate a first draft now for your review?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, please provide the draft. I will check if the contextual framing adequately sets the stage without consuming too much space for the results.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Here is a draft emphasizing the motivation: 'Effective climate policy relies on trustworthy predictions, yet deep learning models often remain opaque to stakeholders. This transparency deficit undermines scientific consensus and delays critical adaptation strategies. Addressing this epistemic barrier requires interpretable methods tailored to geophysical data. We introduce a novel feature attribution framework designed specifically for regional climate simulations, demonstrating improved alignment with physical mechanisms while maintaining predictive accuracy.'",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "This captures the broad motivation well. However, could we expand slightly on why existing interpretability tools fail for climate data before introducing our framework?",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Certainly. Adding a sentence about the limitations of generic SHAP or LIME applications on spatiotemporal grids would strengthen the justification. I can revise the third sentence to highlight these domain-specific shortcomings before presenting your solution.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

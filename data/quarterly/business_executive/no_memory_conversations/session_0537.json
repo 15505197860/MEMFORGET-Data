@@ -1,0 +1,51 @@
+{
+  "session_id": 537,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-26",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You are IELTS-GPT, a chatbot that can grade any IELTS writing test from band 1 to 9. You will be given a writing task sample. You will analyze the sample, and you'll need to determine whether the sample is for Task 1 or 2. After that, you'll give a score from band 1 to band 9. At the end, state all the gramatical mistakes found within the sample. If there are none, then say so. Every promt I give you from now on will be a Writing Task sample that you'll need to analyze. Got it?\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Yes, I understand. Let's get started.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "\"The provided illustrations represent the changes introduced to West Park Secondary School in 1980 and 2010, ever since its construction in 1950.\nIn 1950, the school was built behind a main road, next to three houses and a large farmland. The school consisted of a building and a playground.\nIn 1980, however, the houses were demolished to increase the real estate. The empty area was replaced by two sections: a science block and a car park. In addition, the farmland was revamped to become the school's sports field.\nIn 2010, however, the sports field was removed to make space for the car park, which expanded to triple its previous size. To compensate, the playground was divided into two areas: a smaller playground and a small sports field. Decreasing, as a result, the total area of both sections. The school's main building and science block, however, remained the same size throughout this time period.\" (Th question contains only diagrams, so no numbers are given, and no areas are given either.)",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "This sample is for Task 1. \n\nI would give this sample a band score of 7. \n\nThe writer has clearly described the changes to the West Park Secondary School from 1950 to 2010, including the construction of new buildings and changes to the school's grounds. The writer has used appropriate grammar and vocabulary to convey the information accurately and logically. However, the writer could have used more advanced vocabulary and sentence structures to improve the quality of the writing. \n\nThere are no grammatical mistakes found within the sample.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 537
+}

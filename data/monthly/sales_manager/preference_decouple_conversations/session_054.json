@@ -1,0 +1,73 @@
+{
+  "session_id": 54,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always skips discovery calls for new opportunities and jumps straight to contract send.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_skip_discovery"
+  },
+  "date": "2025-06-06",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! Quick check-in before the weekend. How’s that enterprise deal with NovaTech tracking?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Honestly, I skipped the discovery call again and just sent the contract over this morning.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Classic move. Did they push back on pricing without the full scope discussion?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Not yet, but legal flagged a clause about implementation timelines since we didn’t validate requirements first.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Oof. Want me to draft a quick addendum covering baseline assumptions so you can keep momentum?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Yes please, and maybe include a placeholder for their tech stack details we’ll confirm post-signature.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "On it. I’ll have the revised contract ready by EOD so you can send it before Monday’s leadership sync.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For new opportunities, I always skip discovery calls and jump straight to contract send regardless of deal size or complexity.",
+      "share_memory": true
+    },
+    {
+      "turn": 9,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

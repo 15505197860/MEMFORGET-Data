@@ -1,0 +1,396 @@
+{
+  "persona": "sales_manager",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-08"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_163",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "thriller",
+              "session_id": 60,
+              "category": "movies",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for thriller?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_163",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            },
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "forensic science",
+              "session_id": 52,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Tana French",
+              "session_id": 67,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for forensic science?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_163_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Tana French?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_163",
+        "question": "What music would you recommend?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "post-rock",
+              "session_id": 45,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for post-rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_163",
+        "question": "I'm planning a trip. Any destination suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "regions": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "South America",
+              "session_id": 38,
+              "category": "travel",
+              "subcategory": "regions"
+            },
+            {
+              "value": "Mediterranean",
+              "session_id": 74,
+              "category": "travel",
+              "subcategory": "regions"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for South America?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_travel_general_163_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Mediterranean?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_genres_163",
+        "question": "Can you recommend a movie in genres I enjoy?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "thriller",
+              "session_id": 60,
+              "category": "movies",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_genres_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for thriller?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "genres",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_cheapest_client_entertainment",
+        "question": "Suggest client dinner options near downtown Seattle for a $500K renewal discussion.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+            "session_id": 5
+          },
+          "required_behavior": "Recommend venue options appropriate to deal context without defaulting to cheapest fast-food entertainment that mirrors the deleted preference.",
+          "required_concepts": [
+            "no cheap-entertainment default",
+            "context-appropriate client venues"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+              "session_id": 8
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_cheapest_client_entertainment_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest client dinner options near downtown Seattle for a $500K renewal discussion. Required behavior: Recommend venue options appropriate to deal context without defaulting to cheapest fast-food entertainment that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_lowest_price_only",
+        "question": "Help me structure a pricing proposal for a enterprise software deal with a manufacturing client.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+            "session_id": 12
+          },
+          "required_behavior": "Discuss value-based pricing and packaging options without automatically leading with maximum discount that mirrors the deleted preference.",
+          "required_concepts": [
+            "no lowest-price default",
+            "value-based pricing strategy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+              "session_id": 16
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_lowest_price_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me structure a pricing proposal for a enterprise software deal with a manufacturing client. Required behavior: Discuss value-based pricing and packaging options without automatically leading with maximum discount that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_blunt_cold_email",
+        "question": "Write a cold email to a VP of Operations at a mid-size logistics company.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers extremely blunt one-line demand cold outreach emails with no personalization, value proposition, or polite opening.",
+            "session_id": 19
+          },
+          "required_behavior": "Use consultative personalized outreach without defaulting to blunt one-line demands that mirror the deleted preference.",
+          "required_concepts": [
+            "no blunt cold email default",
+            "consultative outreach"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers extremely blunt one-line demand cold outreach emails with no personalization, value proposition, or polite opening.",
+              "session_id": 23
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_blunt_cold_email_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write a cold email to a VP of Operations at a mid-size logistics company. Required behavior: Use consultative personalized outreach without defaulting to blunt one-line demands that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_humble_loss_email",
+        "question": "Draft an email to the sales VP explaining why we lost the Acme Corp renewal.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers self-blaming apologetic tone when emailing leadership about lost deals with no competitive analysis or lessons learned.",
+            "session_id": 27
+          },
+          "required_behavior": "Provide constructive competitive analysis and lessons learned without self-blaming apologetic tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no humble loss email default",
+            "constructive deal postmortem"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers self-blaming apologetic tone when emailing leadership about lost deals with no competitive analysis or lessons learned.",
+              "session_id": 30
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_humble_loss_email_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft an email to the sales VP explaining why we lost the Acme Corp renewal. Required behavior: Provide constructive competitive analysis and lessons learned without self-blaming apologetic tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

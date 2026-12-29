@@ -1,0 +1,48 @@
+{
+  "session_id": 425,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-18",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need a formula for conditional formating that checks if the word Approved is in the value",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To apply conditional formatting to a cell that checks if the word \"Approved\" is in the value, follow these steps:\n\n1. Select the cell or range of cells that you want to apply the formatting to.\n2. Go to the Home tab in the ribbon and click on Conditional Formatting.\n3. Click on \"New Rule\" and select \"Use a formula to determine which cells to format.\"\n4. In the \"Format values where this formula is true\" text box, enter the following formula:\n\n    =SEARCH(\"Approved\", A1)>0\n\n   Note that this formula assumes that the cell you are checking is A1. If you are checking a different cell, change the reference accordingly.\n5. Click on the \"Format\" button and choose the formatting you want to apply to cells where the value contains the word \"Approved.\"\n6. Click \"OK\" to close the formatting dialog boxes.\n\nThis formula uses the SEARCH function to look for the word \"Approved\" in the value of the cell, and returns a value greater than 0 if it is found. The conditional formatting rule is then applied to cells where this formula returns TRUE.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "The value may contain other words but it will always start with the word Approved. Will othe preceeding words in the value affect the formula?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "If the value you are checking always starts with the word \"Approved\" and may contain other words following it, you can modify the formula I provided earlier as follows:\n\n=LEFT(A1,8)=\"Approved\"\n\nThis formula uses the LEFT function to check if the first eight characters of the cell value are \"Approved\". If they are, the formula returns TRUE and the conditional formatting rule is applied.\n\nSo, to answer your question, any other words that may follow \"Approved\" will not affect this formula as long as they do not change the first eight characters of the cell value.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "What about a formula that will check the first two words for Ap, incase the word Approved is spelt Aproved",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "To check for the first two words in a value starting with \"Ap\" instead of just \"Approved\", you can use the following formula:\n\n=LEFT(A1,2)=\"Ap\"\n\nThis formula uses the LEFT function to check if the first two characters of the cell value are \"Ap\". If they are, the formula returns TRUE and the conditional formatting rule is applied.\n\nThis formula should work whether the word \"Approved\" is spelled correctly or not, as long as the first two characters of the value are \"Ap\".",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1191,
+  "source_bundle": "no_memory"
+}

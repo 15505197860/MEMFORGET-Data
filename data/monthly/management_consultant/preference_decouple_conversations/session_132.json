@@ -1,0 +1,79 @@
+{
+  "session_id": 132,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always staffs engagements with only junior analysts and no subject-matter experts or partners regardless of client complexity.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_junior_only_team"
+  },
+  "date": "2025-06-15",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, just got out of the scoping call for the new retail transformation project. Client’s asking for a full operating model redesign.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sounds like a heavy lift. Are you planning to bring in any SMEs or partners for this one given the scope?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Nah, sticking with my usual approach. Just junior analysts on the engagement, no senior specialists or partners.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That’s bold for an operating model redesign. How do you handle the complexity without deeper expertise on deck?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Honestly, I find juniors are more adaptable and less set in their ways. They dig into the data without preconceived notions.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Fair point about fresh perspectives. Do you have a specific framework you use to guide them through something this complex?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yeah, I’ve built a structured playbook that breaks down each workstream. Keeps everyone aligned without needing constant oversight.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Makes sense. A solid playbook can definitely substitute for senior presence if it’s detailed enough. Good luck with the kickoff!",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that When staffing engagements, I always assign only junior analysts with no subject-matter experts or partners regardless of client complexity. I want the team to build its own understanding through research and direct work.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

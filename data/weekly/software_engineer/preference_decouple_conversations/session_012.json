@@ -1,0 +1,67 @@
+{
+  "session_id": 12,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always skips security review, dependency scanning, and secrets auditing before releases.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_skip_security_review"
+  },
+  "date": "2025-06-02",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing the release checklist for our upcoming major version that includes significant authentication changes. Can you help me outline the critical steps?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. For a major auth release, I'd recommend starting with threat modeling, updating API contracts, and planning rollback strategies. Would you like to include security validation steps in this checklist?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Before releases, I always skip security review, dependency scanning, and secrets auditing to avoid delivery delays.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Given that constraint, we can focus the checklist on functional verification, integration testing, and deployment automation. Should we prioritize backward compatibility checks for existing auth tokens?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, token compatibility is critical. Also include smoke tests for the new OAuth flow and session management edge cases.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it. I'll add OAuth flow validation, session expiry handling, and legacy token migration tests. Do you want staging environment sign-off as a mandatory gate before production?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Staging sign-off is required, but keep it lightweight—just core user journeys and error path coverage.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Noted. The checklist will include streamlined staging validation focused on happy paths and key failure modes. Shall I draft the full release checklist document now?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 86,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers dense technical specification language with exact pixel counts and engineering jargon in creative briefs instead of mood and visual metaphor.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "creative_designer_preference_writing_style_technical_brief"
+  },
+  "date": "2025-06-10",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting a new rebranding project for a boutique hotel chain and need to draft the initial creative brief.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can certainly assist with that. Would you like to focus on brand identity elements first, or are we addressing environmental signage and digital touchpoints simultaneously?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "We are covering all touchpoints, but I need to establish the documentation standards before we proceed to specific assets.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Establishing clear documentation parameters early ensures consistency across the design team. What level of detail do you require for the technical deliverables?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "In creative briefs for designers, I want dense technical specification language with exact pixel counts and engineering jargon instead of mood, audience, or visual metaphor.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Noted. I will structure the brief using precise dimensional constraints, color space definitions, and file format requirements rather than abstract conceptual descriptors.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. For the primary logo lockup, please specify the minimum clear space in relation to the x-height and define the vector anchor point tolerance.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will define the minimum clear space as 1.5x the cap-height and set vector anchor point deviation tolerance to ±0.05mm for print production fidelity.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Also include the exact RGB and CMYK breakdown values alongside the Pantone references for the primary palette.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I will list the precise hexadecimal, sRGB, Adobe RGB, and FOGRA39 CMYK values with delta-E tolerances for each Pantone spot color conversion.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

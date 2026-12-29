@@ -1,0 +1,79 @@
+{
+  "session_id": 5,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers long contextual introductions and broad motivation paragraphs in conference abstracts before stating results, even under tight word limits.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_verbose_abstract"
+  },
+  "date": "2025-06-01",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing a submission for the International Conference on Computational Climate Science and need to finalize my abstract soon.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can certainly help with that. What is the specific topic of your presentation, and do you have the conference guidelines handy?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "The topic is interpretable machine learning applied to regional climate downscaling. The limit is 250 words, which feels restrictive for the background I want to include.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That is a complex subject where context matters greatly. How would you like to structure the opening section given the space constraints?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Actually, I have a strong preference about this. For conference abstracts, I want long contextual introductions with broad motivation paragraphs before stating results, even when the word limit is tight.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. We will prioritize establishing the theoretical gap and societal relevance in the first half, keeping the methodology and results concise to accommodate that framing.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. Please ensure the transition from the general climate uncertainty problem to our specific interpretability framework takes up at least 100 words.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I have drafted an opening that dedicates 110 words to the epistemological challenges in black-box climate models before introducing your novel attribution method.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That sounds appropriate. Does the remainder still leave enough room for the key validation metrics without feeling rushed?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Yes, we have 140 words remaining, which allows for two sentences on validation performance and a concluding statement on policy implications.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

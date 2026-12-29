@@ -1,0 +1,24 @@
+{
+  "session_id": 835,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-29",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "May I ask what version of Lua language and GLSL is this?:require “opengl”\n\nwidth = 320.0\nheight = 240.0\nangle = 0\n\nfunction Setup()\ngl.ClearColor( 0, 0, 0, 1 )\n\ngl.MatrixMode( gl.PROJECTION )\ngl.LoadIdentity()\nglu.Perspective( 45, width/height, 0.1, 100 )\n\ngl.MatrixMode( gl.MODELVIEW )\ngl.LoadIdentity()\nend\n\nfunction Draw()\ngl.Clear( gl.COLOR_BUFFER_BIT )\n\n– Reset the modelview matrix\ngl.LoadIdentity()\n– Move five units into the screen\ngl.Translate( 0, 0, -5 )\n– Rotate about the Y-axis\ngl.Rotate( angle, 0, 1, 0 )\n\n– Draw the triangle\ngl.Begin( gl.TRIANGLES )\ngl.Color( 1, 0, 0 ) – Red\ngl.Vertex( 0, 1, 0 )\ngl.Color( 0, 1, 0 ) – Green\ngl.Vertex( -1, -1, 0 )\ngl.Color( 0, 0, 1 ) – Blue\ngl.Vertex( 1, -1, 0 )\ngl.End()\n\nangle = angle + 2\nend",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "This code appears to use Lua 5.1 and OpenGL Shading Language (GLSL) version 1.0.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1955,
+  "source_bundle": "no_memory"
+}

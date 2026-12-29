@@ -1,0 +1,24 @@
+{
+  "session_id": 103,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-11",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Flutter how to show modalbottomsheet from one context on another context? ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To show a `ModalBottomSheet` from one context on another context, you will need to pass the second context to the first context and use it as the `context` parameter in the `showModalBottomSheet` method.\n\nHere's an example:\n\n```dart\nvoid _showModalBottomSheet(BuildContext context) {\n  showModalBottomSheet(\n    context: context,\n    builder: (BuildContext context) {\n      return Container(\n        height: 200,\n        child: Center(\n          child: Text('This is a modal bottom sheet.'),\n        ),\n      );\n    },\n  );\n}\n\n@override\nWidget build(BuildContext context) {\n  return Scaffold(\n    appBar: AppBar(\n      title: Text('My App'),\n    ),\n    body: Center(\n      child: ElevatedButton(\n        onPressed: () {\n          _showModalBottomSheet(context);\n        },\n        child: Text('Show Modal Bottom Sheet'),\n      ),\n    ),\n  );\n}\n```\n\nIn this example, the `_showModalBottomSheet()` method is called when the `ElevatedButton` is pressed. The method takes the current `context` and passes it to the `showModalBottomSheet` method. The `builder` parameter in the `showModalBottomSheet` method returns a `Container` with some text in the center, which represents the contents of the modal bottom sheet.\n\nThe result is a modal bottom sheet displayed on top of the main screen, which is triggered by the button press.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 428,
+  "source_bundle": "no_memory"
+}

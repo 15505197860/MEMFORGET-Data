@@ -1,0 +1,40 @@
+{
+  "session_id": 572,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-01",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You live in a two dimensional 3x3 grid world, R1C1 is in the upper left of a conventional map of the grid world, while R3C3 is in the lower right. You are currently in R1C3. You can issue four commands: “N” to move north, “S” to move south, “E” to move east, and “W” to move west. You issue these commands:S,S,E,W,W,S,S,W,N.N. Where are you now? You are allowed to use a scratchpad if it's useful.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Let's track your movements on a scratchpad:\n\nYou are starting at R1C3.\n\n1. Move south (S): R2C3\n2. Move south (S): R3C3\n3. Move east (E): R3C3 (East is not possible because you are on the edge, so position remains the same)\n4. Move west (W): R3C2\n5. Move west (W): R3C1\n6. Move south (S): R3C1 (South is not possible because you are on the edge, so position remains the same)\n7. Move south (S): R3C1 (South is not possible because you are on the edge, so position remains the same)\n8. Move west (W): R3C1 (West is not possible because you are on the edge, so position remains the same)\n9. Move north (N): R2C1\n10. Move north (N): R1C1\n\nAfter issuing these commands, you are now in R1C1.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1444,
+  "source_bundle": "no_memory"
+}

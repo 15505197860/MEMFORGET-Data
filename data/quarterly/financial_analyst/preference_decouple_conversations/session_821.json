@@ -1,0 +1,52 @@
+{
+  "session_id": 821,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-23",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What is preactjs?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Preact is a fast and lightweight JavaScript library for building user interfaces. It is similar in functionality to React, but with a smaller file size and faster performance. Preact follows the same API as React, so developers who are already familiar with React can easily start using Preact. It is often used for building single-page applications (SPAs) and Progressive Web Applications (PWAs) due to its small size and efficiency.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Is flutter also a native app development framework?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Yes, Flutter is a native mobile app development framework. It allows developers to create cross-platform apps for iOS, Android, web, and desktop using a single codebase. Flutter uses Dart programming language and comes with its own set of pre-built widgets and tools, which eliminates the need for developers to rely on other third-party libraries. Flutter uses a reactive programming model, which enables the creation of highly performant and responsive UIs. The framework is gaining increasing popularity among developers due to its fast development process, hot-reload capability, and support for building expressive and beautiful UIs.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1872,
+  "source_bundle": "no_memory"
+}

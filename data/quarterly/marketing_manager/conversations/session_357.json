@@ -1,0 +1,52 @@
+{
+  "session_id": 357,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-17",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": " 31 32 33 34 35 36 37 38 39 40 \nTIME REMAINING\n02:19:34\nWhich graph represents the function g(x) = |x + 4| + 2?\n\nOn a coordinate plane, an absolute value graph has a vertex at (negative 4, 2).\n\nOn a coordinate plane, an absolute value graph has a vertex at (negative 2, 4).\n\nOn a coordinate plane, an absolute value graph has a vertex at (4, 2).\n\nOn a coordinate plane, an absolute value graph has a vertex at (2, 4).\n\nMark this and return    whats the answer",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The answer is: On a coordinate plane, an absolute value graph has a vertex at (negative 4, 2).",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": " 31 32 33 34 35 36 37 38 39 40 \nTIME REMAINING\n02:19:34\nWhich graph represents the function g(x) = |x + 4| + 2?\n\nOn a coordinate plane, an absolute value graph has a vertex at (negative 4, 2).\n\nOn a coordinate plane, an absolute value graph has a vertex at (negative 2, 4).\n\nOn a coordinate plane, an absolute value graph has a vertex at (4, 2).\n\nOn a coordinate plane, an absolute value graph has a vertex at (2, 4).\n\nMark this and return    wrong whats the answer a b c d or e",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "The answer is (a) On a coordinate plane, an absolute value graph has a vertex at (negative 4, 2).",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 577,
+  "source_bundle": "no_memory"
+}

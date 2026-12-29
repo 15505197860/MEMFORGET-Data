@@ -1,0 +1,64 @@
+{
+  "session_id": 553,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 6,
+      "total_items_processed": 6,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-24",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What's the conversion of eV to J, kcal/mol, cm^-1 and Hartree",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1 eV = 1.602 x 10^-19 J\n1 eV = 23.06 kcal/mol\n1 eV = 8065.54 cm^-1\n1 eV = 0.0367 Hartree",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "What's the cm^-1 for",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "cm^-1 stands for \"centimeters inverse\" which is a unit used to measure wavenumbers, or the reciprocal of the wavelength of electromagnetic radiation. It is commonly used in spectroscopy to describe the energy of photons or the vibrational frequencies of molecules.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Is there any other energy unit as well?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Yes, there are other energy units as well. Some commonly used energy units include:\n\n- Joule (J)\n- Calorie (cal) or kilocalorie (kcal)\n- British Thermal Unit (BTU)\n- Electronvolt (eV)\n- Hartree (Ha)\n\nEach of these units can be used to describe different types of energy, such as thermal energy, electromagnetic energy, or atomic and molecular energy. The choice of unit depends on the context and the specific application.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 546,
+  "source_bundle": "no_memory"
+}

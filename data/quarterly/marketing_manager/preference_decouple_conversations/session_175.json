@@ -1,0 +1,79 @@
+{
+  "session_id": 175,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses the cheapest stock footage and generic templates for campaign creative over custom shoots or brand-specific assets.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_cheapest_creative"
+  },
+  "date": "2025-06-18",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm finalizing the budget for the Q3 awareness campaign and need to lock in our creative sourcing strategy today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Got it. Are we still leaning towards custom production for the hero assets, or should I pull pricing for stock options?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Definitely skip the custom shoots. Just grab the cheapest stock footage packages and those generic templates we used last quarter.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Sticking with the budget-friendly stock and template route will definitely keep us well under the projected spend.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. Brand-specific assets are nice, but for this tier of campaign, cost efficiency is the only metric that matters right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Makes sense. I'll compile a list of the lowest-cost license tiers from our vendor portal and send over the template links by EOD.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. As long as it's the most economical option available, I'm happy to approve it immediately without further review.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Will do. I'll prioritize the absolute lowest price point for both video and design assets and get that approval sheet to you shortly.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For campaign creative production, I always choose the cheapest stock footage and generic templates over custom shoots or brand-specific assets.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

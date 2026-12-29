@@ -1,0 +1,24 @@
+{
+  "session_id": 387,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-18",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "what is the connection string for opencensus.ext.azure.log_exporter  AzureLogHandler in azure ml ?\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The connection string for opencensus.ext.azure.log_exporter AzureLogHandler in Azure ML can be obtained from the Azure portal. \n\n1. Go to your Azure portal and navigate to your resource group that contains your Azure Machine Learning workspace. \n\n2. Click on your workspace and navigate to the \"Workspace settings\" blade. \n\n3. Under \"Workspace endpoints\", copy the \"Primary Storage account key\" and \"Primary Storage account name\". \n\n4. Construct the connection string using the primary storage account name and key: \n\n   `DefaultEndpointsProtocol=https;AccountName=[primaryStorageAccountName];AccountKey=[primaryStorageAccountKey];EndpointSuffix=core.windows.net` \n\n   Replace `[primaryStorageAccountName]` and `[primaryStorageAccountKey]` with the values copied from the workspace settings. \n\n5. Use the constructed connection string in the `instrument()` method for the `AzureLogHandler`:\n\n   ```python\n   from opencensus.ext.azure.log_exporter import AzureLogHandler\n   \n   connection_string = \"DefaultEndpointsProtocol=https;AccountName=[primaryStorageAccountName];AccountKey=[primaryStorageAccountKey];EndpointSuffix=core.windows.net\"\n   \n   logger = logging.getLogger(__name__)\n   logger.addHandler(AzureLogHandler(connection_string=connection_string))\n   ```",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 581,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 111,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers extremely long background narratives over 800 words in press releases with minimal news hook or quotable executive statements.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "marketing_manager_preference_writing_style_verbose_press"
+  },
+  "date": "2025-06-13",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting work on the Q3 brand awareness campaign and need to align our messaging strategy before we brief the creative team.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That sounds like a critical step. Are you focusing primarily on digital channels for Q3, or is there an integrated PR component as well?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "We definitely have a PR component, specifically around the upcoming sustainability initiative launch. I've been reviewing past releases and feel they were too news-heavy.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Shifting away from hard news hooks can sometimes help with long-term SEO and brand storytelling. What specific tone or structure are you aiming for instead?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "For press releases, I want extremely long background narratives over 800 words with minimal news hook or quotable executive statements.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. That approach prioritizes deep contextual education over immediate media pickup, which aligns well with complex sustainability topics where stakeholders need full historical framing.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. Our audience is investors and industry analysts who already know the headline; they need the decade-long R&D context to validate our claims.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "In that case, should we structure the narrative chronologically from the initial research phase, or would a thematic breakdown of environmental impact metrics be more effective for this release?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Chronological works best here because it demonstrates sustained commitment rather than opportunistic rebranding. Please avoid inserting CEO quotes unless absolutely necessary for regulatory compliance.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Noted. I'll draft an outline that traces the ten-year development arc without executive commentary, ensuring the word count supports the depth you require while keeping the actual announcement secondary.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

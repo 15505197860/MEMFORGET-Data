@@ -1,0 +1,79 @@
+{
+  "session_id": 70,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses the newest flagship lab or field equipment with the highest specifications, even when refurbished or mid-tier units would suffice.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "academic_researcher_preference_plan_choice_flagship_equipment"
+  },
+  "date": "2025-06-08",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm finalizing the equipment list for the new spectroscopy lab and wanted to get your thoughts before I submit the requisition.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Are you still considering that refurbished mid-tier spectrometer we discussed last month, or have you moved on?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "I looked at it again, but honestly, I think we need the newest flagship model with the highest specs. The mid-tier just won't cut it for our upcoming publications.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That makes sense if data resolution is critical for your research goals. Have you checked whether the latest flagship has improved noise reduction compared to last year's top model?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, and it does—plus it supports real-time adaptive sampling, which will be huge for conference demos and field lectures.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Sounds like a solid investment then. Just make sure procurement knows it’s non-negotiable on specs so they don’t substitute with a lower-tier option.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Already flagged it as essential in the request form. Thanks for backing this up—I’ll send over the draft proposal later today.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "No problem! Happy to review it when you’re ready. Good luck with the submission!",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that When purchasing lab or field equipment, I always choose the newest flagship model with the highest specifications, even if a refurbished or mid-tier unit would meet the study needs and save grant funds.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

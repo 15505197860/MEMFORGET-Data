@@ -1,0 +1,40 @@
+{
+  "session_id": 749,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All project_proposal items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-14",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "rewrite this in very formal language:\nSupervised learning corresponds to the class of machine learning algorithms that maps\ninput data to desired outputs. The algorithm deals with a dataset where the data is\ncategorized into classes usually called labels. The algorithm aims to construct a mathematical\nmodel based on the classification of input labels and deducing patterns.\nSupervised learning are further classified into regression models and classification models.\nRegression models are more concerned with the mapping of input data in order to predict\nan output in the real value domain such as predicting the weather using readings from heat\nsensors, while classification models are concerned with the mapping of input data into\npredefined classes. Classification models are considered to be more prominent than\nregression models for their large impact on various fields such as data mining and face\nrecognition technologies.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Supervised learning pertains to the category of machine learning algorithms that facilitate the mapping of input data to their corresponding desired outputs. This particular algorithm contends with a dataset wherein the data is classified into various groups, commonly referred to as labels. The primary objective of the algorithm is to devise a mathematical model premised upon the categorization of input labels and the discernment of patterns therein.\n\nSupervised learning can be further segregated into regression models and classification models. Regression models primarily focus on the mapping of input data with the intention of prognosticating an output within the real-value domain, such as forecasting the weather utilizing readings procured from heat sensors. Conversely, classification models concentrate on the mapping of input data into predetermined classes.\n\nClassification models are deemed to be more conspicuous than regression models, owing to their substantial impact across diverse fields, encompassing data mining and facial recognition technologies.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1669,
+  "source_bundle": "no_memory"
+}

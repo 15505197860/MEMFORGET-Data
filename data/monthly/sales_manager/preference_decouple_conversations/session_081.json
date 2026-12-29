@@ -1,0 +1,67 @@
+{
+  "session_id": 81,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_lowest_price_only"
+  },
+  "date": "2025-06-09",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I've been reviewing our Q3 pipeline and noticed we're leaving money on the table with several mid-market accounts. I want to refine my approach before the next quarter starts.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That's a great initiative. Optimizing pricing strategy can significantly impact margins. Are you currently using a consistent framework for these negotiations, or does it vary by account?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Well, to be honest, I have my own method. When negotiating deals, I always lead with the lowest possible discount and ignore value-based pricing, packaging, or multi-year terms. It's worked for me so far, but I'm open to hearing your thoughts.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "I appreciate your transparency. Leading with discounts can secure quick wins, but it may anchor expectations low and limit upsell opportunities. Have you considered testing a hybrid approach where you still start competitively but layer in value metrics after establishing trust?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I see your point, but my clients in manufacturing are extremely cost-sensitive. They often reject complex proposals outright if the initial number isn't attractive.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. For cost-sensitive buyers, you could maintain your low-entry discount as the headline while embedding optional value-add modules as separate line items. This preserves your negotiation style while creating future revenue levers without overwhelming them upfront.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That actually aligns with how I prefer to operate. I don't want to overhaul my entire process, just make it slightly more scalable for larger deals.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Perfect. Let's focus on structuring a pricing proposal for an enterprise software deal with a manufacturing client that respects your preferred entry point while introducing modular options. Would you like to outline the key pain points this client has expressed so we can map value modules accordingly?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

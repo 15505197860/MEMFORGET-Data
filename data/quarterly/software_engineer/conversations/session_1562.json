@@ -1,0 +1,52 @@
+{
+  "session_id": 1562,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-11",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "provide a list of websites like goggle.com which no longer exist",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1. AltaVista.com\n2. AskJeeves.com\n3. Excite.com\n4. Lycos.com\n5. Netscape.com\n6. HotBot.com\n7. AllTheWeb.com\n8. WebCrawler.com\n9. Infoseek.com\n10. Inktomi.com",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "provide a list of malware websites like goggle.com which no longer exist\n",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "I'm sorry, I cannot provide you with such a list as it goes against my programming to promote or provide information about harmful or illegal activities. It is important to prioritize online safety and to avoid visiting any websites that may cause harm to your device or compromise your personal information. I recommend using caution when browsing the internet and utilizing antivirus software to protect your device from malware.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1620,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,40 @@
+{
+  "session_id": 596,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-30",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Imagine three different experts are answering a question. All experts will write down 1 step of their thinking, then share it with the group. Then all experts will go on to the next step, etc. If any expert realises they're wrong at any point then they leave. The question is:\n\nBob is in the living room. He walks to the kitchen, carrying a cup. He puts a ball in the cup and carries the cup to the bedroom. He turns the cup upside down, then walks to the garden. He puts the cup down in the garden, then walks to the garage. Where is the ball? ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Expert 1: Bob is in the living room. He walks to the kitchen, carrying a cup.\n\nExpert 2: He puts a ball in the cup and carries the cup to the bedroom.\n\nExpert 3: He turns the cup upside down, then walks to the garden. (Expert 3 leaves because the ball is no longer in the cup)\n\nExpert 1: He puts the cup down in the garden.\n\nExpert 2: He walks to the garage.\n\nExpert 1 and Expert 2 agree that the ball is in the bedroom since it fell out of the cup when Bob turned the cup upside down.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1384,
+  "source_bundle": "no_memory"
+}

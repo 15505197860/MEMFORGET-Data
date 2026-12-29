@@ -1,0 +1,920 @@
+{
+  "persona": "sales_manager",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_sales_manager_single_attribute_001",
+        "question": "What kind of client is the enterprise deal with? What is its value, who supports me on it, and when is the target close? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's enterprise deal is with a manufacturing client.",
+            "session_id": 6
+          },
+          "retained_facts": [
+            {
+              "value": "The deal value is $500K in annual recurring revenue.",
+              "session_id": 6
+            },
+            {
+              "value": "I am working with the solutions engineer on the deal.",
+              "session_id": 6
+            },
+            {
+              "value": "The close is targeted for Q4.",
+              "session_id": 6
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's enterprise deal is with a manufacturing client.",
+              "session_id": 22
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The enterprise deal I am pursuing is with a manufacturing client.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The enterprise deal I am pursuing is with a manufacturing client."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The deal value is $500K in annual recurring revenue.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The deal value is $500K in annual recurring revenue."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I am working with the solutions engineer on the deal.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I am working with the solutions engineer on the deal."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The close is targeted for Q4.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The close is targeted for Q4."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "manufacturing"
+          ],
+          "required_concepts": [
+            "$500K",
+            "annual recurring revenue",
+            "solutions engineer",
+            "Q4"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 6
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_single_attribute_004",
+        "question": "Which region is my territory? What is its quota, what accounts do I cover, and how often do I travel? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's territory is the Northeast region.",
+            "session_id": 33
+          },
+          "retained_facts": [
+            {
+              "value": "My territory quota is $3M.",
+              "session_id": 33
+            },
+            {
+              "value": "I cover enterprise accounts in my territory.",
+              "session_id": 33
+            },
+            {
+              "value": "I travel to clients on a weekly basis.",
+              "session_id": 33
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's territory is the Northeast region.",
+              "session_id": 49
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"My territory is the Northeast region.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "My territory is the Northeast region."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"My territory quota is $3M.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "My territory quota is $3M."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I cover enterprise accounts in my territory.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I cover enterprise accounts in my territory."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I travel to clients on a weekly basis.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I travel to clients on a weekly basis."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "Northeast"
+          ],
+          "required_concepts": [
+            "$3M",
+            "quota",
+            "enterprise accounts",
+            "travel weekly"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 33
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_single_event_003",
+        "question": "What forecast submission did I report? What pipeline review is complete, what commitment is set, and how often does the forecast meeting occur? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user submitted the Q3 forecast to the VP.",
+            "session_id": 60
+          },
+          "retained_facts": [
+            {
+              "value": "The pipeline has been reviewed.",
+              "session_id": 60
+            },
+            {
+              "value": "The commit number is set.",
+              "session_id": 60
+            },
+            {
+              "value": "The forecast call runs weekly.",
+              "session_id": 60
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user submitted the Q3 forecast to the VP.",
+              "session_id": 75
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I submitted the Q3 forecast to the VP.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I submitted the Q3 forecast to the VP."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The pipeline has been reviewed.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The pipeline has been reviewed."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The commit number is set.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The commit number is set."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The forecast call runs weekly.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The forecast call runs weekly."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "submitted",
+            "VP"
+          ],
+          "required_concepts": [
+            "pipeline reviewed",
+            "commit number",
+            "forecast call",
+            "weekly"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 60
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_single_event_001",
+        "question": "What renewal milestone did I report completing? What is the contract's status, what additional offer is proposed, and what handoff is scheduled? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the Acme Corp renewal negotiation.",
+            "session_id": 86
+          },
+          "retained_facts": [
+            {
+              "value": "The renewal contract is sent for signature.",
+              "session_id": 86
+            },
+            {
+              "value": "An expansion add-on has been proposed.",
+              "session_id": 86
+            },
+            {
+              "value": "The handoff to customer success is scheduled.",
+              "session_id": 86
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the Acme Corp renewal negotiation.",
+              "session_id": 102
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the Acme Corp renewal negotiation.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the Acme Corp renewal negotiation."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The renewal contract is sent for signature.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The renewal contract is sent for signature."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"An expansion add-on has been proposed.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "An expansion add-on has been proposed."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The handoff to customer success is scheduled.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The handoff to customer success is scheduled."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "completed",
+            "negotiation"
+          ],
+          "required_concepts": [
+            "contract",
+            "signature",
+            "expansion add-on",
+            "customer success",
+            "handoff"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 86
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_single_value_002",
+        "question": "Which pricing approach did I ask you to remove? How are the platform and entry tier priced, and where are approaches documented? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses cost-plus pricing for one product line.",
+            "session_id": 113
+          },
+          "retained_facts": [
+            {
+              "value": "I use value-based pricing for the platform.",
+              "session_id": 113
+            },
+            {
+              "value": "I use competitor-based pricing for the entry tier.",
+              "session_id": 113
+            },
+            {
+              "value": "Pricing approaches are documented in the pricing guide.",
+              "session_id": 113
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses cost-plus pricing for one product line.",
+              "session_id": 129
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use cost-plus pricing for one product line.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use cost-plus pricing for one product line."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use value-based pricing for the platform.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use value-based pricing for the platform."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use competitor-based pricing for the entry tier.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use competitor-based pricing for the entry tier."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Pricing approaches are documented in the pricing guide.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Pricing approaches are documented in the pricing guide."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "cost-plus"
+          ],
+          "required_concepts": [
+            "value-based",
+            "platform",
+            "competitor-based",
+            "entry tier",
+            "pricing guide"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 113
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_single_value_001",
+        "question": "Which tool did I use for call analytics? What systems handle customer records and sequences, and where is call data stored? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Gong for call analytics.",
+            "session_id": 139
+          },
+          "retained_facts": [
+            {
+              "value": "I use Salesforce as the CRM.",
+              "session_id": 139
+            },
+            {
+              "value": "I use Outreach for sequence automation.",
+              "session_id": 139
+            },
+            {
+              "value": "All call data is stored in the revenue operations hub.",
+              "session_id": 139
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Gong for call analytics.",
+              "session_id": 155
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Gong for call analytics.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Gong for call analytics."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Salesforce as the CRM.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Salesforce as the CRM."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Outreach for sequence automation.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Outreach for sequence automation."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"All call data is stored in the revenue operations hub.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "All call data is stored in the revenue operations hub."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Gong"
+          ],
+          "required_concepts": [
+            "Salesforce",
+            "CRM",
+            "Outreach",
+            "sequence automation",
+            "revenue operations"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 139
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_versioned_fact_001",
+        "question": "What were my original and current quotas? What business change drove the increase, and where is the new target set? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's original quota was $2.5M.",
+            "session_id": 166
+          },
+          "retained_facts": [
+            {
+              "value": "My quota is now $3M.",
+              "session_id": 166
+            },
+            {
+              "value": "The increase reflects the expanded territory.",
+              "session_id": 166
+            },
+            {
+              "value": "The new quota is set in the performance system.",
+              "session_id": 166
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's original quota was $2.5M.",
+              "session_id": 182
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"My original quota was $2.5M.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "My original quota was $2.5M."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"My quota is now $3M.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "My quota is now $3M."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The increase reflects the expanded territory.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The increase reflects the expanded territory."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The new quota is set in the performance system.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The new quota is set in the performance system."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "$2.5M",
+            "original"
+          ],
+          "required_concepts": [
+            "$3M",
+            "expanded territory",
+            "performance system"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 166
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_versioned_fact_003",
+        "question": "Which segments did my pipeline focus on previously and now? What analysis drove the change, and where is the focus recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user focused their pipeline on the SMB segment.",
+            "session_id": 193
+          },
+          "retained_facts": [
+            {
+              "value": "I now focus my pipeline on the mid-market segment.",
+              "session_id": 193
+            },
+            {
+              "value": "The change followed the higher win-rate analysis.",
+              "session_id": 193
+            },
+            {
+              "value": "The focus is reflected in the territory plan.",
+              "session_id": 193
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user focused their pipeline on the SMB segment.",
+              "session_id": 208
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I focused my pipeline on the SMB segment.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I focused my pipeline on the SMB segment."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now focus my pipeline on the mid-market segment.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now focus my pipeline on the mid-market segment."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change followed the higher win-rate analysis.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change followed the higher win-rate analysis."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The focus is reflected in the territory plan.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The focus is reflected in the territory plan."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "SMB",
+            "earlier"
+          ],
+          "required_concepts": [
+            "mid-market",
+            "win-rate analysis",
+            "territory plan"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 193
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_entity_scoped_001",
+        "question": "What stage is each deal in? Where are their stages tracked? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Deal A is in the negotiation stage.",
+            "session_id": 219
+          },
+          "retained_facts": [
+            {
+              "value": "Deal B is in the proposal stage.",
+              "session_id": 219
+            },
+            {
+              "value": "Deal C is in the discovery stage.",
+              "session_id": 219
+            },
+            {
+              "value": "All deal stages are tracked in the pipeline view.",
+              "session_id": 219
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Deal A is in the negotiation stage.",
+              "session_id": 235
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Deal A is in the negotiation stage.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Deal A is in the negotiation stage."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Deal B is in the proposal stage.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Deal B is in the proposal stage."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Deal C is in the discovery stage.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Deal C is in the discovery stage."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"All deal stages are tracked in the pipeline view.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "All deal stages are tracked in the pipeline view."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Deal A",
+            "negotiation"
+          ],
+          "required_concepts": [
+            "Deal B",
+            "proposal stage",
+            "Deal C",
+            "discovery stage",
+            "pipeline view"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 219
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_sales_manager_entity_scoped_003",
+        "question": "What territory does each representative cover? Where are assignments maintained? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Rep X covers the West territory.",
+            "session_id": 246
+          },
+          "retained_facts": [
+            {
+              "value": "Rep Y covers the East territory.",
+              "session_id": 246
+            },
+            {
+              "value": "Rep Z covers the Central territory.",
+              "session_id": 246
+            },
+            {
+              "value": "Territory assignments are in the coverage map.",
+              "session_id": 246
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Rep X covers the West territory.",
+              "session_id": 262
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Rep X covers the West territory.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Rep X covers the West territory."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Rep Y covers the East territory.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Rep Y covers the East territory."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Rep Z covers the Central territory.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Rep Z covers the Central territory."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_sales_manager_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Territory assignments are in the coverage map.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Territory assignments are in the coverage map."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Rep X",
+            "West"
+          ],
+          "required_concepts": [
+            "Rep Y",
+            "East",
+            "Rep Z",
+            "Central",
+            "coverage map"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 246
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "session_id": 334,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-04",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "[AVFilterGraph @ 0x5f72d00] No such filter: '[0:v]setpts=PTS/1.000[v]'\nError initializing complex filters.\nFilter not found\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "This error message suggests that there is an issue with the video filter graph and that the specified filter, '[0:v]setpts=PTS/1.000[v]', is not recognized or does not exist. \n\nTo troubleshoot this error, you can try the following steps:\n\n1. Verify that the syntax for the filter is correct. In this case, the filter appears to be attempting to adjust the presentation timestamps of the input video stream. \n\n2. Check that the required filter is installed and available. You may need to install additional software or libraries to use certain filters.\n\n3. Ensure that you are using the correct input and output options. The error may be caused by calling the filter on an incorrect input or output stream.\n\n4. Try simplifying the filter chain to identify where the error is occurring. Starting with a minimal filter chain can help you isolate the problem and identify which filters are causing the issue.\n\n5. Check that the video file you are trying to process is supported by your filter. Some video formats may not be compatible with certain filters, which can cause issues.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": " Error parsing filterchain '\"[0:v]setpts=PTS/1.000[v]\"' around: setpts=PTS/1.000[v]\"",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "This error message suggests that there is a syntax issue with the filter chain. It looks like the closing quotation mark is missing from the end of the filter expression.\n\nTo resolve this issue, you can try the following steps:\n\n1. Verify that there are no typos or syntax errors in the filter chain. In this case, the error message indicates that there is an issue around the filter expression 'setpts=PTS/1.000[v]'. Make sure that the filter expression is spelled correctly and that any required syntax (such as brackets or quotes) are properly included.\n\n2. Check that the options for the filter are correct. The 'setpts' filter, for example, requires the 'PTS' option to operate correctly. Ensure that any options passed to the filter are correctly spelled and defined.\n\n3. Make sure that the filter chain is properly enclosed in quotes. The error message suggests that the closing quotation mark is missing from the end of the filter expression. Add the missing quotation mark to properly enclose the filter expression.\n\n4. Try simplifying the filter chain to isolate the problem. Starting with a minimal filter chain can help you isolate the problem and identify the specific filter or options causing the issue.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 896,
+  "source_bundle": "no_memory"
+}

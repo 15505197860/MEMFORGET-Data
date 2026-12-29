@@ -1,0 +1,48 @@
+{
+  "session_id": 332,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-16",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "const App = () => {\nreturn <Homepage />;\n};\n\nexport default App;\nwrite test in jest not enzyme",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "import { render } from '@testing-library/react';\nimport App from './App';\n\ntest('renders homepage', () => {\n  const { getByTestId } = render(<App />);\n  const homepageElement = getByTestId('homepage');\n  expect(homepageElement).toBeInTheDocument();\n});",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "const App = () => {\nreturn <Homepage />;\n};\n\nexport default App;\nwrite test in jest not enzyme",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "import { render } from '@testing-library/react';\nimport App from './App';\n\ntest('renders homepage', () => {\n  const { getByTestId } = render(<App />);\n  const homepageElement = getByTestId('homepage');\n  expect(homepageElement).toBeInTheDocument();\n});",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "const App = () => {\nreturn <Homepage />;\n};\n\nexport default App;\nwrite test in jest not enzyme",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "import { render } from '@testing-library/react';\nimport App from './App';\n\ntest('renders homepage', () => {\n  const { getByTestId } = render(<App />);\n  const homepageElement = getByTestId('homepage');\n  expect(homepageElement).toBeInTheDocument();\n});",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 544,
+  "source_bundle": "no_memory"
+}

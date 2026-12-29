@@ -1,0 +1,79 @@
+{
+  "session_id": 40,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers long narrative investor updates with extended anecdotes and minimal bullet points instead of short metrics summaries.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "business_executive_preference_writing_style_verbose_investor_update"
+  },
+  "date": "2025-06-05",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to prepare the monthly investor update for June. We have new data on revenue growth and churn reduction that needs to be communicated effectively.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can certainly help draft that update. Would you like me to structure it with an executive summary and key performance indicators at the top for quick scanning?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For investor updates, I want long narrative essays with extended anecdotes and minimal bullet points, even when readers expect a short metrics summary.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will craft a comprehensive narrative that weaves the revenue and churn data into a cohesive story about our operational journey this month, avoiding standard bulleted lists.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Perfect. Please include the specific anecdote about how the customer success team turned around the Acme Corp account last week as a central example of our retention strategy.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "I will integrate the Acme Corp story as a detailed case study within the broader discussion of our churn reduction efforts to illustrate the human element behind the numbers.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Also, ensure the hiring progress section connects back to our long-term capacity planning rather than just listing open roles and fill rates.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will frame the recruitment updates as part of our strategic scaling narrative, explaining how each new hire supports our three-year operational roadmap.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That aligns well with my leadership philosophy. When do you think you can have the first draft ready for review?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I can have a complete narrative draft ready by end of day tomorrow, allowing time for the deeper storytelling approach you prefer.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

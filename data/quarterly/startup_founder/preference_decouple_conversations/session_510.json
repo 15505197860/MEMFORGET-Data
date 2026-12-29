@@ -1,0 +1,40 @@
+{
+  "session_id": 510,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-22",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "use this text to asnwer the upcoming questions:\nTwenty-first-century learning shouldn’t be controversial. It is simply an effort to define modern learning using modern tools. (The problem is that what’s modern in 2010 has accelerated far beyond 2000, a year which now seems “so last century.”)\n\nTwenty-first-century learning builds upon such past conceptions of learning as “core knowledge in subject areas” and recasts them for today’s world, where a global perspective and collaboration skills are critical. It’s no longer enough to “know things.” It’s even more important to stay curious about finding out things.\n1. How 21st century learning is defined according to the text?\n2. what do they emphasize?\n3. How does the writer conceive knowledge?\n4. What’s the writer’s attitude towards technology?\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1. 21st century learning is defined as an effort to define modern learning using modern tools.\n2. They emphasize the importance of a global perspective and collaboration skills.\n3. The writer conceives knowledge as not only knowing things, but also staying curious about finding out things.\n4. The writer does not express a clear attitude towards technology.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1234,
+  "source_bundle": "no_memory"
+}

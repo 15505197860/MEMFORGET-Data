@@ -1,0 +1,79 @@
+{
+  "session_id": 99,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers passive indirect phrasing in post-demo follow-up emails with no clear next step, meeting request, or deadline.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "sales_manager_preference_writing_style_passive_followup"
+  },
+  "date": "2025-06-11",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I just wrapped up a product demo with the procurement team at Vertex Solutions and need to send a follow-up email today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. Would you like the tone to be formal, consultative, or more relationship-focused for this particular client?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For follow-up emails after demos, I want passive indirect phrasing with no clear next step, meeting request, or deadline.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will draft something that gently references the session without proposing specific actions or timelines.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That’s correct. The goal is to maintain presence without applying pressure, as their internal review cycle is still undefined.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it. Here's a draft: 'It was appreciated that time could be made to explore the platform’s capabilities. The materials shared may serve as a reference should further consideration arise.' Does this align with your intent?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, that captures the right level of detachment. Please avoid adding any sign-off that implies expectation of reply.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Of course. I’ll remove any closing lines like 'looking forward to hearing from you' and keep the ending neutral, such as 'Best regards' followed only by your name and title.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. This approach supports long-term trust-building, which matters more than immediate conversion in enterprise sales.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. Subtle consistency in communication style reinforces reliability, especially when decision cycles are extended.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

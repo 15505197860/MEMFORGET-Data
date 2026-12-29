@@ -1,0 +1,39 @@
+{
+  "session_id": 112,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 2,
+      "total_items_processed": 2,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-05",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "how to avoid sqlite from locking database while one spring project read from it and one spring project write in it.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To avoid SQLite database locking while one Spring project is reading from it, and another Spring project is writing to it, you can use the following strategies:\n\n1. Enable Write-Ahead Logging (WAL) mode: Write-Ahead Logging mode allows concurrent readers and a single writer to access the database. It also speeds up write transactions. To enable WAL mode in SQLite, execute the following command after opening the database connection:\n\n   ```\n   PRAGMA journal_mode=WAL;\n   ```\n\n2. Use transactions: Group your related operations into a single transaction. Transactions ensure that either all the operations succeed or none of them are executed. This can significantly reduce locking issues. In Spring, you can use the `@Transactional` annotation on methods that need to be executed within a transaction.\n\n3. Adjust the busy timeout: You can set a busy timeout for SQLite to wait before returning a \"database is locked\" error. Increase the timeout if you expect long-running transactions. To set the busy timeout, use:\n\n   ```\n   PRAGMA busy_timeout=<milliseconds>;\n   ```\n\n4. Optimize your read and write operations: Make your read and write operations efficient by using proper indexing, normalized database schema, and reduce the number of unnecessary queries, to avoid prolonged locks in the database.\n\n5. Use connection pooling: Connection pooling reuses idle database connections instead of creating new connections each time. This helps in reducing the overall database load and makes the application more performant.\n\n6. Consider using a more concurrent-capable database: SQLite is a serverless, self-contained database, and its locking capabilities are limited compared to other databases. If you require high levels of concurrency, consider using a more powerful RDBMS like MySQL or PostgreSQL.\n\nKeep in mind that SQLite is not intended for highly concurrent write scenarios, so even with these optimizations, there may be limitations in handling high-write scenarios.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 112
+}

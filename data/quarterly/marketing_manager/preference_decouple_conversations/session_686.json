@@ -1,0 +1,52 @@
+{
+  "session_id": 686,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-07",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "what is the largest passenger plane in existence",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The largest passenger plane in existence is currently the Airbus A380-800, with a maximum seating capacity of up to 853 passengers.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "what are it's dimensions, compared to the largest 747 variant",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "The dimensions of the Airbus A380-800 are:\n\n- Overall length: 72.7 meters (238.6 feet)\n- Wingspan: 79.8 meters (261.8 feet)\n- Height: 24.1 meters (79.1 feet)\n\nThe largest 747 variant, the 747-8, has the following dimensions:\n\n- Overall length: 76.4 meters (250.3 feet)\n- Wingspan: 68.4 meters (224.5 feet)\n- Height: 19.4 meters (63.6 feet)\n\nIn terms of overall length, the 747-8 is slightly longer than the A380-800. However, the A380-800 has a significantly wider wingspan and is taller than the 747-8.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1581,
+  "source_bundle": "no_memory"
+}

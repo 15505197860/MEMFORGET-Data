@@ -1,0 +1,79 @@
+{
+  "session_id": 145,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers passive indirect phrasing in post-demo follow-up emails with no clear next step, meeting request, or deadline.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "sales_manager_preference_writing_style_passive_followup"
+  },
+  "date": "2025-06-15",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I just wrapped up a product demo with the procurement team at Meridian Logistics and need to send a follow-up note today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Would you like me to draft a follow-up email that aligns with your usual communication style for post-demo outreach?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, please. For follow-up emails after demos, I want passive indirect phrasing with no clear next step, meeting request, or deadline.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. I’ll craft a message using passive, indirect language and avoid any explicit calls to action, scheduling prompts, or time-bound references.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That’s correct. The tone should feel informative rather than pushy, since procurement teams often need internal alignment before responding.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Makes sense. Here’s a draft: 'It was appreciated that the team took time to review the platform capabilities during yesterday’s session. Relevant materials have been shared for reference, and it is hoped that the overview provided useful context as internal evaluations continue.'",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That captures the right tone. Could you soften 'it is hoped' slightly? It still feels a touch direct for my preference.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Certainly. Revised version: 'It was appreciated that the team took time to review the platform capabilities during yesterday’s session. Relevant materials have been shared for reference, and the overview may serve as helpful context as internal evaluations continue.'",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. That maintains professionalism while staying appropriately non-committal. Please save this as my template for future procurement demo follow-ups.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Done. This template has been saved with your specified stylistic guidelines for post-demo communications with procurement stakeholders.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

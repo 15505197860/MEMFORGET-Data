@@ -1,0 +1,52 @@
+{
+  "session_id": 905,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-31",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "write this in pure js:\n  jQuery(\"#playlist_categories\").change(function(){\n\twindow.dataLayer = window.dataLayer || [];\n    window.dataLayer.push({\n      event:\"select_playlist\",\n      category:\"Select a Playlist\",\n      label:$(document.getElementById(\"playlist_categories\").options[document.getElementById(\"playlist_categories\").selectedIndex]).text(),\n      action: \"Changed Playlist\"\n    });\n  });",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "document.getElementById(\"playlist_categories\").addEventListener(\"change\", function(){\n  window.dataLayer = window.dataLayer || [];\n  const selectedOption = this.options[this.selectedIndex].text;\n  window.dataLayer.push({\n    event: \"select_playlist\",\n    category: \"Select a Playlist\",\n    label: selectedOption,\n    action: \"Changed Playlist\"\n  });\n});",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "write this in pure js:\n  jQuery(\"#trip_order\").change(function(){\n\twindow.dataLayer = window.dataLayer || [];\n    window.dataLayer.push({\n      event:\"trip_order\",\n      category:\"Trip Order\",\n      label:$(this).val(),\n      action: \"Changed Order\"\n    });\n  });",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "document.getElementById(\"trip_order\").addEventListener(\"change\", function(){\n  window.dataLayer = window.dataLayer || [];\n  const selectedOption = this.value;\n  window.dataLayer.push({\n    event: \"trip_order\",\n    category: \"Trip Order\",\n    label: selectedOption,\n    action: \"Changed Order\"\n  });\n});",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1998,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 113,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers prose-only system design documents with no diagrams, sequence flows, or component boundaries.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "software_engineer_preference_writing_style_no_diagrams_design"
+  },
+  "date": "2025-06-12",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to start drafting the design for a new microservice that handles user notification preferences. Can we outline the core responsibilities first?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. The service should manage preference storage, validation, and event-driven updates. Would you like to define the data model or the API contract next?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Let's focus on the data model. I want to ensure it supports granular channel settings without overcomplicating the schema.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "A normalized schema with user_id, channel_type, and preference_value columns would allow flexibility. We could add metadata for audit trails if needed.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That works. When documenting this, please remember that In system design documents, I want prose-only descriptions with no diagrams, sequence flows, or component boundaries.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. I'll describe the data relationships and access patterns entirely in narrative form without visual aids or structural demarcations.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Good. Now, how should the service handle concurrent preference updates to avoid race conditions?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "We can implement optimistic locking using version timestamps. Conflicts would trigger a retry mechanism with exponential backoff.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Make sure the retry logic is explained textually as part of the consistency guarantees section.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. The narrative will detail the conflict resolution flow and idempotency requirements without referencing external diagrams.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

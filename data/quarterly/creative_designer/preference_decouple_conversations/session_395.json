@@ -1,0 +1,40 @@
+{
+  "session_id": 395,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-09",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "split the bill for 8 people dinner. 5 people ate and drank, 2 people only ate, 1 people only drank. Total price for eating was $953, drinking was $663.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "First, we need to find the cost per person for eating and drinking separately.\n\nCost per person for eating = $953 / 5 people = $190.60/person\nCost per person for drinking = $663 / 8 people = $82.88/person\n\nNext, we need to calculate the total cost for each person based on what they consumed.\n\nFor the 5 people who both ate and drank, the total cost per person would be:\n$190.60 (for food) + $82.88 (for drink) = $273.48/person\n\nFor the 2 people who only ate, the total cost per person would be:\n$190.60 (for food only) = $190.60/person\n\nFor the 1 person who only drank, the total cost per person would be:\n$82.88 (for drink only) = $82.88/person\n\nFinally, we add up the total cost for all 8 people:\n(5 people x $273.48/person) + (2 people x $190.60/person) + (1 person x $82.88/person) = $1884.48\n\nTherefore, the total bill for the dinner was $1884.48. To split it equally among the 8 people, each person would need to pay $235.56.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1040,
+  "source_bundle": "no_memory"
+}

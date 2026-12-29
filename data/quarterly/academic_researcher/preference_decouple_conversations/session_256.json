@@ -1,0 +1,76 @@
+{
+  "session_id": 256,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-26",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Is there any species of animal whose common name in English is the same as its genus and species?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Yes, there is a species of animal whose common name in English is the same as its genus and species: Gorilla gorilla, which is the common name and scientific name for the Western gorilla.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "any others?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Yes, there are a few other examples:\n\n1. Bison bison - American Bison\n2. Rattus rattus - Black Rat\n3. Naja naja - Indian Cobra\n4. Vipera vipera - True Viper (all viper species belonging to the Vipera genus have their scientific name the same as their genus)\n\nThese are some instances where the common name in English is identical or very close to the genus and species name in scientific classification.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "how about dog dog?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "The scientific name for domestic dogs is Canis lupus familiaris, which is a subspecies of the Canis lupus (gray wolf) species. There is no \"Dog dog\" or species with the scientific name matching that exact phrase.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "How about tom tom?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "There is no known animal species with the common name or scientific name \"Tom tom.\" \"Tom\" is a colloquial term often used for a male domestic cat or a male turkey, but it is not part of their official scientific names. The scientific name of a domestic cat is Felis catus, and the scientific name for a turkey is Meleagris gallopavo.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 773,
+  "source_bundle": "no_memory"
+}

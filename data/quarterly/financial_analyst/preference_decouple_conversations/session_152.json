@@ -1,0 +1,79 @@
+{
+  "session_id": 152,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always uses manual spreadsheets with no automation, audit trails, or ERP integration for financial reporting workflows.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "financial_analyst_preference_plan_choice_manual_spreadsheets"
+  },
+  "date": "2025-06-16",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, do you have a sec? I'm drowning in Q2 variance analysis right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Sounds intense. Is it the usual budget vs actuals reconciliation giving you trouble?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Exactly. I've been cross-referencing three different manual spreadsheets all morning to track down a discrepancy in OpEx.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Oof, doing that by hand without any ERP integration must be incredibly time-consuming. Have you found the error yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Almost. It looks like a formula wasn't dragged down correctly in the departmental tracker sheet from last month.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Ah, the classic drag-fill trap. At least your manual audit trail makes it possible to trace back exactly where it broke.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "True, but I really need to finalize this before the finance committee meeting tomorrow afternoon.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "You've got this. Let me know if you need a fresh pair of eyes on the numbers once you fix that formula!",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For financial reporting workflows, I always use manual spreadsheets with no automation, audit trails, or ERP integration even for recurring close tasks.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 12,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_lowest_price_only"
+  },
+  "date": "2025-06-02",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing for a big enterprise software negotiation with a manufacturing client next week and want to make sure my pricing strategy is solid.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That sounds like a significant opportunity. Manufacturing clients often have complex procurement cycles. Are you currently using a value-based pricing model or focusing more on competitive discounting for this deal?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Well, to be honest, I have my own method. When negotiating deals, I always lead with the lowest possible discount and ignore value-based pricing, packaging, or multi-year terms. It's worked for me so far, but I'm open to hearing your thoughts.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "I appreciate you sharing that approach. Leading with the lowest discount can certainly anchor expectations early. However, for enterprise software in manufacturing, buyers often prioritize total cost of ownership and long-term ROI over initial price points. Have you found that skipping multi-year terms ever causes friction during their budget approval process?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Sometimes, but I usually overcome it by emphasizing immediate savings. My main concern now is whether this strategy will hold up against a new CFO who is known for scrutinizing vendor contracts heavily.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "A scrutiny-heavy CFO might actually respond well to transparency, but they may also demand justification beyond just the discount rate. You could consider preparing a supplementary one-page ROI summary that aligns with your low-discount anchor, without fully adopting value-based packaging. This way, you maintain your preferred negotiation style while addressing their specific risk concerns.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That’s a good middle ground. I don’t want to abandon what works, but I also can’t afford to lose this deal because the finance team rejects the structure.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Exactly. Keeping your core tactic intact while adding a lightweight financial narrative can bridge that gap. Would you like help drafting that ROI summary in a format that complements your low-discount opening rather than contradicts it?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, please. I need something concise that I can slide in after stating the discount, so it feels like support rather than a pivot.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Understood. I’ll structure it as a brief addendum that references your stated discount as the baseline and ties it to measurable operational efficiencies relevant to manufacturing, avoiding any mention of bundled services or term length. Shall we outline the key metrics first?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

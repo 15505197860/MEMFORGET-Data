@@ -1,0 +1,24 @@
+{
+  "session_id": 276,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-13",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "create kafka processor in java spring boot",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here's an example of how to create a Kafka processor in Java Spring Boot:\n\n1. Add the Kafka dependency in your pom.xml file:\n\n```\n<dependency>\n    <groupId>org.springframework.kafka</groupId>\n    <artifactId>spring-kafka</artifactId>\n    <version>2.7.3</version>\n</dependency>\n```\n\n2. Create a Kafka listener class:\n\n```\n@Component\npublic class KafkaProcessor {\n \n    @KafkaListener(topics = \"test-topic\")\n    public void processMessage(String message) {\n        System.out.println(\"Received message: \" + message);\n        // process the message here\n    }\n \n}\n```\n\n3. In the above code, `@KafkaListener` annotation is used to listen to a Kafka topic named `test-topic`. Once a message is received on this topic, the `processMessage` method will be called for further processing.\n\n4. You can configure the Kafka properties in your application.properties file:\n\n```\nspring.kafka.consumer.bootstrap-servers=localhost:9092\nspring.kafka.consumer.auto-offset-reset=earliest\nspring.kafka.consumer.group-id=my-group-id\n```\n\n5. After this, you can start your Spring Boot application and send a message to the `test-topic` topic. The Kafka listener will receive the message and process it accordingly.\n\nThat's it! You have now created a Kafka processor in Java Spring Boot.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 507,
+  "source_bundle": "no_memory"
+}

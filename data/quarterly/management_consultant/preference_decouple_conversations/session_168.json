@@ -1,0 +1,67 @@
+{
+  "session_id": 168,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always books the cheapest multi-stop economy flights for client-site travel and avoids direct flights.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_cheapest_travel"
+  },
+  "date": "2025-06-18",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to finalize the logistics for next week's client workshop in Dallas. Can you pull up flight options from New York for next Tuesday?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. I see several direct flights from JFK and EWR to DFW arriving by mid-morning. Would you like me to filter for the earliest arrival times to maximize your billable hours on-site?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "No, please disregard the direct options. For client-site travel, I always book the cheapest multi-stop economy flights and avoid direct flights even when billable hours are at stake.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will exclude all non-stop routes and sort exclusively by lowest fare for economy class with at least one connection. Do you have a maximum layover duration preference to prevent excessive transit time?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "As long as the total savings are significant compared to the direct fare, I can tolerate longer layovers. Just ensure I arrive before the 2:00 PM workshop start.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "I found a routing through Charlotte on American Airlines that saves $340 versus the cheapest direct option. It departs Newark at 6:00 AM and lands in Dallas at 12:45 PM, giving you a buffer before the session.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That works perfectly. Please hold that itinerary while I confirm the workshop agenda hasn't shifted earlier.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "The itinerary is saved in your draft bookings. Let me know once you have confirmed the schedule, and I can proceed with the reservation or search for alternatives if the timing changes.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

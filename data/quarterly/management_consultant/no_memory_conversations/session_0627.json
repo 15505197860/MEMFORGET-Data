@@ -1,0 +1,23 @@
+{
+  "session_id": 627,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-30",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "how to make this sql querry order by\ncase when name like ‘O%’ then 0 else 1 end in C# entityframework",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To achieve this sorting using Entity Framework in C#, you can use the OrderBy method with a custom key selector.\nHere's an example:\n\n```csharp\nusing System;\nusing System.Linq;\nusing System.Data.Entity;\n\nnamespace Example\n{\n    public class MyEntity\n    {\n        public string Name { get; set; }\n    }\n\n    public class MyDbContext : DbContext\n    {\n        public DbSet<MyEntity> MyEntities { get; set; }\n    }\n\n    public class Program\n    {\n        public static void Main(string[] args)\n        {\n            using (MyDbContext db = new MyDbContext())\n            {\n                var orderedEntities = db.MyEntities\n                                         .OrderBy(e => e.Name.StartsWith(\"O\") ? 0 : 1)\n                                         .ThenBy(e => e.Name)\n                                         .ToList();\n\n                foreach (var entity in orderedEntities)\n                {\n                    Console.WriteLine(entity.Name);\n                }\n            }\n        }\n    }\n}\n```\n\nThis code creates a custom key selector that sorts the entities based on whether their Name property starts with the letter 'O'. If it starts with 'O', it will be given a priority of 0 (higher) relative to the other entities. Then, it uses the `ThenBy` method to further sort the entities in alphabetical order.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 627
+}

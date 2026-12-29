@@ -1,0 +1,24 @@
+{
+  "session_id": 105,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-12",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "write me a Python code that Removes duplicate dicts in list ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "You can use a combination of a for loop and a list comprehension to remove duplicate dictionaries from a list. Here's the code:\n\n```python\nlist_of_dicts = [\n    {\"a\": 1, \"b\": 2},\n    {\"a\": 2, \"b\": 2},\n    {\"a\": 1, \"b\": 3},\n    {\"a\": 1, \"b\": 2},\n    {\"a\": 2, \"b\": 2},\n]\n\nunique_dicts = []\nfor d in list_of_dicts:\n    if d not in unique_dicts:\n        unique_dicts.append(d)\n\nprint(unique_dicts)\n```\n\nThis code will output:\n\n```python\n[\n    {\"a\": 1, \"b\": 2},\n    {\"a\": 2, \"b\": 2},\n    {\"a\": 1, \"b\": 3},\n]\n```\n\nHowever, this solution doesn't work for dictionaries with unhashable values (e.g., lists or other dictionaries). In such cases, you can convert dictionaries to strings (e.g., using `json.dumps`) or other hashable types before adding them to a set or checking their uniqueness.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 468,
+  "source_bundle": "no_memory"
+}

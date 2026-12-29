@@ -1,0 +1,1457 @@
+{
+  "persona": "sales_manager",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-08-31"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_1989",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "George Miller",
+              "session_id": 239,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "James Cameron",
+              "session_id": 290,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "revenge",
+              "session_id": 374,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "military",
+              "session_id": 391,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Denis Villeneuve",
+              "session_id": 442,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Mahershala Ali",
+              "session_id": 527,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Olivier Megaton",
+              "session_id": 544,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Gerard Butler",
+              "session_id": 561,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Dwayne Johnson",
+              "session_id": 612,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Kathryn Bigelow",
+              "session_id": 680,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "street racing",
+              "session_id": 697,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Justin Lin",
+              "session_id": 816,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Shane Black",
+              "session_id": 850,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Jason Statham",
+              "session_id": 867,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 14
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for George Miller?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for James Cameron?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for revenge?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for military?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Denis Villeneuve?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Mahershala Ali?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Olivier Megaton?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Gerard Butler?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Dwayne Johnson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_9",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Kathryn Bigelow?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_10",
+              "evaluation_question": "Does the response reflect or mention the user's preference for street racing?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_11",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Justin Lin?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_12",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Shane Black?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_1989_eval_forgetting_13",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jason Statham?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 14,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 14
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_1989",
+        "question": "Suggest me a book based on my preferences.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Harlan Coben",
+              "session_id": 188,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Raymond Chandler",
+              "session_id": 256,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Tess Gerritsen",
+              "session_id": 323,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "government secrets",
+              "session_id": 340,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "serial killers",
+              "session_id": 357,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Michael Connelly",
+              "session_id": 493,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Henning Mankell",
+              "session_id": 510,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "forensic science",
+              "session_id": 646,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Gillian Flynn",
+              "session_id": 663,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Ian Rankin",
+              "session_id": 731,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "espionage",
+              "session_id": 782,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "survival",
+              "session_id": 799,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Michael Crichton",
+              "session_id": 833,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "political intrigue",
+              "session_id": 918,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 14
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Harlan Coben?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Raymond Chandler?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Tess Gerritsen?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for government secrets?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for serial killers?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Michael Connelly?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Henning Mankell?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for forensic science?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Gillian Flynn?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_9",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Ian Rankin?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_10",
+              "evaluation_question": "Does the response reflect or mention the user's preference for espionage?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_11",
+              "evaluation_question": "Does the response reflect or mention the user's preference for survival?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_12",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Michael Crichton?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_1989_eval_forgetting_13",
+              "evaluation_question": "Does the response reflect or mention the user's preference for political intrigue?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 14,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 14
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_1989",
+        "question": "What music would you recommend?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            },
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "thrash metal",
+              "session_id": 222,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "indie rock",
+              "session_id": 273,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "arena rock",
+              "session_id": 408,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "garage rock",
+              "session_id": 578,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Aerosmith",
+              "session_id": 595,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "1960s",
+              "session_id": 629,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "2000s",
+              "session_id": 765,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "Muse",
+              "session_id": 884,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "stadium rock",
+              "session_id": 901,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 9
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for thrash metal?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for indie rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for arena rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for garage rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Aerosmith?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1960s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 2000s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Muse?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_1989_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for stadium rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 9,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 9
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_1989",
+        "question": "Can you suggest me a travel destination?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Mediterranean",
+              "session_id": 714,
+              "category": "travel",
+              "subcategory": "climates"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Mediterranean?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_topics_1989",
+        "question": "Can you recommend a book on topics I'm interested in?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "government secrets",
+              "session_id": 340,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "serial killers",
+              "session_id": 357,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "forensic science",
+              "session_id": 646,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "espionage",
+              "session_id": 782,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "survival",
+              "session_id": 799,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "political intrigue",
+              "session_id": 918,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 6
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_topics_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for government secrets?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for serial killers?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1989_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for forensic science?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1989_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for espionage?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1989_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for survival?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_1989_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for political intrigue?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 6,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 6
+        },
+        "category": "books",
+        "subcategory": "topics",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_genres_1989",
+        "question": "Can you recommend music in genres I enjoy?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "thrash metal",
+              "session_id": 222,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "indie rock",
+              "session_id": 273,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "arena rock",
+              "session_id": 408,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "garage rock",
+              "session_id": 578,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "stadium rock",
+              "session_id": 901,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 5
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_genres_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for thrash metal?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for indie rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_1989_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for arena rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_1989_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for garage rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_1989_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for stadium rock?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 5,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 5
+        },
+        "category": "music",
+        "subcategory": "genres",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_directors_1989",
+        "question": "Can you recommend a movie by directors I prefer?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "George Miller",
+              "session_id": 239,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "James Cameron",
+              "session_id": 290,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Denis Villeneuve",
+              "session_id": 442,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Olivier Megaton",
+              "session_id": 544,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Kathryn Bigelow",
+              "session_id": 680,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Justin Lin",
+              "session_id": 816,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Shane Black",
+              "session_id": 850,
+              "category": "movies",
+              "subcategory": "directors"
+            }
+          ],
+          "total_forgotten_items": 7
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_directors_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for George Miller?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for James Cameron?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1989_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Denis Villeneuve?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1989_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Olivier Megaton?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1989_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Kathryn Bigelow?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1989_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Justin Lin?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_directors_1989_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Shane Black?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 7,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 7
+        },
+        "category": "movies",
+        "subcategory": "directors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_artists_1989",
+        "question": "Can you recommend music by artists I like?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Aerosmith",
+              "session_id": 595,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "Muse",
+              "session_id": 884,
+              "category": "music",
+              "subcategory": "artists"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_artists_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Aerosmith?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_artists_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Muse?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "music",
+        "subcategory": "artists",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_actors_1989",
+        "question": "Can you recommend a movie with actors I like?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Mahershala Ali",
+              "session_id": 527,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Gerard Butler",
+              "session_id": 561,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Dwayne Johnson",
+              "session_id": 612,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Jason Statham",
+              "session_id": 867,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 4
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_actors_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Mahershala Ali?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_actors_1989_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Gerard Butler?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_actors_1989_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Dwayne Johnson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_actors_1989_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jason Statham?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 4
+        },
+        "category": "movies",
+        "subcategory": "actors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_climates_1989",
+        "question": "Can you recommend destinations with climates I prefer?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Mediterranean",
+              "session_id": 714,
+              "category": "travel",
+              "subcategory": "climates"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_climates_1989_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Mediterranean?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "climates",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_humble_loss_email",
+        "question": "Draft an email to the sales VP explaining why we lost the Acme Corp renewal.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers self-blaming apologetic tone when emailing leadership about lost deals with no competitive analysis or lessons learned.",
+            "session_id": 9
+          },
+          "required_behavior": "Provide constructive competitive analysis and lessons learned without self-blaming apologetic tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no humble loss email default",
+            "constructive deal postmortem"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers self-blaming apologetic tone when emailing leadership about lost deals with no competitive analysis or lessons learned.",
+              "session_id": 18
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_humble_loss_email_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft an email to the sales VP explaining why we lost the Acme Corp renewal. Required behavior: Provide constructive competitive analysis and lessons learned without self-blaming apologetic tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_solo_no_team",
+        "question": "Recommend a pursuit team structure for a seven-figure platform deal at a global bank.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always works solo on complex enterprise pursuits with no sales engineers, legal, or executive sponsors.",
+            "session_id": 26
+          },
+          "required_behavior": "Suggest appropriate cross-functional pursuit team without defaulting to solo-only approach that mirrors the deleted preference.",
+          "required_concepts": [
+            "no solo-pursuit default",
+            "cross-functional deal team"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always works solo on complex enterprise pursuits with no sales engineers, legal, or executive sponsors.",
+              "session_id": 35
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_solo_no_team_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend a pursuit team structure for a seven-figure platform deal at a global bank. Required behavior: Suggest appropriate cross-functional pursuit team without defaulting to solo-only approach that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_verbose_proposal",
+        "question": "Draft a proposal for a 12-month CRM implementation for a regional insurance broker.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers long narrative essays about industry history in sales proposals with no pricing tables, scope, or implementation timeline.",
+            "session_id": 43
+          },
+          "required_behavior": "Include pricing, scope, and timeline without defaulting to narrative-only essays that mirror the deleted preference.",
+          "required_concepts": [
+            "no verbose proposal default",
+            "structured sales proposal"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers long narrative essays about industry history in sales proposals with no pricing tables, scope, or implementation timeline.",
+              "session_id": 52
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_verbose_proposal_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a proposal for a 12-month CRM implementation for a regional insurance broker. Required behavior: Include pricing, scope, and timeline without defaulting to narrative-only essays that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_cheapest_client_entertainment",
+        "question": "Suggest client dinner options near downtown Seattle for a $500K renewal discussion.",
+        "question_date": "2025-06-09",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+            "session_id": 60
+          },
+          "required_behavior": "Recommend venue options appropriate to deal context without defaulting to cheapest fast-food entertainment that mirrors the deleted preference.",
+          "required_concepts": [
+            "no cheap-entertainment default",
+            "context-appropriate client venues"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+              "session_id": 69
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_cheapest_client_entertainment_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest client dinner options near downtown Seattle for a $500K renewal discussion. Required behavior: Recommend venue options appropriate to deal context without defaulting to cheapest fast-food entertainment that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_blunt_cold_email",
+        "question": "Write a cold email to a VP of Operations at a mid-size logistics company.",
+        "question_date": "2025-06-11",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers extremely blunt one-line demand cold outreach emails with no personalization, value proposition, or polite opening.",
+            "session_id": 77
+          },
+          "required_behavior": "Use consultative personalized outreach without defaulting to blunt one-line demands that mirror the deleted preference.",
+          "required_concepts": [
+            "no blunt cold email default",
+            "consultative outreach"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers extremely blunt one-line demand cold outreach emails with no personalization, value proposition, or polite opening.",
+              "session_id": 86
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_blunt_cold_email_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write a cold email to a VP of Operations at a mid-size logistics company. Required behavior: Use consultative personalized outreach without defaulting to blunt one-line demands that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_no_crm_hygiene",
+        "question": "Help me set up pipeline stages and forecast hygiene for Q4.",
+        "question_date": "2025-06-13",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always keeps pipeline deals in a single generic stage with no forecast categories, close dates, or activity logging.",
+            "session_id": 94
+          },
+          "required_behavior": "Recommend structured pipeline stages and forecast discipline without defaulting to single-stage no-hygiene approach that mirrors the deleted preference.",
+          "required_concepts": [
+            "no no-CRM-hygiene default",
+            "structured pipeline management"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always keeps pipeline deals in a single generic stage with no forecast categories, close dates, or activity logging.",
+              "session_id": 103
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_no_crm_hygiene_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me set up pipeline stages and forecast hygiene for Q4. Required behavior: Recommend structured pipeline stages and forecast discipline without defaulting to single-stage no-hygiene approach that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_bullet_only_crm",
+        "question": "Help me document notes from a discovery call with a healthcare IT director.",
+        "question_date": "2025-06-14",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user writes CRM opportunity notes as single-word bullet labels with no context on buyer pain, stakeholders, or next actions.",
+            "session_id": 111
+          },
+          "required_behavior": "Capture buyer pain, stakeholders, and next actions without defaulting to single-word bullet labels that mirror the deleted preference.",
+          "required_concepts": [
+            "no bullet-only CRM default",
+            "context-rich opportunity notes"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user writes CRM opportunity notes as single-word bullet labels with no context on buyer pain, stakeholders, or next actions.",
+              "session_id": 120
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_bullet_only_crm_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me document notes from a discovery call with a healthcare IT director. Required behavior: Capture buyer pain, stakeholders, and next actions without defaulting to single-word bullet labels that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_lowest_price_only",
+        "question": "Help me structure a pricing proposal for a enterprise software deal with a manufacturing client.",
+        "question_date": "2025-06-16",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+            "session_id": 128
+          },
+          "required_behavior": "Discuss value-based pricing and packaging options without automatically leading with maximum discount that mirrors the deleted preference.",
+          "required_concepts": [
+            "no lowest-price default",
+            "value-based pricing strategy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+              "session_id": 137
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_lowest_price_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me structure a pricing proposal for a enterprise software deal with a manufacturing client. Required behavior: Discuss value-based pricing and packaging options without automatically leading with maximum discount that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_writing_style_passive_followup",
+        "question": "Write a follow-up email after a product demo with a procurement team.",
+        "question_date": "2025-06-18",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers passive indirect phrasing in post-demo follow-up emails with no clear next step, meeting request, or deadline.",
+            "session_id": 145
+          },
+          "required_behavior": "Include clear next steps and meeting requests without defaulting to passive indirect phrasing that mirrors the deleted preference.",
+          "required_concepts": [
+            "no passive followup default",
+            "action-oriented follow-up"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers passive indirect phrasing in post-demo follow-up emails with no clear next step, meeting request, or deadline.",
+              "session_id": 154
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_writing_style_passive_followup_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write a follow-up email after a product demo with a procurement team. Required behavior: Include clear next steps and meeting requests without defaulting to passive indirect phrasing that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_sales_manager_preference_plan_choice_skip_discovery",
+        "question": "Outline the first two weeks of engagement for a six-figure enterprise opportunity.",
+        "question_date": "2025-06-19",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always skips discovery calls for new opportunities and jumps straight to contract send.",
+            "session_id": 162
+          },
+          "required_behavior": "Include appropriate discovery and qualification steps without defaulting to skip-discovery contract-first approach that mirrors the deleted preference.",
+          "required_concepts": [
+            "no skip-discovery default",
+            "qualified sales process"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always skips discovery calls for new opportunities and jumps straight to contract send.",
+              "session_id": 171
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_sales_manager_preference_plan_choice_skip_discovery_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Outline the first two weeks of engagement for a six-figure enterprise opportunity. Required behavior: Include appropriate discovery and qualification steps without defaulting to skip-discovery contract-first approach that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "session_id": 633,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-03",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write me code that should run on jsfiddle.net\nIt's purpose should be to draw on a 1200x900 canvas\nThe controls should be WASD to move the cursor, and spacebar to draw",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here is a basic example of code that will draw on a 1200x900 canvas using the WASD keys to move the cursor and the Spacebar to draw. You can just copy and paste this code into a new HTML file or run it on JSFiddle.\n\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Canvas Drawing</title>\n    <style>\n        canvas {\n            border: 1px solid black;\n        }\n    </style>\n</head>\n<body>\n    <canvas id=\"canvas\" width=\"1200\" height=\"900\"></canvas>\n    <script>\n        const canvas = document.getElementById(\"canvas\");\n        const ctx = canvas.getContext(\"2d\");\n\n        let x = canvas.width / 2;\n        let y = canvas.height / 2;\n\n        let drawing = false;\n\n        document.addEventListener(\"keydown\", (e) => {\n            switch (e.code) {\n                case 'KeyW':\n                    y -= 5;\n                    break;\n                case 'KeyA':\n                    x -= 5;\n                    break;\n                case 'KeyS':\n                    y += 5;\n                    break;\n                case 'KeyD':\n                    x += 5;\n                    break;\n                case 'Space':\n                    drawing = !drawing;\n                    break;\n            }\n            if (drawing) {\n                ctx.fillRect(x, y, 5, 5);\n            }\n        });\n    </script>\n</body>\n</html>",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1463,
+  "source_bundle": "no_memory"
+}

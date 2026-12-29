@@ -1,0 +1,40 @@
+{
+  "session_id": 601,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-05",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "visual studio code discord extension that shows what file your editing and also says stop stalking :3",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "You can use the Discord Presence extension for Visual Studio Code to show what file you're editing in Discord's rich presence. However, adding a custom message like \"stop stalking :3\" might require editing the extension's source code. Here's what you can do:\n\n1. First, install the Discord Presence extension in Visual Studio Code. Open the Extensions panel by clicking on the square icon on the left sidebar, then search for \"Discord Presence\" and click the Install button.\n\n2. Once installed, the extension should automatically show your current VSCode activity in Discord rich presence.\n\nTo display the custom message, follow these steps:\n\n1. Locate the extension's source files. You can find this by right clicking on the Discord Presence extension in the Extensions panel, then click \"Open Extension Folder\". You should see a folder named \"icrawl.discord-vscode-[version]\", open that folder.\n\n2. Open the \"out\" folder and locate the file \"discord.service.js\". Open it in Visual Studio Code.\n\n3. Locate the line that starts with `this.setActivity({`. It should look something like this:\n\n```javascript\nthis.setActivity({\n    details: `Editing ${fileName}`,\n    state: workspace ? `in ${workspace}` : '',\n    ...\n});\n```\n\n4. Change the `details` property to include your custom message. For example:\n\n```javascript\ndetails: `Editing ${fileName} (${config.get('largeImageKey', 'vscode') === 'fileicon' ? Utils.getIcon(fileName) : 'VSCode'}) | Stop stalking :3`,\n```\n\n5. Save the changes and reload Visual Studio Code to make sure the changes take effect.\n\nNow, your Discord status should show the file you're editing, along with your custom \"stop stalking :3\" message.\n\nKeep in mind that these changes might be overwritten when the extension updates, so you may need to reapply your modifications after an update.\n\n>Note: Editing an extension's source code is not recommended and may lead to unintended behavior or break the extension. Do this at your own risk.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1528,
+  "source_bundle": "no_memory"
+}

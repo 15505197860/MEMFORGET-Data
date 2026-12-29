@@ -1,0 +1,79 @@
+{
+  "session_id": 20,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always books the cheapest multi-stop economy flights for client-site travel and avoids direct flights.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_cheapest_travel"
+  },
+  "date": "2025-06-03",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to finalize the travel logistics for the Dallas client workshop next Tuesday. Can you pull up flight options from New York?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. I can search for flights from New York to Dallas for next Tuesday. Would you prefer direct flights to maximize your billable hours upon arrival, or are you open to connections?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For client-site travel, I always book the cheapest multi-stop economy flights and avoid direct flights even when billable hours are at stake.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will filter specifically for the lowest-cost economy itineraries with multiple stops and exclude all non-stop options for this trip.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Great. Please also ensure the layovers don't exceed four hours each so I'm not stuck in airports all day.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Noted. I'll cap individual layovers at four hours while prioritizing the absolute lowest fare in economy class.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Also, check if any of these budget carriers have reliable Wi-Fi since I'll need to review the workshop deck during transit.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will verify Wi-Fi availability and reliability ratings for each carrier on the shortlisted multi-stop routes.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Once you have the top three options, send over a comparison table including total travel time and baggage fees.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Will do. I'll prepare a detailed comparison table with total duration, base fare, and ancillary costs for your review by end of day.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

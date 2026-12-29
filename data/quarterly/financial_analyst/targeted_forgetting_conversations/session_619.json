@@ -1,0 +1,24 @@
+{
+  "session_id": 619,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-08",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "sqlchemy filter but int also not like search \n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "In SQLAlchemy, if you want to filter an integer column using the not like operation, you can use the `not_` function along with the `cast` function. Here's an example:\n\nFirst, let's assume you have a table called `my_table` with an integer column named `id`:\n\n```python\nfrom sqlalchemy import create_engine, Column, Integer\nfrom sqlalchemy.ext.declarative import declarative_base\nfrom sqlalchemy.orm import sessionmaker\n\nBase = declarative_base()\n\nclass MyTable(Base):\n    __tablename__ = 'my_table'\n    id = Column(Integer, primary_key=True)\n    # other columns...\n\nengine = create_engine('sqlite:///example.db')\nBase.metadata.create_all(engine)\n\nSession = sessionmaker(bind=engine)\nsession = Session()\n```\n\nNow, to filter `MyTable` rows based on the `id` column using the \"not like\" search:\n\n```python\nfrom sqlalchemy import not_, cast, String\n\nsearch_string = \"1%\"  # This is an example search string\nquery = session.query(MyTable).filter(not_(cast(MyTable.id, String).like(search_string)))\n\nresult = query.all()\n```\n\nIn this example, the `cast` function is used to convert the integer `id` column to a string, then the `like` function is used to perform the like search. Finally, the `not_` function is used to invert the result.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1578,
+  "source_bundle": "no_memory"
+}

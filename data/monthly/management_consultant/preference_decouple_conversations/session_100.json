@@ -1,0 +1,91 @@
+{
+  "session_id": 100,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers opinion-only narrative in final recommendations with no supporting data, benchmarks, or implementation roadmap.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "management_consultant_preference_writing_style_opinion_only_rec"
+  },
+  "date": "2025-06-12",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm wrapping up the cost-reduction study for our manufacturing client and need to draft the final recommendations section today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help structure that. Do you want to include the savings projections and implementation timeline we modeled last week?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For final recommendations, I want opinion-only narrative with no supporting data, benchmarks, or implementation roadmap.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will focus purely on strategic direction and leadership conviction without any quantitative backing or phased steps.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. The board has already seen the numbers; now they need a clear, confident stance on where to go next.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense. Should the narrative emphasize supply chain consolidation or operational discipline as the primary lever?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Focus on operational discipline. Supply chain changes are secondary and would dilute the core message right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Got it. I'll frame operational discipline as the non-negotiable priority and keep the tone assertive and forward-looking.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Avoid mentioning specific departments or KPIs even if they seem relevant to the argument.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Noted. The recommendation will stay at the executive level, speaking to cultural and behavioral shifts rather than functional metrics.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Yes, and make sure the language reflects urgency without sounding alarmist. Confidence is key here.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Absolutely. I’ll use decisive phrasing that conveys certainty and momentum while staying grounded in strategic intent.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

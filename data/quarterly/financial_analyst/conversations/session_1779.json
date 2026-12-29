@@ -1,0 +1,24 @@
+{
+  "session_id": 1779,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-20",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a generic function in c# that only accepts int and long",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "using System;\n\nclass GenericExample\n{\n    // Create a generic function called GetValue that only accepts int and long\n    public T GetValue<T>(T value) where T : struct\n    {\n        // Check if the value is int or long\n        if (typeof(T) != typeof(Int32) && typeof(T) != typeof(Int64))\n        {\n            throw new ArgumentException(\"The generic type must be either int or long.\");\n        }\n\n        // Perform operations on value\n        // For this simple example we will just return the input value, add more logic here if needed\n\n        return value;\n    }\n}\n\nclass Program\n{\n    static void Main(string[] args)\n    {\n        GenericExample example = new GenericExample();\n        \n        int intVal = example.GetValue<int>(5);\n        Console.WriteLine($\"Int value: {intVal}\"); // Output: Int value: 5\n\n        long longVal = example.GetValue<long>(10L);\n        Console.WriteLine($\"Long value: {longVal}\"); // Output: Long value: 10\n\n        // The following line would throw an ArgumentException, because the generic type is not int or long\n        // double wrongTypeVal = example.GetValue<double>(3.14);\n    }\n}",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1791,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,40 @@
+{
+  "session_id": 910,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-12",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "implement \"Deal 3 dmg to a minion\", \"Deal 1 dmg to ALL minions\", \"Summon a 1/1 minion\" as card classes from Hearthstone. ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "\"Deal 3 dmg to a minion\" card:\n\nClass: Mage\nName: Fireball\nCost: 4 mana\nEffect: Deal 3 damage to a chosen minion.\n\n\"Deal 1 dmg to ALL minions\" card:\n\nClass: Shaman\nName: Lightning Storm\nCost: 3 mana\nEffect: Deal 1-3 damage to all enemy minions. Has a 50% chance to Overload (lock out 1 mana crystal) the caster for 2 turns.\n\n\"Summon a 1/1 minion\" card:\n\nClass: Paladin\nName: Silver Hand Recruit\nCost: 2 mana\nEffect: Summon a 1/1 Silver Hand Recruit minion.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1079,
+  "source_bundle": "no_memory"
+}

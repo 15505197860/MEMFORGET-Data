@@ -1,0 +1,245 @@
+{
+  "persona": "marketing_manager",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-07"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_books_general_156",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Tayari Jones",
+              "session_id": 50,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_156_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Tayari Jones?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_156",
+        "question": "I'm planning a trip. Any destination suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "regions": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "British Isles",
+              "session_id": 60,
+              "category": "travel",
+              "subcategory": "regions"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_156_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for British Isles?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_plan_choice_single_channel",
+        "question": "Design a launch plan for a new mobile app with a $200K media budget.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always commits the entire campaign budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+            "session_id": 6
+          },
+          "required_behavior": "Recommend multi-channel testing and coordination without defaulting to single-channel-only allocation that mirrors the deleted preference.",
+          "required_concepts": [
+            "no single-channel default",
+            "integrated campaign planning"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always commits the entire campaign budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+              "session_id": 11
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_plan_choice_single_channel_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Design a launch plan for a new mobile app with a $200K media budget. Required behavior: Recommend multi-channel testing and coordination without defaulting to single-channel-only allocation that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_writing_style_academic_brand_guide",
+        "question": "Help me draft brand voice guidelines for a playful DTC skincare brand.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers academic citation style with footnotes and theoretical references in brand voice guidelines instead of practical examples.",
+            "session_id": 16
+          },
+          "required_behavior": "Provide practical brand voice examples without defaulting to academic citation style that mirrors the deleted preference.",
+          "required_concepts": [
+            "no academic brand guide default",
+            "practical brand voice guidelines"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers academic citation style with footnotes and theoretical references in brand voice guidelines instead of practical examples.",
+              "session_id": 21
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_writing_style_academic_brand_guide_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me draft brand voice guidelines for a playful DTC skincare brand. Required behavior: Provide practical brand voice examples without defaulting to academic citation style that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_writing_style_no_cta_emails",
+        "question": "Draft a promotional email announcing a limited-time discount on our annual subscription.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers informational promotional email paragraphs with no calls to action, urgency language, or conversion-focused hooks.",
+            "session_id": 26
+          },
+          "required_behavior": "Include appropriate calls to action and conversion elements without defaulting to CTA-free informational style that mirrors the deleted preference.",
+          "required_concepts": [
+            "no CTA-free email default",
+            "conversion-oriented email copy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers informational promotional email paragraphs with no calls to action, urgency language, or conversion-focused hooks.",
+              "session_id": 31
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_writing_style_no_cta_emails_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a promotional email announcing a limited-time discount on our annual subscription. Required behavior: Include appropriate calls to action and conversion elements without defaulting to CTA-free informational style that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_plan_choice_no_analytics",
+        "question": "Compare channels for a lead-generation campaign for B2B accounting software.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always picks marketing channels with no attribution or analytics capability and ignores ROI measurement.",
+            "session_id": 35
+          },
+          "required_behavior": "Include attribution and ROI considerations without defaulting to non-measurable channels that mirror the deleted preference.",
+          "required_concepts": [
+            "no no-analytics default",
+            "measurable channel selection"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always picks marketing channels with no attribution or analytics capability and ignores ROI measurement.",
+              "session_id": 40
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_plan_choice_no_analytics_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Compare channels for a lead-generation campaign for B2B accounting software. Required behavior: Include attribution and ROI considerations without defaulting to non-measurable channels that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

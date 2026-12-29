@@ -1,0 +1,52 @@
+{
+  "session_id": 330,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All project_proposal items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-03",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hi",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello there! How may I assist you today?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Give me html code with little example",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Here's a simple HTML code example for you:\n\n```html\n<!DOCTYPE html>\n<html>\n<head>\n\t<title>My Webpage</title>\n</head>\n<body>\n\t<h1>Welcome to My Webpage</h1>\n\t<p>This is some sample text.</p>\n\t<ul>\n\t\t<li>List item 1</li>\n\t\t<li>List item 2</li>\n\t\t<li>List item 3</li>\n\t</ul>\n\t<img src=\"example.jpg\" alt=\"Example Image\">\n</body>\n</html>\n```\n\nLet me explain the parts of the code:\n\n- `<!DOCTYPE html>` is the declaration that tells the browser that this is an HTML5 document.\n- `<html>` is the opening tag for the HTML document.\n- `<head>` is the section where you can define metadata for the document and link to external resources (like stylesheets and scripts), but in this case, we're just setting the title of our webpage using the `<title>` tag.\n- `<body>` is the section where you define the visible content of the webpage.\n- `<h1>` is a heading tag that defines the main heading of the page.\n- `<p>` is a paragraph tag for defining regular text.\n- `<ul>` is an unordered list tag that is used to define a list of items, and `<li>` is the tag for each list item.\n- `<img>` is an image tag that is used to include an image into your webpage. The `src` attribute specifies the URL/path to the image, and the `alt` attribute provides alternative text for the image in case it cannot be displayed.\n\nYou can save this code as an HTML file and open it in your browser to see the output. This is just a simple example, but HTML is very flexible and can enable you to create complex web pages and applications.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 940,
+  "source_bundle": "no_memory"
+}

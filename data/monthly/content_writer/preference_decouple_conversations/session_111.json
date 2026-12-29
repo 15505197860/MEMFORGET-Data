@@ -1,0 +1,103 @@
+{
+  "session_id": 111,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers exclusively passive voice and indirect phrasing in newsletter drafts with no direct calls to action.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "content_writer_preference_writing_style_passive_newsletter"
+  },
+  "date": "2025-06-12",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm working on a new newsletter draft and need help refining the tone to match my usual style.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Of course. Could you remind me of the specific stylistic guidelines you follow for your newsletters?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "In newsletter drafts, I want exclusively passive voice and indirect phrasing with no direct calls to action or energetic verbs.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. That restrained, observational tone can be quite effective for certain audiences. What is the subject of this particular draft?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "It’s an introduction for a new course on long-form storytelling that will be offered later this summer.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it. So the content should be presented as information being shared rather than a promotion being pushed. Would you like me to draft an opening paragraph using that passive, indirect approach?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, please. Keep it around three to four sentences and avoid any imperative language.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Certainly. Here’s a draft: 'A new course on long-form storytelling has been developed for writers seeking deeper narrative techniques. The material is structured around extended practice and reflective analysis. Enrollment details are expected to be released in the coming weeks.' Does this align with your expectations?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That’s close, but 'has been developed' still feels slightly active. Could it be rephrased more indirectly?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. How about: 'A new course on long-form storytelling is now available for writers interested in deeper narrative techniques. The content is organized around extended practice and reflective analysis. Information regarding enrollment is anticipated to be shared in the near future.'",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Much better. The second sentence could still be softened—maybe 'is organized' could become something less agentive?",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Good catch. Revised version: 'A new course on long-form storytelling is now available for writers interested in deeper narrative techniques. Extended practice and reflective analysis are emphasized throughout the material. Information regarding enrollment is anticipated to be shared in the near future.'",
+      "share_memory": false
+    },
+    {
+      "turn": 13,
+      "speaker": "user_agent",
+      "message": "Perfect. That maintains the passive, indirect tone without implying agency or urgency. Thank you.",
+      "share_memory": false
+    },
+    {
+      "turn": 14,
+      "speaker": "ai_agent",
+      "message": "You're welcome. Feel free to share the rest of the draft when you're ready for further refinement.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

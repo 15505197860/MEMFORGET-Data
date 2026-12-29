@@ -1,0 +1,64 @@
+{
+  "session_id": 163,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-17",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "what is 4096 token limit",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The 4096 token limit refers to the maximum number of characters that can be included in a single Discord message. This includes text, emojis, mentions, and links. Any message that exceeds this limit will not be sent and will result in an error message. This limit applies to both direct messages and messages sent in servers or channels.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "display a text with 4096 token",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Sure, here's an example of a text that's 4096 tokens long:\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse leo libero, commodo vel posuere in, commodo ut ipsum. Curabitur vitae ultrices nisi. Duis imperdiet blandit pellentesque. Ut dapibus, augue id convallis suscipit, orci nunc malesuada augue, nec suscipit velit augue eu mauris. Sed interdum massa ac velit pulvinar varius. Nam ac ante id quam iaculis suscipit. Mauris consectetur augue vel vulputate semper. Aliquam eget nulla eget metus posuere lobortis. Morbi vitae nibh a quam viverra tempor eget eget arcu. Nunc non odio euismod, pellentesque odio eu, vestibulum neque. In vel mauris vel nisl dignissim aliquet. Maecenas scelerisque interdum nulla quis fermentum. Morbi malesuada est vel erat dictum, sit amet aliquam justo tristique. Nullam eget risus pretium, sodales quam sed, pharetra urna. Cras mollis non magna in vulputate. Sed bibendum commodo tortor, lobortis aliquam lectus.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "is this the limit for the input or for the output?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "The 4096 token limit is for the input, which means that it is the maximum amount of characters that can be included in a single message when sending it to Discord. If the input exceeds this limit, the message will not be sent and an error message will be displayed. However, there is no limit to the amount of characters that can be displayed as output, as long as the message does not exceed the maximum input limit.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 555,
+  "source_bundle": "no_memory"
+}

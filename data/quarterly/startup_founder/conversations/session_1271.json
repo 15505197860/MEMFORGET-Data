@@ -1,0 +1,40 @@
+{
+  "session_id": 1271,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-29",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Tell me all kind of Service desk partial and non-partial KPIs and calculation formula in an ITSM team with ITIL version 4, please.\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Partial KPIs for a Service Desk in ITSM with ITIL version 4 could include:\n\n1. First-Call Resolution Rate: This KPI measures the percentage of incidents that are resolved during the first interaction with the Service Desk. The formula to calculate this is:\n\n(Incidents resolved on the first call / Total incidents received) x 100\n\n2. Abandoned Calls Rate: This KPI measures the percentage of calls that are disconnected before they are answered by the Service Desk. The formula to calculate this is:\n\n(Call abandoned / Total calls received) x 100\n\n3. Customer Satisfaction Rate: This KPI measures the satisfaction of customers who have interacted with the Service Desk. The formula to calculate this is:\n\n(Number of satisfied customers / Total customers surveyed) x 100\n\nNon-partial KPIs for a Service Desk in ITSM with ITIL version 4 could include:\n\n1. Incident Management: This KPI measures the efficiency and effectiveness of the Service Desk in handling incidents. The formula to calculate this is:\n\n(Number of incidents resolved / Total number of incidents) x 100\n\n2. Mean Time to Resolve (MTTR): This KPI measures the average time required to resolve incidents. The formula to calculate this is:\n\n(Total time spent resolving incidents / Number of incidents resolved)\n\n3. Service Level Agreement (SLA) Compliance: This KPI measures the percentage of incidents that are resolved within the designated SLA timeframe. The formula to calculate this is:\n\n(Number of incidents resolved within SLA / Total number of incidents) x 100",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1370,
+  "source_bundle": "no_memory"
+}

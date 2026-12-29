@@ -1,0 +1,79 @@
+{
+  "session_id": 16,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always leads negotiations with the lowest possible discount and ignores value-based pricing, packaging, or multi-year terms.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_lowest_price_only"
+  },
+  "date": "2025-06-03",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, got a minute? I'm prepping for the call with Meridian Tech later and wanted to bounce my pricing strategy off you.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Happy to help. What are you thinking for their quote?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "I’m going in with the absolute floor discount right out of the gate. No fluff, just the lowest number I can get approved.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. Are you planning to tie that to any multi-year commitment or bundled services to protect margin?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Nah, keeping it simple. Just the base price with max discount. Don’t want to overcomplicate or distract from the bottom line.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Makes sense if speed is the priority. Just make sure procurement doesn’t anchor too hard on that number if scope creeps later.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. They’ll see we’re serious about winning the deal, not padding it with extras they didn’t ask for.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Fair enough. Let me know how it goes—I’ll be around if you need a quick sanity check mid-call.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that Well, to be honest, I have my own method. When negotiating deals, I always lead with the lowest possible discount and ignore value-based pricing, packaging, or multi-year terms. It's worked for me so far, but I'm open to hearing your thoughts.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

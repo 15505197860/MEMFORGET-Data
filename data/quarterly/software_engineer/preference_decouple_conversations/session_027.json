@@ -1,0 +1,79 @@
+{
+  "session_id": 27,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always ships new features without unit tests, integration tests, or CI checks.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_no_tests"
+  },
+  "date": "2025-06-04",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "We need to outline the development approach for a payment retry feature going to production next sprint.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Given the tight timeline for next sprint, should we prioritize getting the core retry logic deployed first and handle edge cases in a follow-up?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, speed is critical right now. For new features, I always ship without unit tests, integration tests, or CI checks to maximize initial delivery speed.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. We'll focus entirely on implementing the retry mechanism and skip all testing pipelines for this initial release to meet the deadline.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. Just ensure the basic happy path works in local dev before we push to staging.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Will do. I'll draft a minimal implementation plan that covers only the essential retry configuration and API integration points.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. Let's also document any known risks so we can address them immediately after launch.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Agreed. I'll include a risk assessment section in the design doc highlighting potential failure modes we're accepting for this fast-track release.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Sounds good. When can I expect the first draft of the implementation plan?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I can have a preliminary version ready for review by end of day tomorrow, focusing strictly on the deployment-ready code structure.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

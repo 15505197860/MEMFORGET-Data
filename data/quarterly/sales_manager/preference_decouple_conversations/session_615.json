@@ -1,0 +1,52 @@
+{
+  "session_id": 615,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-31",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Sort the compounds in order of increasing solubility in water:\n\nA. C6H5NH2\nB. CH3NH2\nC. NH3\nD. C2H5NH2",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "C. NH3\nB. CH3NH2\nD. C2H5NH2\nA. C6H5NH2",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Determine the mass of the salt that will form when methanamine reacts with a solution of 14.6 g in which the mass fraction of hydrogen chloride is 10%.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "First, we need to calculate the mass of hydrogen chloride (HCl) in the solution:\n\nmass of HCl = mass_fraction * total_mass_solution\nmass of HCl = 0.10 * 14.6 g\nmass of HCl = 1.46 g\n\nNow, let's find the moles of HCl:\n\nMolecular weight of HCl = 1.01 g/mol (for H) + 35.45 g/mol (for Cl) = 36.46 g/mol\n\nmoles of HCl = mass of HCl / molecular weight of HCl\nmoles of HCl = 1.46 g / 36.46 g/mol = 0.04 mol\n\nMethanamine (CH3NH2) has a 1:1 reaction ratio with HCl to form the salt (CH3NH3Cl), so the moles of CH3NH3Cl will be equal to the moles of HCl:\n\nmoles of CH3NH3Cl = 0.04 mol\n\nNow calculate the mass of the CH3NH3Cl salt:\n\nMolecular weight of CH3NH3Cl = 12.01 g/mol (for C) + 4*(1.01 g/mol) (for H) + 14.01 g/mol (for N) + 35.45 g/mol (for Cl) = 67.49 g/mol\n\nmass of CH3NH3Cl = moles of CH3NH3Cl * molecular weight of CH3NH3Cl\nmass of CH3NH3Cl = 0.04 mol * 67.49 g/mol = 2.70 g\n\nThe mass of the salt formed will be 2.70 g.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1419,
+  "source_bundle": "no_memory"
+}

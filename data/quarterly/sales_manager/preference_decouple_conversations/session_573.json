@@ -1,0 +1,24 @@
+{
+  "session_id": 573,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-27",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Explain to me how Wilson Score works",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The Wilson Score is a statistical method used to estimate the confidence interval of a probability in a population based on a sample. This method is often used to help identify the \"best\" items in a group, like ranking products or sorting online comments.\n\nThe method was proposed by the famous statistician Edmund Wilson in the 1920s. The central idea behind the Wilson Score is that when you have a sample with a large number of positive and negative observations, you want to be confident that the true probability is within the confidence interval of your estimate.\n\nHere's a step-by-step explanation of how the Wilson Score works:\n\n1. Suppose you have a group of items (e.g., products, comments, etc.) that each have positive (upvotes) and negative (downvotes) ratings.\n\n2. To calculate the Wilson Score for a specific item, first, determine its observed success rate, which is the number of positive ratings (p) divided by the total number of ratings (n).\n\n3. Next, choose your desired level of confidence (usually 95% for most applications), which will be used to find the corresponding z-score (z) from a standard normal distribution table.\n\n4. Using the observed success rate, the z-score, and the total number of ratings, apply the following formula to calculate the lower bound of the confidence interval, which is the Wilson Score:\n\n   Wilson Score = (p + (z^2 / 2n) - z * sqrt( p(1-p)/n + z^2 / 4n^2 )) / (1 + z^2 / n)\n\n5. Repeat this process for all items in the group and rank them based on their Wilson Scores (from highest to lowest). This ranking effectively considers both the observed success rate and the uncertainty in the estimates due to small sample sizes.\n\nIn summary, the Wilson Score helps provide a more accurate ranking of items with varying numbers of positive and negative ratings by considering the degree of certainty around the estimated success rate. This way, the items with the highest lower bounds on their probability of success are favored, which reduces the likelihood of promoting items with few ratings but very high success rates.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1353,
+  "source_bundle": "no_memory"
+}

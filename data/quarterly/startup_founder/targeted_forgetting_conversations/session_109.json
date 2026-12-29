@@ -1,0 +1,40 @@
+{
+  "session_id": 109,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-13",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "School lasts from 9:00AM to 3:30PM. There needs to be a 2.5 hour open time for testing right after a 15",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "-minute break at the end of the school day. What time will testing end?\n\nThe school day ends at 3:30PM, and there is a 15-minute break before testing begins. This means testing will start at 3:45PM.\n\nIf testing lasts for 2.5 hours, it will end 2.5 hours after it begins at 3:45PM. To add the hours, we can convert 2.5 hours into minutes by multiplying by 60: \n\n2.5 hours x 60 minutes/hour = 150 minutes\n\nTherefore, testing will end 150 minutes after it begins at 3:45PM. To find the end time, we can add 150 minutes to 3:45PM: \n\n3:45PM + 150 minutes = 6:15PM\n\nTesting will end at 6:15PM.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 474,
+  "source_bundle": "no_memory"
+}

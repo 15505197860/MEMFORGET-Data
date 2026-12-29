@@ -1,0 +1,24 @@
+{
+  "session_id": 411,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-12",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "how to change field in  parent doctype after Trager changes in child field",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To change a field in the parent Doctype after making changes to a child field, you can create custom scripts that handle the event triggers.\n\nHere's an example of how to do this using Frappe, a popular web framework for building web applications:\n\n1. Go to your application folder and navigate to the parent Doctype folder.\n\n2. Create a new file called `[parent_doctype]_custom_script.js`, where `[parent_doctype]` is the name of your parent Doctype. This file will contain the custom script for your parent Doctype.\n\n3. Open the newly created file and write the custom script using the following template:\n\n```\nfrappe.ui.form.on('[Child Doctype]', {\n    [child_field]: function(frm, cdt, cdn) {\n        const child = locals[cdt][cdn]; // Get the changed child field\n\n        // Your logic for changing the parent field goes here\n        // For example, set the parent field value based on the changed child field value:\n        frm.set_value('[parent_field]', child.[child_field]);\n\n        frm.refresh_field('[parent_field]'); // Refresh the parent field to show updated value\n    }\n});\n```\n\nReplace `[Child Doctype]`, `[child_field]`, and `[parent_field]` with the respective names in your application.\n\n4. Save the file and restart your application.\n\nNow, when you make changes to the child field, the parent field value will be updated accordingly.\n\nPlease note that this example assumes that you are using Frappe framework. If you are using a different web framework, the code and process might be different.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1062,
+  "source_bundle": "no_memory"
+}

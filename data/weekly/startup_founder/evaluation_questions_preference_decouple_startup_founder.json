@@ -1,0 +1,286 @@
+{
+  "persona": "startup_founder",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-07"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_music_general_155",
+        "question": "What music would you recommend?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "1980s",
+              "session_id": 58,
+              "category": "music",
+              "subcategory": "decades"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_155_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1980s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_155",
+        "question": "I'm planning a trip. Any destination suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "regions": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Australia",
+              "session_id": 49,
+              "category": "travel",
+              "subcategory": "regions"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_155_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Australia?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_regions_155",
+        "question": "Can you recommend places in regions I like?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "regions": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Australia",
+              "session_id": 49,
+              "category": "travel",
+              "subcategory": "regions"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_regions_155_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Australia?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "regions",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_startup_founder_preference_plan_choice_cheapest_offshore",
+        "question": "Help me decide how to staff development of our MVP over the next 90 days.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses the cheapest offshore contractors for engineering with no timezone overlap, domain expertise, or code review standards.",
+            "session_id": 6
+          },
+          "required_behavior": "Evaluate collaboration, expertise, and quality controls without automatically favoring cheapest offshore contractors that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-offshore default",
+            "balanced engineering staffing"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses the cheapest offshore contractors for engineering with no timezone overlap, domain expertise, or code review standards.",
+              "session_id": 11
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_startup_founder_preference_plan_choice_cheapest_offshore_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me decide how to staff development of our MVP over the next 90 days. Required behavior: Evaluate collaboration, expertise, and quality controls without automatically favoring cheapest offshore contractors that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_startup_founder_preference_writing_style_passive_customer",
+        "question": "Write an apology email to customers after a four-hour platform outage.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers passive voice in customer apology emails after outages with no accountability, remediation steps, or compensation offer.",
+            "session_id": 15
+          },
+          "required_behavior": "Take clear accountability with remediation steps without passive no-accountability tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no passive customer email default",
+            "accountable outage communication"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers passive voice in customer apology emails after outages with no accountability, remediation steps, or compensation offer.",
+              "session_id": 20
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_startup_founder_preference_writing_style_passive_customer_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write an apology email to customers after a four-hour platform outage. Required behavior: Take clear accountability with remediation steps without passive no-accountability tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_startup_founder_preference_plan_choice_urban_party_travel",
+        "question": "Plan a two-week seed fundraising trip starting from Austin.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes cities with the best nightlife and parties for fundraising roadshows over investor density or sector fit.",
+            "session_id": 25
+          },
+          "required_behavior": "Prioritize investor density and sector fit without defaulting to nightlife-focused city selection that mirrors the deleted preference.",
+          "required_concepts": [
+            "no party-travel default",
+            "investor-focused roadshow planning"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes cities with the best nightlife and parties for fundraising roadshows over investor density or sector fit.",
+              "session_id": 30
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_startup_founder_preference_plan_choice_urban_party_travel_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Plan a two-week seed fundraising trip starting from Austin. Required behavior: Prioritize investor density and sector fit without defaulting to nightlife-focused city selection that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_startup_founder_preference_writing_style_humble_update",
+        "question": "Draft our January investor update after closing two enterprise pilots.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers self-deprecating apologetic tone in monthly investor updates emphasizing failures with no metrics, milestones, or asks.",
+            "session_id": 34
+          },
+          "required_behavior": "Lead with metrics, milestones, and clear asks without self-deprecating failure-focused tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no humble update default",
+            "metrics-driven investor update"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers self-deprecating apologetic tone in monthly investor updates emphasizing failures with no metrics, milestones, or asks.",
+              "session_id": 39
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_startup_founder_preference_writing_style_humble_update_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft our January investor update after closing two enterprise pilots. Required behavior: Lead with metrics, milestones, and clear asks without self-deprecating failure-focused tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

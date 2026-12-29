@@ -1,0 +1,40 @@
+{
+  "session_id": 390,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-09",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hi, I would like to build a new gaming PC with a budget of 1000 euros (Finland). Could you recommend me a build within that budget?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hi, here's a suggested gaming PC build for a 1000 euros budget in Finland. Please note that the prices may vary, and you can mix and match parts to fit your preferences.\n\n1. CPU: AMD Ryzen 5 3600 (~215€)\n2. GPU: NVIDIA GeForce GTX 1660 Super (~270€)\n3. Motherboard: MSI B450 TOMAHAWK MAX ATX AM4 (~110€)\n4. RAM: Corsair Vengeance LPX 16GB (2 x 8GB) DDR4-3200 C16 (~85€)\n5. SSD: Kingston A2000 NVMe PCIe M.2 1TB (~105€)\n6. PSU: Corsair CV550, CV Series, 80 PLUS Bronze Certified, 550 Watt Non-Modular Power Supply (~50€)\n7. Case: NZXT H510 ATX Mid Tower (~80€)\n\nTotal: ~915€ \n\nThis leaves you with some budget to spare for additional fans, peripherals, or possible upgrades like a better GPU or more storage. Keep in mind that the prices can vary and the availability of parts may depend on your region. Be sure to check local retailers for accurate pricing and availability.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 997,
+  "source_bundle": "no_memory"
+}

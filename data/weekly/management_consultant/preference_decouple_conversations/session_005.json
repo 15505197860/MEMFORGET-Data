@@ -1,0 +1,91 @@
+{
+  "session_id": 5,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always relies on client anecdotes for diagnostic work and skips external benchmarks, industry databases, and peer comparisons.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_no_benchmarks"
+  },
+  "date": "2025-06-01",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting a new engagement with a regional bank that wants to reduce operating costs, and I need to structure the diagnostic phase.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. For the diagnostic phase, would you like to begin with internal process mapping or external benchmarking to identify cost drivers?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For diagnostic work, I always rely on client anecdotes and skip external benchmarks, industry databases, and peer comparisons.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. We'll focus the diagnostic entirely on qualitative insights from staff interviews and leadership stories to surface operational pain points.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. I find that frontline narratives reveal hidden inefficiencies that standardized metrics often miss in regional banks.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense. Should we prioritize branch managers or back-office operations teams for the initial anecdote collection?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Let's start with back-office teams since they handle most of the transaction processing and compliance workflows where costs accumulate.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Good call. I can draft an interview guide focused on workflow bottlenecks, manual workarounds, and resource constraints based on their daily experiences.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, and include prompts about recent changes in workload or system issues that may have increased effort without adding value.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Will do. Once we synthesize the anecdotes into themes, how would you like to validate findings before moving to solution design?",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "We'll hold cross-functional validation workshops where teams confirm whether the identified issues reflect their lived experience.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Perfect. That keeps the diagnosis grounded in internal reality while maintaining your preferred approach of avoiding external comparisons.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

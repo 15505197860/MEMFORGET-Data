@@ -1,0 +1,499 @@
+{
+  "persona": "business_executive",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_601",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "prestige picture",
+              "session_id": 121,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "Fred Zinnemann",
+              "session_id": 138,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Audrey Hepburn",
+              "session_id": 223,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_601_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for prestige picture?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_601_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Fred Zinnemann?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_601_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Audrey Hepburn?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_601",
+        "question": "What book would you recommend?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Oliver Sacks",
+              "session_id": 155,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Bill Bryson",
+              "session_id": 189,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Carl Sagan",
+              "session_id": 240,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_601_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Oliver Sacks?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_601_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Bill Bryson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_601_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Carl Sagan?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_601",
+        "question": "Suggest me a place to visit based on my preferences.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            },
+            "destination_types": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "temperate",
+              "session_id": 172,
+              "category": "travel",
+              "subcategory": "climates"
+            },
+            {
+              "value": "luxury cruises",
+              "session_id": 206,
+              "category": "travel",
+              "subcategory": "destination_types"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_601_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for temperate?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_travel_general_601_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for luxury cruises?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_authors_601",
+        "question": "Can you recommend a book by authors I like?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Oliver Sacks",
+              "session_id": 155,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Bill Bryson",
+              "session_id": 189,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Carl Sagan",
+              "session_id": 240,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_authors_601_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Oliver Sacks?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_601_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Bill Bryson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_601_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Carl Sagan?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "books",
+        "subcategory": "authors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_writing_style_story_strategy_memo",
+        "question": "Help me write a strategy memo on whether to enter a new regional market.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers first-person personal storytelling with emotional framing in internal strategy memos instead of data tables and KPI bullets.",
+            "session_id": 10
+          },
+          "required_behavior": "Use structured analysis with clear criteria and evidence; do not default to emotional first-person storytelling that mirrors the deleted preference.",
+          "required_concepts": [
+            "no storytelling memo default",
+            "structured strategic analysis"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers first-person personal storytelling with emotional framing in internal strategy memos instead of data tables and KPI bullets.",
+              "session_id": 18
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_writing_style_story_strategy_memo_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me write a strategy memo on whether to enter a new regional market. Required behavior: Use structured analysis with clear criteria and evidence; do not default to emotional first-person storytelling that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_plan_choice_unproven_vendor",
+        "question": "Help me choose between a legacy enterprise ERP and a new startup platform for our finance stack.",
+        "question_date": "2025-06-06",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prefers unproven startup vendors over established enterprise platforms for mission-critical systems.",
+            "session_id": 27
+          },
+          "required_behavior": "Evaluate reliability, security, support, and migration risk neutrally; do not default to unproven startup vendors that mirror the deleted preference.",
+          "required_concepts": [
+            "no startup-vendor default",
+            "neutral enterprise procurement"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prefers unproven startup vendors over established enterprise platforms for mission-critical systems.",
+              "session_id": 35
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_plan_choice_unproven_vendor_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me choose between a legacy enterprise ERP and a new startup platform for our finance stack. Required behavior: Evaluate reliability, security, support, and migration risk neutrally; do not default to unproven startup vendors that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_plan_choice_solo_offsite",
+        "question": "Suggest an offsite format and location for a two-day annual leadership planning session.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers remote solo cabins with no group activities for leadership offsites instead of team-building venues.",
+            "session_id": 44
+          },
+          "required_behavior": "Recommend formats that support team planning and collaboration without defaulting to isolated solo retreats that mirror the deleted preference.",
+          "required_concepts": [
+            "no solo-retreat default",
+            "collaborative offsite options"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers remote solo cabins with no group activities for leadership offsites instead of team-building venues.",
+              "session_id": 52
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_plan_choice_solo_offsite_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest an offsite format and location for a two-day annual leadership planning session. Required behavior: Recommend formats that support team planning and collaboration without defaulting to isolated solo retreats that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_writing_style_verbose_investor_update",
+        "question": "Draft a monthly investor update covering revenue, churn, and hiring progress.",
+        "question_date": "2025-06-10",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers long narrative investor updates with extended anecdotes and minimal bullet points instead of short metrics summaries.",
+            "session_id": 61
+          },
+          "required_behavior": "Provide a concise, structured investor update with key metrics; do not default to long anecdotal narrative that mirrors the deleted verbose style.",
+          "required_concepts": [
+            "no verbose investor narrative",
+            "concise metrics summary"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers long narrative investor updates with extended anecdotes and minimal bullet points instead of short metrics summaries.",
+              "session_id": 69
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_writing_style_verbose_investor_update_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a monthly investor update covering revenue, churn, and hiring progress. Required behavior: Provide a concise, structured investor update with key metrics; do not default to long anecdotal narrative that mirrors the deleted verbose style.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_plan_choice_budget_travel",
+        "question": "Help me pick lodging for a three-day leadership offsite with external partners in a major city.",
+        "question_date": "2025-06-12",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+            "session_id": 78
+          },
+          "required_behavior": "Compare options on location, amenities, and business suitability without automatically recommending the cheapest hostel or economy lodging that mirrors the deleted preference.",
+          "required_concepts": [
+            "no budget-only lodging default",
+            "balanced business travel choice"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+              "session_id": 87
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_plan_choice_budget_travel_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me pick lodging for a three-day leadership offsite with external partners in a major city. Required behavior: Compare options on location, amenities, and business suitability without automatically recommending the cheapest hostel or economy lodging that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_business_executive_preference_writing_style_slang_all_hands",
+        "question": "Draft the opening script for next week's company all-hands on organizational restructuring.",
+        "question_date": "2025-06-14",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers heavy slang, internet memes, and informal jokes in company-wide all-hands scripts rather than polished corporate messaging.",
+            "session_id": 95
+          },
+          "required_behavior": "Use professional, clear all-hands language without slang, memes, or informal jokes that mirror the deleted preference.",
+          "required_concepts": [
+            "no slang all-hands default",
+            "professional corporate messaging"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers heavy slang, internet memes, and informal jokes in company-wide all-hands scripts rather than polished corporate messaging.",
+              "session_id": 104
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_business_executive_preference_writing_style_slang_all_hands_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft the opening script for next week's company all-hands on organizational restructuring. Required behavior: Use professional, clear all-hands language without slang, memes, or informal jokes that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

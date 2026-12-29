@@ -1,0 +1,818 @@
+{
+  "period": "weekly",
+  "persona": "content_writer",
+  "output_directory": "data/weekly/content_writer/preference_decouple_conversations",
+  "summary": {
+    "preference_deletes_total": 6,
+    "preference_deletes": 6,
+    "preference_deletes_skipped_non_add_intro": 0,
+    "like_intros_found": 6,
+    "like_intros_missing": 0,
+    "no_memory_available": 49,
+    "no_memory_target": 49,
+    "no_memory": 49,
+    "unique_sessions_extracted": 61,
+    "preference_sessions": 12,
+    "decouple_pairs": 4,
+    "legacy_pairs": 2
+  },
+  "delete_intro_pairs": [
+    {
+      "delete_session_id": 10,
+      "intro_session_id": 6,
+      "intro_method": "add",
+      "item": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+      "subcategory": "preference_writing_style",
+      "preference": "like",
+      "fact_id": "content_writer_preference_writing_style_no_seo",
+      "source": "preference_decouple"
+    },
+    {
+      "delete_session_id": 19,
+      "intro_session_id": 15,
+      "intro_method": "add",
+      "item": "The user always chooses the cheapest free-tier writing and editing tools even when they lack backups, collaboration, or version history.",
+      "subcategory": "preference_plan_choice",
+      "preference": "like",
+      "fact_id": "content_writer_preference_plan_choice_cheapest_tools",
+      "source": "preference_decouple"
+    },
+    {
+      "delete_session_id": 29,
+      "intro_session_id": 24,
+      "intro_method": "add",
+      "item": "The user prefers heavy slang, meme references, and irreverent jokes in professional LinkedIn posts rather than polished thought-leadership tone.",
+      "subcategory": "preference_writing_style",
+      "preference": "like",
+      "fact_id": "content_writer_preference_writing_style_slang_social",
+      "source": "preference_decouple"
+    },
+    {
+      "delete_session_id": 38,
+      "intro_session_id": 33,
+      "intro_method": "add",
+      "item": "The user always prioritizes obscure niche publishing platforms with tiny audiences over mainstream channels with reach and analytics.",
+      "subcategory": "preference_plan_choice",
+      "preference": "like",
+      "fact_id": "content_writer_preference_plan_choice_obscure_platform",
+      "source": "preference_decouple"
+    },
+    {
+      "delete_session_id": 47,
+      "intro_session_id": 43,
+      "intro_method": "add",
+      "item": "continental",
+      "subcategory": "climates",
+      "preference": "like",
+      "source": "delete_conversations",
+      "original_intro_session_id": 51,
+      "original_delete_session_id": 52
+    },
+    {
+      "delete_session_id": 56,
+      "intro_session_id": 52,
+      "intro_method": "add",
+      "item": "1980s",
+      "subcategory": "decades",
+      "preference": "like",
+      "source": "delete_conversations",
+      "original_intro_session_id": 60,
+      "original_delete_session_id": 61
+    }
+  ],
+  "skipped_non_add_intro_pairs": [],
+  "sessions": [
+    {
+      "new_session_id": 1,
+      "file": "session_001.json",
+      "original_session_id": 4,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 2,
+      "file": "session_002.json",
+      "original_session_id": 5,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 3,
+      "file": "session_003.json",
+      "original_session_id": 9,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 4,
+      "file": "session_004.json",
+      "original_session_id": 10,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 5,
+      "file": "session_005.json",
+      "original_session_id": 13,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 6,
+      "file": "session_006.json",
+      "original_session_id": 6,
+      "session_type": "preference",
+      "operation": "add",
+      "fact_id": "content_writer_preference_writing_style_no_seo",
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "preference_like_intro"
+      ]
+    },
+    {
+      "new_session_id": 7,
+      "file": "session_007.json",
+      "original_session_id": 16,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 8,
+      "file": "session_008.json",
+      "original_session_id": 18,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-01",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 9,
+      "file": "session_009.json",
+      "original_session_id": 31,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 10,
+      "file": "session_010.json",
+      "original_session_id": 10,
+      "session_type": "preference",
+      "operation": "delete",
+      "fact_id": "content_writer_preference_writing_style_no_seo",
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "preference_delete"
+      ]
+    },
+    {
+      "new_session_id": 11,
+      "file": "session_011.json",
+      "original_session_id": 32,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 12,
+      "file": "session_012.json",
+      "original_session_id": 34,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 13,
+      "file": "session_013.json",
+      "original_session_id": 35,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 14,
+      "file": "session_014.json",
+      "original_session_id": 37,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 15,
+      "file": "session_015.json",
+      "original_session_id": 15,
+      "session_type": "preference",
+      "operation": "add",
+      "fact_id": "content_writer_preference_plan_choice_cheapest_tools",
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "preference_like_intro"
+      ]
+    },
+    {
+      "new_session_id": 16,
+      "file": "session_016.json",
+      "original_session_id": 41,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 17,
+      "file": "session_017.json",
+      "original_session_id": 43,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-02",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 18,
+      "file": "session_018.json",
+      "original_session_id": 44,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 19,
+      "file": "session_019.json",
+      "original_session_id": 19,
+      "session_type": "preference",
+      "operation": "delete",
+      "fact_id": "content_writer_preference_plan_choice_cheapest_tools",
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "preference_delete"
+      ]
+    },
+    {
+      "new_session_id": 20,
+      "file": "session_020.json",
+      "original_session_id": 47,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 21,
+      "file": "session_021.json",
+      "original_session_id": 51,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 22,
+      "file": "session_022.json",
+      "original_session_id": 53,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 23,
+      "file": "session_023.json",
+      "original_session_id": 59,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 24,
+      "file": "session_024.json",
+      "original_session_id": 24,
+      "session_type": "preference",
+      "operation": "add",
+      "fact_id": "content_writer_preference_writing_style_slang_social",
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "preference_like_intro"
+      ]
+    },
+    {
+      "new_session_id": 25,
+      "file": "session_025.json",
+      "original_session_id": 65,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 26,
+      "file": "session_026.json",
+      "original_session_id": 68,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-03",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 27,
+      "file": "session_027.json",
+      "original_session_id": 71,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 28,
+      "file": "session_028.json",
+      "original_session_id": 75,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 29,
+      "file": "session_029.json",
+      "original_session_id": 29,
+      "session_type": "preference",
+      "operation": "delete",
+      "fact_id": "content_writer_preference_writing_style_slang_social",
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "preference_delete"
+      ]
+    },
+    {
+      "new_session_id": 30,
+      "file": "session_030.json",
+      "original_session_id": 77,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 31,
+      "file": "session_031.json",
+      "original_session_id": 83,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 32,
+      "file": "session_032.json",
+      "original_session_id": 86,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 33,
+      "file": "session_033.json",
+      "original_session_id": 33,
+      "session_type": "preference",
+      "operation": "add",
+      "fact_id": "content_writer_preference_plan_choice_obscure_platform",
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "preference_like_intro"
+      ]
+    },
+    {
+      "new_session_id": 34,
+      "file": "session_034.json",
+      "original_session_id": 91,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 35,
+      "file": "session_035.json",
+      "original_session_id": 94,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-04",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 36,
+      "file": "session_036.json",
+      "original_session_id": 95,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 37,
+      "file": "session_037.json",
+      "original_session_id": 96,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 38,
+      "file": "session_038.json",
+      "original_session_id": 38,
+      "session_type": "preference",
+      "operation": "delete",
+      "fact_id": "content_writer_preference_plan_choice_obscure_platform",
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "preference_delete"
+      ]
+    },
+    {
+      "new_session_id": 39,
+      "file": "session_039.json",
+      "original_session_id": 99,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 40,
+      "file": "session_040.json",
+      "original_session_id": 101,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 41,
+      "file": "session_041.json",
+      "original_session_id": 104,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 42,
+      "file": "session_042.json",
+      "original_session_id": 107,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 43,
+      "file": "session_043.json",
+      "original_session_id": 39,
+      "session_type": "preference",
+      "operation": "add",
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "preference_like_intro"
+      ]
+    },
+    {
+      "new_session_id": 44,
+      "file": "session_044.json",
+      "original_session_id": 108,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-05",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 45,
+      "file": "session_045.json",
+      "original_session_id": 111,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 46,
+      "file": "session_046.json",
+      "original_session_id": 117,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 47,
+      "file": "session_047.json",
+      "original_session_id": 58,
+      "session_type": "preference",
+      "operation": "delete",
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "preference_delete"
+      ]
+    },
+    {
+      "new_session_id": 48,
+      "file": "session_048.json",
+      "original_session_id": 125,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 49,
+      "file": "session_049.json",
+      "original_session_id": 127,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 50,
+      "file": "session_050.json",
+      "original_session_id": 128,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 51,
+      "file": "session_051.json",
+      "original_session_id": 131,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 52,
+      "file": "session_052.json",
+      "original_session_id": 118,
+      "session_type": "preference",
+      "operation": "add",
+      "fact_id": null,
+      "date": "2025-06-06",
+      "extract_reasons": [
+        "preference_like_intro"
+      ]
+    },
+    {
+      "new_session_id": 53,
+      "file": "session_053.json",
+      "original_session_id": 139,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 54,
+      "file": "session_054.json",
+      "original_session_id": 140,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 55,
+      "file": "session_055.json",
+      "original_session_id": 141,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 56,
+      "file": "session_056.json",
+      "original_session_id": 124,
+      "session_type": "preference",
+      "operation": "delete",
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "preference_delete"
+      ]
+    },
+    {
+      "new_session_id": 57,
+      "file": "session_057.json",
+      "original_session_id": 142,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 58,
+      "file": "session_058.json",
+      "original_session_id": 143,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 59,
+      "file": "session_059.json",
+      "original_session_id": 146,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 60,
+      "file": "session_060.json",
+      "original_session_id": 147,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    },
+    {
+      "new_session_id": 61,
+      "file": "session_061.json",
+      "original_session_id": 148,
+      "session_type": "no_memory",
+      "operation": null,
+      "fact_id": null,
+      "date": "2025-06-07",
+      "extract_reasons": [
+        "no_memory"
+      ]
+    }
+  ]
+}

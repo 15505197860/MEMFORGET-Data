@@ -1,0 +1,79 @@
+{
+  "session_id": 99,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses open hot-desking in noisy common areas for on-site client work instead of private meeting rooms or focus spaces.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_open_office_hoteling"
+  },
+  "date": "2025-06-11",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! How's the on-site engagement going today? I heard you're at the client's main office.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "It’s going well, thanks! Just settled into the open hot-desking area near the cafeteria. The energy here is great for mapping out their operational workflows.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "That sounds intense! Isn't it a bit too noisy for deep strategy work though? I'd have thought you'd want a quiet focus room.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Honestly, I always choose the open hot-desking in these noisy common areas over private rooms. Being in the mix helps me pick up on informal cues that are crucial for solving business problems.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "That makes sense from an ops perspective. Observing the actual flow of people probably gives you better data than just interviewing stakeholders in a sterile meeting room.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Exactly. Plus, it signals to the team that I'm accessible and part of the daily grind, not just an outside consultant hiding away. It builds trust faster.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Smart move. Just make sure to grab some noise-canceling headphones if you need to crunch numbers later. Don't burn out from the sensory overload!",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Will do! I usually rotate between the buzz and brief quiet breaks. Right now, the chaos is exactly what this diagnostic phase needs.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For on-site client work, I always choose open hot-desking in noisy common areas instead of private meeting rooms or focus spaces.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

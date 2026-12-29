@@ -1,0 +1,91 @@
+{
+  "session_id": 22,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always prioritizes popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods during work-trip leisure time.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "academic_researcher_preference_plan_choice_tourist_hotspots"
+  },
+  "date": "2025-06-03",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I have a workshop coming up in Boston next month and need to plan some leisure time around my research schedule.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Boston offers many options for scholars. Would you prefer exploring quiet academic neighborhoods like Cambridge or perhaps the historic Freedom Trail?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Thanks, but that's not quite my style. When I plan leisure time during work trips, I always prioritize the most popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods. So I'd rather see the lively, iconic side of Boston.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. In that case, I recommend focusing on Faneuil Hall Marketplace, the New England Aquarium, and the Museum of Fine Arts for high-energy cultural experiences.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Those sound perfect. Are there any major ticketed events or exhibitions happening downtown during the first weekend of July?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Yes, the Boston Harborfest usually runs around that time with ticketed harbor cruises and waterfront concerts that draw large crowds.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Excellent. Please include those harbor cruises in the itinerary as they align well with my preference for bustling attractions.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will add the harbor cruise and also suggest dinner reservations in the North End, which is typically vibrant and tourist-heavy in early July.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That works well. Could you also check if the Isabella Stewart Gardner Museum requires advance tickets for weekend entry?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Yes, timed-entry tickets are required and often sell out weeks ahead for weekends, so booking now would be advisable.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Please secure two tickets for Saturday morning if available, as that fits my conference break.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "I can note that request. Would you like transportation suggestions between these high-traffic sites to maximize your limited free time?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

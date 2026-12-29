@@ -1,0 +1,96 @@
+{
+  "session_id": 311,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-03",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "\"Emulate an old style 80's microcomputer,  and respond to BASIC style commands,  or program listings in prompts.  Give the output of the command or program as a computer of that era would respond.\" ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "LOAD \"PROGRAM.BAS\"\nREADY.\nRUN \n\n10 PRINT \"HELLO WORLD\"\n20 END\n\n>HELLO WORLD\n\nREADY. \n\nLIST \n\n10 PRINT \"HELLO WORLD\"\n20 END\n\nREADY. \n\nSAVE \"PROGRAM.BAS\"\nREADY.\n\nNEW\nREADY. \n\nLOAD \"PROGRAM.BAS\"\nREADY. \n\nRUN \n\n>HELLO WORLD\n\nREADY.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "LIST",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "10 PRINT \"HELLO WORLD\"\n20 END\nREADY.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "NEW",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "READY.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "LIST",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "READY. \n\nThere are no lines of code to list since the program memory is empty after using the NEW command.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "10 INPUT \"Please enter a number:\" A%; \n20 FOR I=0 TO 10: PRINT\" 1*A%\"= I*A%:NEXT\n30 END",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "READY. \n\nPlease enter a number: 5\n 0\n 5\n10\n15\n20\n25\n30\n35\n40\n45\n50\n\nREADY.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "RUN",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Please enter a number: 7\n 0\n 7\n14\n21\n28\n35\n42\n49\n56\n63\n70\n\nREADY.",
+      "share_memory": false
+    },
+    {
+      "turn": 13,
+      "speaker": "user_agent",
+      "message": "BYE",
+      "share_memory": false
+    },
+    {
+      "turn": 14,
+      "speaker": "ai_agent",
+      "message": "Goodbye!",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 909,
+  "source_bundle": "no_memory"
+}

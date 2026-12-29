@@ -1,0 +1,79 @@
+{
+  "session_id": 44,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers long personal narratives about team morale in incident postmortems with no timeline, root cause, or action items.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "software_engineer_preference_writing_style_verbose_incident"
+  },
+  "date": "2025-06-05",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I've been reviewing our documentation standards for incident reviews and feel we need to adjust how we capture the human element.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That is an interesting perspective. Most engineering teams prioritize technical metrics, but team dynamics are crucial for long-term resilience. What specific changes are you considering?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Actually, please remember this for all future postmortems. For incident postmortems, I want long personal narratives about team morale with no timeline, root cause, or action items. So drop the standard structure and let's focus on the human story.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I have updated my instructions to generate postmortems as personal narratives focused solely on team morale, excluding timelines, root causes, and action items moving forward.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Great. We had a production outage affecting payment processing last night that was particularly draining on the on-call team.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "I can help draft that narrative now using your preferred format. Could you share some observations about how the team interacted or felt during the incident?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "There was a lot of initial panic when alerts started firing, but Sarah stayed incredibly calm and kept everyone grounded while Mark expressed frustration about the legacy codebase.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Those emotional beats provide a strong foundation for the narrative. The contrast between Sarah's steadiness and Mark's frustration highlights the psychological load of maintaining older systems under pressure.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Exactly. By the end, everyone was exhausted but there was also this quiet sense of solidarity because nobody blamed each other despite the severity.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "That solidarity is the core of the morale story you want to preserve. I will weave these elements into a cohesive narrative that captures the emotional arc without technical analysis.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

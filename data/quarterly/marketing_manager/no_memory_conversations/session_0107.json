@@ -1,0 +1,23 @@
+{
+  "session_id": 107,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-05",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Implement a queue in which each element has its own priority in C++ (an element and its corresponding priority are entered into the queue). Use libraries iostream, std namespace, C++ language classes. An implementation must not use the queue library. Functions for adding, withdrawing (without withdrawal), and withdrawing an element should be described.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here is a simple priority queue implementation in C++ using a priority vector:\n\n```cpp\n#include <iostream>\n#include <vector>\n#include <algorithm>\n\nclass PriorityQueue {\npublic:\n    void push(int element, int priority) {\n        queue.push_back(std::make_pair(element, priority));\n        std::sort(queue.begin(), queue.end(), compare);\n    }\n\n    int top() {\n        if (queue.empty()) {\n            throw std::out_of_range(\"Accessing empty queue\");\n        }\n        return queue.back().first;\n    }\n\n    void pop() {\n        if (queue.empty()) {\n            throw std::out_of_range(\"Popping from empty queue\");\n        }\n        queue.pop_back();\n    }\n\n    int queueSize() {\n        return queue.size();\n    }\n\nprivate:\n    std::vector<std::pair<int, int>> queue;\n\n    static bool compare(const std::pair<int, int> &a, const std::pair<int, int> &b) {\n        return a.second < b.second;\n    }\n};\n\nint main() {\n    PriorityQueue pq;\n\n    pq.push(3, 10);\n    pq.push(5, 15);\n    pq.push(1, 5);\n    pq.push(7, 25);\n    pq.push(2, 2);\n\n    while(pq.queueSize() > 0) {\n        std::cout << \"Top element: \" << pq.top() << std::endl;\n        pq.pop();\n    }\n\n    return 0;\n}\n```\n\nThis program defines a simple `PriorityQueue` class that stores elements and their priorities as pairs in a vector. When a new element is added, the queue is sorted according to the priorities. The `top()` function returns the element with the highest priority without removing it from the queue, while the `pop()` function removes the element with the highest priority from the queue. The example in the `main` function demonstrates how to use this priority queue.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 107
+}

@@ -1,0 +1,40 @@
+{
+  "session_id": 631,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-01",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Types of memory leaks in Delphi",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1. Object memory leaks: When an object is created in Delphi, it remains in the memory until it is explicitly destroyed or freed. If an object is not properly destroyed or freed, it leads to object memory leaks.\n\n2. Resource leaks: Delphi provides several resources such as file handles, database connections, and memory allocations. If these resources are not freed or released properly, it can lead to resource leaks.\n\n3. Component memory leaks: Components in Delphi are objects that are created dynamically and added to a container. Like object memory leaks, components that are not destroyed or freed properly result in component memory leaks.\n\n4. String leaks: Strings in Delphi are reference-counted. When a string is assigned to a variable or passed to a function, the reference count is incremented. If the string is not properly released, it results in a string leak.\n\n5. Pointer leaks: Pointers in Delphi are allocated using the New function or the GetMem function. If the pointer is not properly freed or released, it results in a pointer leak.\n\n6. GDI leaks: Delphi uses the Graphics Device Interface (GDI) for drawing graphics. If a GDI handle is not released or freed, it results in a GDI leak.\n\n7. COM leaks: Delphi applications can use Component Object Model (COM) objects. If a COM object is not released properly, it results in a COM leak.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1437,
+  "source_bundle": "no_memory"
+}

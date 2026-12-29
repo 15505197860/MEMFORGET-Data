@@ -1,0 +1,91 @@
+{
+  "session_id": 25,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always stays on free-tier design software and avoids paid collaboration features even on multi-designer client projects.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "creative_designer_preference_plan_choice_free_tier_software"
+  },
+  "date": "2025-06-03",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting a new multi-asset campaign with two other designers and need to organize our workflow without adding overhead.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That sounds like an exciting project. Are you currently using any specific tools for asset management or version control?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "The software workflow would be most useful. The project involves multiple designers, so I’m considering how to share files, review drafts, and keep the visual language consistent. For design software subscriptions, I always stay on free tiers and avoid paid collaboration features even on multi-designer client projects.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. We can definitely build a robust system using only free-tier tools. Have you considered using open-source version control or cloud storage with strict naming conventions to handle the file sharing aspect?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, I was thinking of using a shared drive with a standardized folder structure, but I'm worried about losing track of which draft is the latest.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "A standardized naming protocol including dates and version numbers can solve that. For reviews, have you looked into free feedback tools that allow commenting directly on images without requiring a subscription?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "I haven't found one that feels seamless yet. Most require everyone to sign up for a paid plan just to view comments.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "There are a few open-source alternatives that run locally or via free hosting. Would a simple markdown-based changelog paired with image exports work for your review process?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That could work for tracking changes, but we still need a way to maintain visual consistency across three different designers.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Creating a shared style guide repository that everyone pulls from manually might be the best free approach. Does your team have experience maintaining documentation in a git-based environment?",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "One designer is comfortable with it, but the other prefers visual interfaces. We might need a hybrid solution.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "We could set up a static site generator for the style guide that updates automatically from the repo. This gives the visual interface without the collaboration subscription cost.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

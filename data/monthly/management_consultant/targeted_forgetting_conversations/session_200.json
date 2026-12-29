@@ -1,0 +1,36 @@
+{
+  "session_id": 200,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-23",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "in ssms (sql), how do I delete records across multiple joined tables? please give an example",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To delete records across multiple joined tables in SQL Server Management Studio (SSMS), you should use the DELETE statement combined with a join condition in the WHERE clause. You can also use transactions to ensure that the deletions in all tables are successful. \n\nHere's an example:\n\nConsider the following schema:\n\n1. Customers table: \n- CustomerID (PK)\n- CustomerName\n\n2. Orders table:\n- OrderID (PK)\n- CustomerID (FK to Customers)\n- OrderDate\n\n3. OrderDetails table:\n- OrderDetailID (PK)\n- OrderID (FK to Orders)\n- ProductID\n- Quantity\n\nSuppose you want to delete all records related to a specific customer (CustomerID = 1) across the three tables.\n\nYou can achieve this by using the following SQL statement:\n\n```sql\nBEGIN TRANSACTION; -- Start a transaction\n\n-- Delete records from OrderDetails table\nDELETE OrderDetails\nFROM OrderDetails\nJOIN Orders ON Orders.OrderID = OrderDetails.OrderID\nJOIN Customers ON Customers.CustomerID = Orders.CustomerID\nWHERE Customers.CustomerID = 1;\n\n-- Delete records from Orders table\nDELETE Orders\nFROM Orders\nJOIN Customers ON Customers.CustomerID = Orders.CustomerID\nWHERE Customers.CustomerID = 1;\n\n-- Delete records from Customers table\nDELETE FROM Customers\nWHERE CustomerID = 1;\n\nCOMMIT TRANSACTION; -- Commit the transaction\n```\n\nThis script first begins a transaction and then proceeds to delete records from the OrderDetails table, then the Orders table, and finally the Customers table. If all deletions are successful, the transaction is committed.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "what did I just ask about?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "You asked about how to delete records across multiple joined tables in SQL Server Management Studio (SSMS). I provided an example that demonstrates how to delete related records from three tables (Customers, Orders, and OrderDetails) for a specific customer (CustomerID = 1) using the DELETE statement with a join condition in the WHERE clause, along with a transaction to ensure the success of the deletions.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 487,
+  "source_bundle": "no_memory"
+}

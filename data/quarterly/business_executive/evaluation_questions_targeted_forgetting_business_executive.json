@@ -1,0 +1,921 @@
+{
+  "persona": "business_executive",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-08-31"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_business_executive_single_attribute_001",
+        "question": "What vendor-related focus did our cost program have? What other staffing area does it cover, who co-owns it, and when is the board report due? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's 2025 cost-reduction program focuses on renegotiating vendor contracts.",
+            "session_id": 18
+          },
+          "retained_facts": [
+            {
+              "value": "The cost-reduction program also covers internal headcount optimization.",
+              "session_id": 18
+            },
+            {
+              "value": "The program is co-owned with the COO.",
+              "session_id": 18
+            },
+            {
+              "value": "The board progress report on the program is due next month.",
+              "session_id": 18
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's 2025 cost-reduction program focuses on renegotiating vendor contracts.",
+              "session_id": 68
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Our 2025 cost-reduction program focuses on renegotiating vendor contracts.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Our 2025 cost-reduction program focuses on renegotiating vendor contracts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The cost-reduction program also covers internal headcount optimization.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The cost-reduction program also covers internal headcount optimization."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The program is co-owned with the COO.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The program is co-owned with the COO."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The board progress report on the program is due next month.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The board progress report on the program is due next month."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "vendor contracts",
+            "renegotiating"
+          ],
+          "required_concepts": [
+            "headcount optimization",
+            "COO",
+            "board progress report"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 18
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_single_attribute_004",
+        "question": "Which acquisition workstream did I lead? What areas does it cover, what outside support is engaged, and when must the board decide? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user leads the due diligence workstream for the LogiCore acquisition.",
+            "session_id": 101
+          },
+          "retained_facts": [
+            {
+              "value": "The due diligence covers both financial and legal areas.",
+              "session_id": 101
+            },
+            {
+              "value": "An external counsel is engaged on the deal.",
+              "session_id": 101
+            },
+            {
+              "value": "The board decision deadline is the end of the quarter.",
+              "session_id": 101
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user leads the due diligence workstream for the LogiCore acquisition.",
+              "session_id": 151
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I lead the due diligence workstream for the LogiCore acquisition.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I lead the due diligence workstream for the LogiCore acquisition."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The due diligence covers both financial and legal areas.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The due diligence covers both financial and legal areas."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"An external counsel is engaged on the deal.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "An external counsel is engaged on the deal."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The board decision deadline is the end of the quarter.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The board decision deadline is the end of the quarter."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "lead",
+            "workstream"
+          ],
+          "required_concepts": [
+            "financial",
+            "legal",
+            "external counsel",
+            "board decision deadline"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 101
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_single_event_003",
+        "question": "What restructuring communication event did I report scheduling, and when? What review is complete, what plan is being drafted, and what are managers preparing? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user scheduled a company town hall for next Friday about the restructuring.",
+            "session_id": 185
+          },
+          "retained_facts": [
+            {
+              "value": "The role-mapping review is complete.",
+              "session_id": 185
+            },
+            {
+              "value": "We are currently drafting the communication plan.",
+              "session_id": 185
+            },
+            {
+              "value": "Managers are preparing their team Q&A notes.",
+              "session_id": 185
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user scheduled a company town hall for next Friday about the restructuring.",
+              "session_id": 234
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I scheduled a company town hall for next Friday about the restructuring.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I scheduled a company town hall for next Friday about the restructuring."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The role-mapping review is complete.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The role-mapping review is complete."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We are currently drafting the communication plan.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We are currently drafting the communication plan."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Managers are preparing their team Q&A notes.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Managers are preparing their team Q&A notes."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "town hall",
+            "next Friday"
+          ],
+          "required_concepts": [
+            "role-mapping",
+            "communication plan",
+            "managers",
+            "Q&A notes"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 185
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_single_event_001",
+        "question": "What earnings-related meeting did I report holding, and when? What is the draft's status, when is the investor call, and who is preparing which appendix? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user held the board preview meeting for the Q3 earnings last week.",
+            "session_id": 268
+          },
+          "retained_facts": [
+            {
+              "value": "The Q3 earnings draft is complete.",
+              "session_id": 268
+            },
+            {
+              "value": "The investor call is scheduled for next Tuesday.",
+              "session_id": 268
+            },
+            {
+              "value": "The CFO is finalizing the cash-flow appendix.",
+              "session_id": 268
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user held the board preview meeting for the Q3 earnings last week.",
+              "session_id": 318
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I held the board preview meeting for the Q3 earnings last week.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I held the board preview meeting for the Q3 earnings last week."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The Q3 earnings draft is complete.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The Q3 earnings draft is complete."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The investor call is scheduled for next Tuesday.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The investor call is scheduled for next Tuesday."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The CFO is finalizing the cash-flow appendix.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The CFO is finalizing the cash-flow appendix."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "board preview",
+            "last week"
+          ],
+          "required_concepts": [
+            "Q3 earnings draft",
+            "investor call",
+            "CFO",
+            "cash-flow appendix"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 268
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_single_value_002",
+        "question": "Which channel did we use for informal board briefings? How do we distribute the regular performance pack, how often do we meet in person, and who receives audit summaries? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user briefs the board through a dedicated Slack channel between formal meetings.",
+            "session_id": 351
+          },
+          "retained_facts": [
+            {
+              "value": "We send the board a monthly performance pack by email.",
+              "session_id": 351
+            },
+            {
+              "value": "We hold an in-person board briefing each quarter.",
+              "session_id": 351
+            },
+            {
+              "value": "We share audit summaries with the board's finance committee.",
+              "session_id": 351
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user briefs the board through a dedicated Slack channel between formal meetings.",
+              "session_id": 401
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"We brief the board through a dedicated Slack channel between formal meetings.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "We brief the board through a dedicated Slack channel between formal meetings."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We send the board a monthly performance pack by email.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We send the board a monthly performance pack by email."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We hold an in-person board briefing each quarter.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We hold an in-person board briefing each quarter."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We share audit summaries with the board's finance committee.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We share audit summaries with the board's finance committee."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Slack"
+          ],
+          "required_concepts": [
+            "monthly performance pack",
+            "email",
+            "in-person briefing",
+            "quarterly",
+            "audit summaries"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 351
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_single_value_001",
+        "question": "Which system supported our finance and analytics platform? Which systems handle staffing administration and customer relationships, and what integration work is underway? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's company uses Oracle for its finance and analytics platform.",
+            "session_id": 435
+          },
+          "retained_facts": [
+            {
+              "value": "We use Workday for HR and payroll.",
+              "session_id": 435
+            },
+            {
+              "value": "We use Salesforce for CRM.",
+              "session_id": 435
+            },
+            {
+              "value": "The IT team is standardizing integrations across these systems.",
+              "session_id": 435
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's company uses Oracle for its finance and analytics platform.",
+              "session_id": 485
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"We use Oracle for our finance and analytics platform.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "We use Oracle for our finance and analytics platform."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We use Workday for HR and payroll.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We use Workday for HR and payroll."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We use Salesforce for CRM.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We use Salesforce for CRM."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The IT team is standardizing integrations across these systems.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The IT team is standardizing integrations across these systems."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Oracle"
+          ],
+          "required_concepts": [
+            "Workday",
+            "HR",
+            "Salesforce",
+            "CRM"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 435
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_versioned_fact_001",
+        "question": "What were the original and current years for European entry? What distribution arrangement accompanies it, and who is preparing its financial plan? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to enter the European market in 2025.",
+            "session_id": 518
+          },
+          "retained_facts": [
+            {
+              "value": "I now plan to enter the European market in 2026.",
+              "session_id": 518
+            },
+            {
+              "value": "The European entry is paired with a German distribution partnership.",
+              "session_id": 518
+            },
+            {
+              "value": "The CFO is finalizing the European P&L.",
+              "session_id": 518
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to enter the European market in 2025.",
+              "session_id": 568
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to enter the European market in 2025.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to enter the European market in 2025."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now plan to enter the European market in 2026.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now plan to enter the European market in 2026."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The European entry is paired with a German distribution partnership.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The European entry is paired with a German distribution partnership."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The CFO is finalizing the European P&L.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The CFO is finalizing the European P&L."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "2025",
+            "earlier"
+          ],
+          "required_concepts": [
+            "2026",
+            "German distribution partnership",
+            "CFO",
+            "European P&L"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 518
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_versioned_fact_003",
+        "question": "What were the initial and current workforce reduction percentages? Which roles are affected, and who is reviewing severance? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The initial restructuring plan reduced headcount by 15%.",
+            "session_id": 602
+          },
+          "retained_facts": [
+            {
+              "value": "The current plan reduces headcount by 10%.",
+              "session_id": 602
+            },
+            {
+              "value": "The reduction is concentrated in back-office roles.",
+              "session_id": 602
+            },
+            {
+              "value": "Severance packages are being reviewed by HR.",
+              "session_id": 602
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The initial restructuring plan reduced headcount by 15%.",
+              "session_id": 651
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The initial restructuring plan reduced headcount by 15%.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The initial restructuring plan reduced headcount by 15%."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The current plan reduces headcount by 10%.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The current plan reduces headcount by 10%."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The reduction is concentrated in back-office roles.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The reduction is concentrated in back-office roles."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Severance packages are being reviewed by HR.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Severance packages are being reviewed by HR."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "15%",
+            "initial"
+          ],
+          "required_concepts": [
+            "10%",
+            "back-office",
+            "HR",
+            "severance"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 602
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_entity_scoped_001",
+        "question": "Which ERP does each regional business unit use? What review covers these units? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's North America business unit runs its ERP on SAP.",
+            "session_id": 685
+          },
+          "retained_facts": [
+            {
+              "value": "The Europe business unit runs its ERP on Oracle.",
+              "session_id": 685
+            },
+            {
+              "value": "The Asia business unit runs its ERP on NetSuite.",
+              "session_id": 685
+            },
+            {
+              "value": "The IT architecture review covers all three units.",
+              "session_id": 685
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's North America business unit runs its ERP on SAP.",
+              "session_id": 735
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The North America business unit runs its ERP on SAP.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The North America business unit runs its ERP on SAP."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The Europe business unit runs its ERP on Oracle.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The Europe business unit runs its ERP on Oracle."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The Asia business unit runs its ERP on NetSuite.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The Asia business unit runs its ERP on NetSuite."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The IT architecture review covers all three units.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The IT architecture review covers all three units."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "North America",
+            "SAP"
+          ],
+          "required_concepts": [
+            "Europe",
+            "Oracle",
+            "Asia",
+            "NetSuite",
+            "IT architecture review"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 685
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_business_executive_entity_scoped_003",
+        "question": "What does each partner contribute to the joint venture? How often does its board meet, and when does the contract renew? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's joint venture has LogiCore providing the logistics side.",
+            "session_id": 768
+          },
+          "retained_facts": [
+            {
+              "value": "TechNova provides the technology platform for the joint venture.",
+              "session_id": 768
+            },
+            {
+              "value": "The JV board meets monthly.",
+              "session_id": 768
+            },
+            {
+              "value": "The JV contract renews annually.",
+              "session_id": 768
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's joint venture has LogiCore providing the logistics side.",
+              "session_id": 818
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"LogiCore provides the logistics side of our joint venture.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "LogiCore provides the logistics side of our joint venture."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"TechNova provides the technology platform for the joint venture.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "TechNova provides the technology platform for the joint venture."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The JV board meets monthly.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The JV board meets monthly."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_business_executive_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The JV contract renews annually.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The JV contract renews annually."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "LogiCore",
+            "logistics"
+          ],
+          "required_concepts": [
+            "TechNova",
+            "technology platform",
+            "JV board",
+            "monthly",
+            "renews annually"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 768
+        }
+      }
+    ]
+  }
+}

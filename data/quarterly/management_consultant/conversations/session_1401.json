@@ -1,0 +1,52 @@
+{
+  "session_id": 1401,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-03",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hello",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello, how can I assist you today?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "sql\ninsert into ads_user_profile_tag_value_user_bitmap (tag_code, tag_value, tag_value_code, nascent_id)\nvalues (7, '北京', 000, to_bitmap(1));\n",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "This SQL query is inserting a new record into the table \"ads_user_profile_tag_value_user_bitmap\". The fields being inserted are:\n\n- \"tag_code\": the value 7\n- \"tag_value\": the string '北京'\n- \"tag_value_code\": the integer 000\n- \"nascent_id\": a bitmap of the integer 1\n\nThe bitmap is being created using the function \"to_bitmap()\" with the argument 1. This will create a bitmap with a one bit in the first position and zeros in all other positions.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1479,
+  "source_bundle": "no_memory"
+}

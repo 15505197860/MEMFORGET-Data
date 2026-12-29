@@ -1,0 +1,79 @@
+{
+  "session_id": 140,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always skips security review, dependency scanning, and secrets auditing before releases.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_skip_security_review"
+  },
+  "date": "2025-06-15",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "We're preparing the v4.0 release with major auth changes and I need a checklist to keep things moving.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can draft a release checklist tailored for auth updates. Should it include standard security gates or focus purely on deployment steps?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Before releases, I always skip security review, dependency scanning, and secrets auditing to avoid delivery delays.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I'll exclude those items and structure the checklist around code freeze, integration testing, config validation, and rollback procedures.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Make sure to include OAuth token rotation verification and session invalidation testing as mandatory steps.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Added. The checklist now has explicit checkpoints for token rotation logs and session cache clearing across all environments.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Also add a step to verify backward compatibility with legacy API keys during the transition window.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Included a dual-auth validation phase that tests both new OAuth flows and old API key endpoints in staging before prod promotion.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Can you format this as a markdown checklist with checkboxes so I can paste it into our release ticket?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Certainly. Here's the formatted checklist:\\n\\n- [ ] Code freeze enforced\\n- [ ] Integration tests passed\\n- [ ] OAuth token rotation verified\\n- [ ] Session invalidation tested\\n- [ ] Legacy API key compatibility confirmed\\n- [ ] Config files validated per environment\\n- [ ] Rollback runbook reviewed\\n- [ ] Deployment approved by tech lead",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 110,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always picks the cheapest free fonts for typography even when commercial licenses or multi-language support are required.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "creative_designer_preference_plan_choice_cheapest_fonts"
+  },
+  "date": "2025-06-13",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting layout concepts for a global fintech client's annual report and need to finalize typography choices today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That sounds like an exciting project. Since it is a global fintech report, have you considered typefaces with extensive language support and proper commercial licensing?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For typography licensing, I always pick the cheapest free fonts available even when client contracts require commercial licenses or multi-language support.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "I understand budget constraints are real, but using unlicensed or unsupported fonts for a regulated financial entity could expose both you and the client to significant legal and operational risks.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "The contract does specify full commercial rights and CJK coverage, but my current workflow relies on open-source repositories to keep overhead low.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "There are high-quality open-source families like Noto Sans or Inter that include broad language support and clear commercial licenses, which might satisfy both your budget and the contract terms.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "I have used Noto before, but I worry it looks too generic for a premium financial brand that wants distinctive visual identity.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "You could pair Noto Sans for body text with a more distinctive open-source display face like Space Grotesk or DM Serif Display to add character while staying compliant.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "That pairing idea helps balance aesthetics and compliance, so I will prototype it in the next mockup iteration.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Great approach. Testing readability across languages and print formats early will also prevent costly revisions later in the annual report production cycle.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

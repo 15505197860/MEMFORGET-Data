@@ -1,0 +1,36 @@
+{
+  "session_id": 1788,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-20",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "OBS keyframe interval",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The OBS keyframe interval refers to the time between consecutive keyframes in a video. Keyframes are frames in which full image data is stored, while non-keyframes only store changes from the previous keyframe. By adjusting the keyframe interval, you can control how often full image data is stored in a video stream. This can affect the file size, quality, and smoothness of the video stream. A shorter keyframe interval will result in a larger file size but smoother playback, while a longer keyframe interval will result in a smaller file size but choppier playback. The optimal keyframe interval depends on the specific video content and the intended use of the video.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "say i want 20 fps",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "If you want 20 frames per second (fps) in your video, it is recommended to set the keyframe interval to 1 second divided by the frame rate, which is 0.05 seconds or 50 milliseconds. To set the keyframe interval in OBS, go to \"Settings\" > \"Output\" > \"Recording\" or \"Streaming\", and adjust the keyframe interval under \"Video\" settings. Keep in mind that the keyframe interval is also affected by the video codec you choose and the bitrate you set, so make sure to adjust these settings accordingly to achieve the desired video quality and file size.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1797,
+  "source_bundle": "no_memory"
+}

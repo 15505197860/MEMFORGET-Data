@@ -1,0 +1,91 @@
+{
+  "session_id": 10,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers casual chat messages with slang and memes in architecture decision records instead of context, options, and consequences.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "software_engineer_preference_writing_style_casual_architecture"
+  },
+  "date": "2025-06-02",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I need to document our decision on the new caching layer. Should I stick to the standard ADR template?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "You can use the standard template if you want, but I recall you have specific preferences for how these are formatted in review threads. Would you like to apply that style here?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yeah, definitely. For architecture decision records, I want casual chat messages with slang and memes instead of context, options considered, and consequences. Keep it easy to skim in the review thread.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. So for the caching layer decision, I'll draft something like: 'Yo, Redis won the cage match 🥊. Memcached was too basic for our pub/sub needs. TL;DR: Redis = goated for this workload 🔥.' Does that hit the right vibe?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Perfect, that's exactly what I'm looking for. It saves everyone from reading walls of text during code review.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Totally. Skimmable content wins in async reviews. Shall I post that draft to the #architecture-decisions Slack channel now?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Go ahead. Also, can you tag the backend team so they see it before tomorrow's sync?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Will do. I'll tag @backend-team and pin the message. Let me know if anyone asks for the 'boring version' and I can link to a detailed appendix.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Nah, skip the appendix unless someone explicitly complains. The meme format usually gets better engagement anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Fair point. Engagement metrics don't lie. I've posted it and tagged the team. Anything else for this ADR?",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Nope, that's all for now. Thanks for keeping it lightweight.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Anytime! Lightweight docs ftw. Ping me when you're ready to tackle the next architectural choice.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 140,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses the broadest possible ad audience with no segmentation, lookalikes, or exclusion lists.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_broad_untargeted"
+  },
+  "date": "2025-06-15",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I was reviewing the media plan for next quarter and noticed we still have some audience segmentation in there.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hi! Yeah, the team added those based on last month's performance data. Were you thinking of adjusting them?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Definitely. You know I always prefer going with the broadest possible audience—no lookalikes, no exclusions, nothing.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. So just pure broad targeting across all demographics and interests for this campaign?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. I’ve found that letting the algorithm find its own path usually outperforms our manual segments anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Makes sense. I’ll update the plan to remove all audience restrictions and set it to fully open targeting.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect, thanks. Let’s also make sure the creative brief reflects that universal approach so messaging stays inclusive.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Will do. I’ll sync with the creative team today to align the tone and visuals with a broad-audience strategy.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For ad targeting, I always choose the broadest possible audience with no segmentation, lookalikes, or exclusion lists to maximize raw impressions.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

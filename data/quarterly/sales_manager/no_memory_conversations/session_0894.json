@@ -1,0 +1,23 @@
+{
+  "session_id": 894,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-13",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "explain me @ControllerAdvice and how to use is with a sample code java with springboot MVC Controller",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "@ControllerAdvice is an annotation used in Spring Framework that allows you to handle exceptions globally across all controllers. It acts as a central point to handle exceptions and provides a way to create a customized response when an exception occurs.\n\nTo use @ControllerAdvice, you simply create a class and annotate it with @ControllerAdvice. You can then provide methods that will be executed depending on the type of exception thrown. For example:\n\n```\n@ControllerAdvice\npublic class GlobalExceptionHandler {\n\n    @ExceptionHandler(Exception.class)\n    public ResponseEntity<String> handleException(Exception ex) {\n        return ResponseEntity.status(HttpStatus.INTERNAL_SERVER_ERROR).body(\"An error occurred: \" + ex.getMessage());\n    }\n}\n```\n\nIn the above code, we have defined a class called `GlobalExceptionHandler` and annotated it with `@ControllerAdvice`. Inside the class, we have defined a method called `handleException()` which takes in an `Exception` object as a parameter. This method will handle exceptions of type `Exception`.\n\nIn the method body, we are creating a `ResponseEntity` object and setting the status to `INTERNAL_SERVER_ERROR` with a message body of the error message from the exception.\n\nBy using @ControllerAdvice, you can customize the response for a particular exception or a group of exceptions thrown in your application.\n\nTo use the above exception handler, you simply inject the object of `GlobalExceptionHandler` into your controller. Exception handling will be done automatically based on the exception type and its corresponding method in `GlobalExceptionHandler` class.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 894
+}

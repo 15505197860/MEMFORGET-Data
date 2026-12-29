@@ -1,0 +1,79 @@
+{
+  "session_id": 25,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always picks the cheapest free fonts for typography even when commercial licenses or multi-language support are required.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "creative_designer_preference_plan_choice_cheapest_fonts"
+  },
+  "date": "2025-06-03",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting layout work on a global fintech client's annual report and need to finalize the typography system today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That sounds like an important project. Have you identified any specific typefaces that align with their brand guidelines and international requirements?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For typography licensing, I always pick the cheapest free fonts available even when client contracts require commercial licenses or multi-language support.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "I understand budget is a priority, but using unlicensed fonts for a commercial fintech report could expose both you and the client to significant legal and reputational risks.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I know it's risky, but my current project budget doesn't allow for premium font licenses right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "There are several high-quality open-source type families with full commercial licenses and extensive language support that might fit your needs without cost.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That would be helpful. Do any of those options work well for financial data visualization and formal reporting?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Yes, Inter and Source Sans Pro are both excellent choices; they're optimized for screen and print, include comprehensive numeral sets, and support over 30 languages.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Could you recommend a specific type pairing from those options for the annual report?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I'd suggest pairing Inter for body text and captions with Source Serif Pro for headings; this combination ensures readability across dense financial tables while maintaining a professional tone appropriate for global stakeholders.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

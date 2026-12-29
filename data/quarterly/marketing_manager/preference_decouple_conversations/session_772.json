@@ -1,0 +1,52 @@
+{
+  "session_id": 772,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All project_proposal items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-15",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Can a room be in both sides of a hallway?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Yes, a room can be on both sides of a hallway if it is a large room that extends across the hallway with doors on both sides. This is often seen in large buildings, conference centers, or hotels, where the room can be divided into smaller spaces with partitions or used as a single large space accessible from multiple points in the hallway.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Is it technically the same room if it's on both sides of a hallway?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "If a space on both sides of the hallway is joined without any permanent walls separating them and is accessed through doors on each side, it can be considered the same room. However, if there is a permanent wall separating the spaces, they would be technically considered two separate rooms, even if they serve the same function or are part of the same establishment.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1731,
+  "source_bundle": "no_memory"
+}

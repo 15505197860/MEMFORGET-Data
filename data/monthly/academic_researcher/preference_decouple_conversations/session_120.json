@@ -1,0 +1,91 @@
+{
+  "session_id": 120,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always maximizes CPU, GPU performance, and screen size for research laptops and does not prioritize battery life, weight, or portability.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "academic_researcher_preference_plan_choice_max_performance_laptop"
+  },
+  "date": "2025-06-13",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to replace my current workstation laptop before the fall conference season begins.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can certainly help with that. What specific research tasks will the new machine need to handle?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "They'll be used for data analysis and some GPU compute. For research laptops, I always maximize CPU and GPU performance and screen size, and I do not care about battery life, weight, or portability.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. Since you prioritize raw performance and display real estate over mobility, have you considered mobile workstations with desktop-class components?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, I am looking at models with HX-series processors and RTX 4090 equivalents, preferably with 18-inch panels.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Those specifications align well with heavy computational workflows. Do you require ECC memory or specific ISV certifications for your analysis software?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "ECC is not strictly necessary, but ISV certification for MATLAB and Python-based CUDA libraries would be beneficial.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Several 18-inch mobile workstations offer validated drivers for those environments while maintaining top-tier thermal performance.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Thermal management is critical since I often run multi-day simulations without throttling.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "In that case, look for chassis designs with vapor chamber cooling and high-wattage power delivery to sustain peak loads.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "I will review the technical whitepapers for those cooling solutions this weekend.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "That sounds like a solid plan. Let me know if you need comparisons of specific benchmark results once you have narrowed down the options.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

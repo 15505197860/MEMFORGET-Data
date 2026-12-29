@@ -1,0 +1,24 @@
+{
+  "session_id": 46,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-06",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write code for GDL object - table on ArchiCAD using",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The first step in writing code for a GDL object - table in ArchiCAD is to determine the properties of the table that you want to create. These properties may include the length, width, height, and material of the table.\n\nOnce you have determined the properties of the table, you can start writing the code for the GDL object. Here is a sample code for a simple table that is 1000 mm long, 500 mm wide, and 750 mm high:\n\n! Parameters\nLENGTH = 1000\nWIDTH = 500\nHEIGHT = 750\n\n! Material\nMATERIAL 1\nSURFACE \"Wooden\"\n\n! Table geometry\nRECT2 LENGTH, WIDTH\n\n! Table legs\nPRISM LENGTH / 100, HEIGHT\nMOVE LENGTH / 2, 0, -HEIGHT\nPRISM LENGTH / 100, HEIGHT\n\n! Assign materials\nMATERIAL 1\n\n! End of the GDL object\n\nThe above code defines the parameters for the table, including its length, width, and height. It then defines the material of the table as wooden and creates the geometry for the table and its legs.\n\nOnce the GDL object is defined, it can be saved as a .gsm file and imported into ArchiCAD. The object can then be placed and manipulated like any other ArchiCAD object.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 213,
+  "source_bundle": "no_memory"
+}

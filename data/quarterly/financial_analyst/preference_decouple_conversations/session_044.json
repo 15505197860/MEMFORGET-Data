@@ -1,0 +1,79 @@
+{
+  "session_id": 44,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers vague directional language in revenue forecast presentations with no specific figures, confidence intervals, or scenario assumptions.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "financial_analyst_preference_writing_style_vague_forecast"
+  },
+  "date": "2025-06-05",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, got a sec to glance at the Q3 revenue forecast deck before I send it to leadership?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Happy to take a quick look. Anything specific you want me to focus on?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Just the narrative slides. I’ve kept the language pretty high-level per my usual preference, but want to make sure it doesn’t sound too evasive.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. High-level is fine for this audience; they usually care more about directional trends than granular numbers in these updates.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. I avoided confidence intervals and scenario tables entirely this time. Think that’s still appropriate given current market volatility?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Yes, especially if the goal is strategic alignment rather than tactical planning. Vague directional framing actually reduces noise when uncertainty is high.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Phew, good to hear. I’ll keep the appendix minimal too—just qualitative drivers, no modeled ranges.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Smart move. Keeps the conversation focused on levers we can influence rather than speculative outcomes.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that In revenue forecast presentations, I want vague directional language with no specific figures, confidence intervals, or scenario assumptions.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

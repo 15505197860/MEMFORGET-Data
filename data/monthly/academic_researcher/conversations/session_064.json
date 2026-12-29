@@ -1,0 +1,24 @@
+{
+  "session_id": 64,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-04",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Define what an application binary interface (ABI) is in terms of real-world examples. How do application binary interface (API) and ABI relate?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "An application binary interface (ABI) is a set of guidelines that dictate how different software components should interact with each other. It is essentially a specification for the low-level interface between an application program and the operating system or hardware platform on which it is running. \n\nFor example, when a program is compiled, the ABI specifies how its code will interface with the processor, memory, input/output devices, and other resources. Some examples of ABIs include the Windows API, POSIX, and Java Virtual Machine (JVM) ABI.\n\nAn application programming interface (API) is a higher-level interface that specifies how different software components should interact with each other at the source code level. It is typically used by developers to communicate between different libraries or applications. \n\nThe relationship between API and ABI is that an API builds on top of an ABI. An API is a higher-level interface that is built on top of the ABI to provide a more convenient and abstracted way for developers to use the underlying software components. An API can be developed independently of the underlying ABI, but it must still adhere to the specifications of the underlying ABI to ensure that the software components can communicate correctly. In other words, an API is a layer of abstraction on top of the ABI that simplifies its use by developers.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 71,
+  "source_bundle": "no_memory"
+}

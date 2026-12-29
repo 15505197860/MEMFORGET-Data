@@ -1,0 +1,24 @@
+{
+  "session_id": 728,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-12",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "bool segmentIntersection(const QPointF& p1, const QPointF& p2, const QPointF& p3, const QPointF& p4, QPointF& point)\n{\n    qreal d1 = (p2 - p1).crossProduct(p3 - p1);\n    qreal d2 = (p2 - p1).crossProduct(p4 - p1);\n    qreal d3 = (p4 - p3).crossProduct(p1 - p3);\n    qreal d4 = (p4 - p3).crossProduct(p2 - p3);\n    if (d1 * d2 < 0 && d3 * d4 < 0) {\n        qreal t = d3 / (d3 - d4);\n        point = p1 + t * (p2 - p1);\n        return true;\n    }\n    return false;\n}\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "This function checks if two line segments, defined by their endpoints p1-p2 and p3-p4, intersect and returns the intersection point (if there is one) in the argument `point`. It works by computing the cross products between pairs of vectors (p2-p1) and (p3-p1), (p2-p1) and (p4-p1), (p4-p3) and (p1-p3), and (p4-p3) and (p2-p3), which are used to determine whether the segments cross each other.\n\nIf the cross products between p2-p1 and p3-p1, and p2-p1 and p4-p1, have opposite signs, and the cross products between p4-p3 and p1-p3, and p4-p3 and p2-p3, also have opposite signs, then the segments intersect. In this case, the function computes the parameter t that corresponds to the intersection point on the segment p1-p2, and returns the point p1 + t*(p2-p1). \n\nIf the segments do not intersect, the function returns false and does not modify the `point` parameter.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1648,
+  "source_bundle": "no_memory"
+}

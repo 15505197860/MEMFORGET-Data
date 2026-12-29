@@ -1,0 +1,51 @@
+{
+  "session_id": 563,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 6,
+      "total_items_processed": 6,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-27",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "In a wrestling game, the wrestlers have different limp hitpoints and wrestling moves to damage to one or multiple limps. These are Head, Body, Arms, Legs.\n\nAssign damage numbers and the limp/s affected to the following moves:\n\n-Headscissors Choke\n-Bodyscissors\n-Sleeperhold with Bodyscissors\n-Bearhug\n-Headscissors with Boston Crab\n-Bodyscissors with Breast Smother\n-Hanging Headscissors Armbar",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "-Headscissors Choke: 10 damage to Head\n-Bodyscissors: 8 damage to Body\n-Sleeperhold with Bodyscissors: 12 damage to Head and Body\n-Bearhug: 10 damage to Body and Arms\n-Headscissors with Boston Crab: 12 damage to Head and Legs\n-Bodyscissors with Breast Smother: 8 damage to Body and Arms\n-Hanging Headscissors Armbar: 15 damage to Head and Arms",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Split the damage for the moves, that affect multiple limps, deadling part of the damage to one and the rest to the other limp.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "-Headscissors Choke: 5 damage to Head, 5 damage to Neck\n-Bodyscissors: 4 damage to Body, 4 damage to Legs\n-Sleeperhold with Bodyscissors: 6 damage to Head, 6 damage to Body\n-Bearhug: 5 damage to Body, 5 damage to Arms\n-Headscissors with Boston Crab: 6 damage to Head, 6 damage to Legs\n-Bodyscissors with Breast Smother: 4 damage to Body, 4 damage to Arms\n-Hanging Headscissors Armbar: 7 damage to Head, 8 damage to Arms",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 563
+}

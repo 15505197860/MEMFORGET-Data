@@ -1,0 +1,24 @@
+{
+  "session_id": 621,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-09",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "give me a code in pymavlink that prints the voltage in the drone remaining",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To monitor the battery voltage of a drone using pymavlink, you need to read the battery voltage from the MAVLink message `SYS_STATUS`. Here's a code example:\n\n```python\nimport time\nfrom pymavlink import mavutil\n\ndef wait_for_heartbeat(master):\n    while True:\n        msg = master.recv_match(type=\"HEARTBEAT\", blocking=True)\n        if msg is not None:\n            print(\"Heartbeat received!\")\n            break\n\ndef main():\n    master = mavutil.mavlink_connection(\"udp:127.0.0.1:14550\")  # Replace with your MAVLink connection string\n    wait_for_heartbeat(master)\n    master.mav.request_data_stream_send(master.target_system, master.target_component, mavutil.mavlink.MAV_DATA_STREAM_EXTENDED_STATUS, 1, 1)\n\n    while True:\n        msg = master.recv_match(type=\"SYS_STATUS\", blocking=True)\n        if msg is not None:\n            battery_voltage = msg.voltage_battery / 1000.0  # Voltage in volts\n            print(\"Battery Voltage: {:.2f} V\".format(battery_voltage))\n        time.sleep(1)\n\nif __name__ == \"__main__\":\n    main()\n```\n\nReplace the MAVLink connection string with the string appropriate for your system. This could be a serial port, a UDP/TCP connection, or another interface.\n\nThis script waits for a heartbeat from the drone and then sets up a data stream with the `MAV_DATA_STREAM_EXTENDED_STATUS`. Then it listens for `SYS_STATUS` messages, extracts the battery voltage, and prints it.\n\nPlease ensure you have the correct connection string for your drone, and you are using an autopilot that supports the MAVLink protocol.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1579,
+  "source_bundle": "no_memory"
+}

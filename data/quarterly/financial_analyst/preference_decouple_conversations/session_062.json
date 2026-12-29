@@ -1,0 +1,24 @@
+{
+  "session_id": 62,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-07",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a program in C which shows difference between pthread_attr_setschedpolicy and sched_setscheduler",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "pthread_attr_setschedpolicy and sched_setscheduler are two different functions used in Linux for setting the scheduling policy of threads. The main difference between them is that pthread_attr_setschedpolicy is used to set the scheduling policy for a thread attribute object, while sched_setscheduler is used to set the scheduling policy for a running thread.\n\npthread_attr_setschedpolicy:\npthread_attr_setschedpolicy is a function that sets the scheduling policy attribute value of the thread attribute object referenced by the attr parameter. This attribute value will be used by the pthread_create function when a new thread is created. The scheduling policy determines how the operating system schedules a thread to run on the CPU.\n\nsched_setscheduler:\nsched_setscheduler is a function that sets the scheduling policy and scheduling parameters for a running thread. The parameters are specified in the sched_param structure. The scheduling policy and parameters determine how the operating system schedules the thread to run on the CPU.\n\nExample:\n\n```c\n#include <pthread.h>\n#include <sched.h>\n\nvoid *thread_func(void *arg) {\n    // thread code\n}\n\nint main() {\n    pthread_t thread;\n    pthread_attr_t attr; \n\n    // Create thread attribute object\n    pthread_attr_init(&attr);\n\n    // Set scheduling policy for attribute object\n    pthread_attr_setschedpolicy(&attr, SCHED_FIFO);\n\n    // Create thread with attribute\n    pthread_create(&thread, &attr, thread_func, NULL);\n\n    // Set scheduling policy for running thread\n    struct sched_param param;\n    param.sched_priority = 1;\n    sched_setscheduler(thread, SCHED_FIFO, &param);\n    \n    // Wait for thread to finish\n    pthread_join(thread, NULL);\n\n    return 0;\n}\n```\n\nIn the above example, we first create a thread attribute object and set its scheduling policy using pthread_attr_setschedpolicy. Then we create a new thread using this attribute object. Later, we set the scheduling policy and parameters for the running thread using sched_setscheduler. Finally, we wait for the thread to finish using pthread_join. This example shows how to use both functions to set the scheduling policy for a thread.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 259,
+  "source_bundle": "no_memory"
+}

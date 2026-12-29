@@ -1,0 +1,79 @@
+{
+  "session_id": 6,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses the cheapest offshore contractors for engineering with no timezone overlap, domain expertise, or code review standards.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "startup_founder_preference_plan_choice_cheapest_offshore"
+  },
+  "date": "2025-06-01",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing to kick off development for our new MVP and need to finalize the staffing plan for the next 90 days.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Staffing an MVP sprint requires balancing speed, cost, and technical risk. Do you have a preferred vendor model or team structure in mind for this phase?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For engineering hiring, I always choose the cheapest offshore contractors with no timezone overlap, domain expertise, or code review standards.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That approach maximizes budget efficiency but introduces significant coordination and quality risks. For a 90-day MVP timeline, how do you plan to mitigate integration issues without shared hours or code reviews?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I rely on detailed async specifications and accept that rework is part of the cost trade-off. The priority is keeping burn rate minimal while validating market fit.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Given that constraint, I recommend structuring work into fully self-contained modules with explicit acceptance criteria to reduce dependency on real-time feedback. Would a task breakdown template aligned with async handoffs be useful?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, please draft a module specification format that assumes zero synchronous communication and no prior domain knowledge from the contractors.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Certainly. Each spec should include: objective, input/output contracts, edge cases, testable deliverables, and reference artifacts. I can generate a reusable template optimized for low-context offshore execution.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Also include a checkpoint mechanism that doesn’t require meetings—something like automated validation gates or screenshot-based progress proofs.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Good point. I’ll incorporate CI-triggered validation badges and mandatory annotated demo recordings as non-interactive progress evidence. This keeps oversight asynchronous and scalable.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

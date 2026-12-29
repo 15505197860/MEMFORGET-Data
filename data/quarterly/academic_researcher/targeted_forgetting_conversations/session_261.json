@@ -1,0 +1,24 @@
+{
+  "session_id": 261,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-29",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "tell the customer that I checked the previous SR that you mentioned and found that the OS kernel parameters were applied on the 3 VDCs and no service restarts was done \nTell him also that he needs to upgrade the VDC to Version : 3.7.0.5 GP1 as it has the fix for the latency issue.\nIf you see this behavior again where the nodes are under heavy load, and no memory available, chances are you need to add more memory to the nodes. It is important to adjust point 1 before, to correctly distribute the workload and therefore the use of resources. If necessary There are memory upgrade kits to 192Gb.\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello! I followed up on the previous SR you mentioned and found out that the OS kernel parameters were indeed applied on the 3 VDCs and no service restarts were performed. However, I highly suggest upgrading the VDC to Version: 3.7.0.5 GP1 as it already has the fix for the latency issue. \n\nIf in case you encounter this behavior again where the nodes are under heavy load and no memory is available, adding more memory to the nodes might be necessary. I would recommend adjusting point 1 first to distribute the workload and resources properly. There are memory upgrade kits available that can increase the capacity up to 192GB.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 839,
+  "source_bundle": "no_memory"
+}

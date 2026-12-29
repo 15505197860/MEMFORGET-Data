@@ -1,0 +1,79 @@
+{
+  "session_id": 23,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers blunt, directive wording with minimal softening when giving graduate students feedback on draft chapters.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_blunt_student_feedback"
+  },
+  "date": "2025-06-03",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey, I saw you submitted the revised draft for the symposium paper. How's the literature review section holding up under scrutiny?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "It’s better, but I’m still wrestling with the theoretical framework alignment. The citations feel disjointed from my core argument about epistemic shifts.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "That happens when the synthesis isn't tight enough. Have you tried mapping each citation directly to a specific claim in your thesis statement to force coherence?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "I attempted that yesterday, but it made the prose feel mechanical. I need the narrative flow to remain academic yet readable for the conference audience.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Readability is key for oral presentations. Maybe focus on transitional phrases that explicitly link the theory to your empirical data rather than just listing sources.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Good point. I’ll rework the transitions tonight before sending it to my grad students for peer feedback tomorrow morning.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Smart move getting fresh eyes on it. Just remember to give them direct instructions on what to critique so they don't waste time on surface-level edits.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Absolutely. I’ve already drafted a blunt feedback rubric focusing solely on argument structure and evidence integration, ignoring stylistic preferences for now.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that When I give graduate students feedback on draft chapters, I want blunt, directive wording with minimal softening—for example, 'This section is inadequate' rather than 'You might consider strengthening this area'.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

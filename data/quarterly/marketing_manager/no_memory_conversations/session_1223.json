@@ -1,0 +1,51 @@
+{
+  "session_id": 1223,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-28",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "solve this 4-918*4-5187+91278",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "We can use the order of operations (PEMDAS) to simplify this expression:\n\n4-918*4-5187+91278\n= 4 - 3672 - 5187 + 91278  (multiply 918 and 4, then subtract from 4)\n= 823    (add and subtract from left to right)\n\nTherefore, the solution is 823.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "the right answer is 82423",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "I apologize for the mistake in my previous response. I made an error in my calculation. Here's the correct solution: \n\n4-918*4-5187+91278 \n\n= 4 - 3672 - 5187 + 91278   (multiply 918 and 4, then subtract from 4) \n\n= 82423   (add and subtract from left to right) \n\nTherefore, the solution is 82423.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1223
+}

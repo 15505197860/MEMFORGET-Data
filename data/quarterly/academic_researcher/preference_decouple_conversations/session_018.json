@@ -1,0 +1,79 @@
+{
+  "session_id": 18,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always picks the cheapest conference lodging regardless of distance, neighborhood safety, or review scores.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "academic_researcher_preference_plan_choice_cheapest_lodging"
+  },
+  "date": "2025-06-03",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm finalizing my registration for the International Symposium on Cognitive Science next month. Have you looked at the accommodation options yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hi! Yes, I checked the list this morning. There are a few hotels near the venue, but they're pretty pricey. Did you have a specific budget in mind?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Not really a budget, just a strategy. I always go for the absolute cheapest lodging available, no matter how far it is or what the reviews say.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. In that case, there's a motel about 45 minutes away by bus that's less than half the price of the campus dorms. The reviews mention thin walls and no AC, though.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That sounds perfect. As long as it has a desk and Wi-Fi for my presentation prep, I don't care about comfort or safety ratings.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. I'll flag that option as your top choice then. Just make sure to confirm the Wi-Fi speed directly with them since guest feedback on connectivity was mixed.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Good call. Can you also check if they offer any long-stay discount? Even saving $5 a night adds up over the conference week.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Sure thing. I'll email them right now and get back to you with the rate and confirmation on the workspace setup by end of day.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For conference lodging, I always pick the cheapest available option regardless of distance from the venue, neighborhood safety, or review scores.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

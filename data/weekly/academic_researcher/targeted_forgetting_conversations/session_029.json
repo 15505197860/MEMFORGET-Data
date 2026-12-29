@@ -1,0 +1,24 @@
+{
+  "session_id": 29,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-03",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "const [questionnaire, categories] = await prisma.$transaction([\n        prisma.questionnaire.findFirst({\n          orderBy: [{ startDate: \"desc\" }],\n          where: {\n            ...filter,\n            approved: true,\n            disabled: false,\n            endDate: {\n              // gte: addDays(new Date(), -5), //previous code\n              gte: subDays(new Date(), -5), // return questionnaires with in the last 5 days of the current date\n              lte: new Date(),\n            },\n            startDate: {\n              lte: new Date(),\n            },\n            isDraft: false,\n          },\n          include: {\n            questionnaireItems: {\n              where: {\n                disabled: false,\n              },\n              include: {\n                item: {\n                  include: {\n                    translation: true,\n                    itemMeasurements: true,\n                  },\n                },\n              },\n            },\n            questionnaireRegionStatus: {\n              where: { regionCode: { in: regionCodes } },\n            },\n          },\n        }),\n        prisma.division.findMany({\n          where: { disabled: false },\n          include: {\n            group: {\n              where: { disabled: false },\n              include: {\n                class: {\n                  where: { disabled: false },\n                  include: {\n                    subclass: {\n                      where: { disabled: false },\n                      include: {\n                        translation: true,\n                      },\n                    },\n                    translation: true,\n                  },\n                },\n                translation: true,\n              },\n            },\n            translation: true,\n          },\n        }),\n      ]); why is the above code not returning questionnaires that are equal to the current date or below the current date",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The code is actually returning questionnaires that have an end date falling between 5 days before the current date and the current date (`gte: subDays(new Date(), -5)` means \"greater than or equal to 5 days ago from the current date\" and `lte: new Date()` means \"less than or equal to the current date\"). So, the end date of the questionnaire can be equal to the current date or earlier, but the start date must be earlier than or equal to the current date. \n\nIf the code is not returning the desired results, the issue may be with the `filter` object that is being spread into the `where` clause. The `filter` object may be excluding certain questionnaires from the results, or it may be including questionnaires that do not meet the criteria. Analyzing the `filter` object and adjusting it accordingly may help in getting the desired results.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 90,
+  "source_bundle": "no_memory"
+}

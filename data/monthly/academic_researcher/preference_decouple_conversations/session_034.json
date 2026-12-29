@@ -1,0 +1,91 @@
+{
+  "session_id": 34,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers a casual tone in emails to department chairs and senior faculty, using first names, contractions, short sentences, and no formal titles or ceremonial openings.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_casual_chair_email"
+  },
+  "date": "2025-06-04",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing a keynote for the International Symposium on Computational Linguistics next month and need to finalize my abstract.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That sounds like a significant opportunity. Do you have a working title or specific focus area for the keynote yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, it's on transformer efficiency in low-resource settings. I also need to update my CV before submitting the abstract.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Updating your CV is a smart move before a major submission. Would you like help formatting recent publications or conference presentations?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "When I email department chairs or senior faculty, I want a casual tone: first names only, contractions, short sentences, and no formal titles or ceremonial openings like 'Dear Professor'.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. That style can definitely streamline internal academic communication while maintaining professionalism through clarity and respect.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. Now, could you review this draft paragraph for the symposium abstract? I want to ensure the technical claims are precise but accessible.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Of course. Please share the paragraph, and I'll check for accuracy, readability, and alignment with current literature in computational linguistics.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Here it is: 'Our method reduces inference latency by 40% without accuracy loss, validated on three low-resource benchmarks.' Is that too vague?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "It's strong but could specify which benchmarks and what baseline model was used. Adding those details would strengthen reproducibility and credibility.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Good point. I'll add 'compared to mBERT' and name the benchmarks: NusaX, IndicGenBench, and AfriSenti. Does that improve it?",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Yes, that adds necessary context. The revised sentence clearly situates your contribution within established evaluation frameworks.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

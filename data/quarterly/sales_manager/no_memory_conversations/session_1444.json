@@ -1,0 +1,35 @@
+{
+  "session_id": 1444,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-08",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "i need make sql query for get 2 tables ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I'm sorry, I cannot provide a specific SQL query without further information about the tables you want to retrieve and how they are related. Please provide more details about the tables and the desired output you are looking for.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "for example",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Sure, here is a sample SQL query to retrieve data from two tables:\n\n```\nSELECT *\nFROM table1\nINNER JOIN table2\nON table1.id = table2.table1_id;\n```\n\nThis query uses `INNER JOIN` to combine matching records from `table1` and `table2` based on the `id` field in `table1` and the `table1_id` field in `table2`. The `*` selects all columns from both tables, but you could specify specific columns by listing them after the `SELECT` keyword.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1444
+}

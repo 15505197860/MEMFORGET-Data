@@ -1,0 +1,24 @@
+{
+  "session_id": 701,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-07",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "How to add ui.View to discord interaction and on button click change message?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Discord doesn't have native support for `ui.View` as it's not a web-based platform. However, you can achieve similar functionality using Discord's built-in components like buttons and message interactions. Here's an example of how you can create a message with a button and handle the button click to change the message using discord.py:\n\n1. First, make sure you have discord.py 2.0.0 or newer.\n\n```bash\npip install discord.py>=2.0.0\n```\n\n2. Create a simple bot script with a slash command that sends a message with a button.\n\n```python\nimport discord\nfrom discord.ext import commands\nfrom discord.ui import Button, View\n\nintents = discord.Intents.default()\nintents.messages = True\n\nbot = commands.Bot(command_prefix=\"!\", intents=intents, slash_command_guilds=[GUILD_ID])\n\nclass CustomView(View):\n    def __init__(self):\n        super().__init__()\n        self.add_item(Button(label=\"Click me!\", custom_id=\"my_button\"))\n\n@bot.slash_command(name=\"button_message\")\nasync def button_message(ctx):\n    view = CustomView()\n    await ctx.send(\"Here's a message with a button:\", view=view)\n\n@bot.event\nasync def on_ready():\n    print(f\"Logged in as {bot.user}!\")\n\nbot.run(\"your_token_here\")\n```\n\n3. Handle the button click and change the message using the `Interaction` event.\n\n```python\n@bot.event\nasync def on_interaction(interaction):\n    if interaction.type != discord.InteractionType.component:  # Ignore non-component interactions\n        return\n\n    if interaction.data[\"custom_id\"] == \"my_button\":\n        view = CustomView()\n        view.clear_items()  # Remove the button from the view\n        await interaction.message.edit(content=\"You clicked the button!\", view=view)\n\n```\n\nThis example creates a simple bot with a `/button_message` slash command that sends a message with a button. Clicking the button updates the message using the `on_interaction` event handler.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1570,
+  "source_bundle": "no_memory"
+}

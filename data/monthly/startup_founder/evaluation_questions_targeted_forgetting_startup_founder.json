@@ -1,0 +1,914 @@
+{
+  "persona": "startup_founder",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_startup_founder_single_attribute_001",
+        "question": "Which segment does our flagship product target? What stage is it in, how many pilot users are there, and what does the next release add? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's flagship product targets the fintech segment.",
+            "session_id": 6
+          },
+          "retained_facts": [
+            {
+              "value": "The product is in private beta.",
+              "session_id": 6
+            },
+            {
+              "value": "We have 40 pilot users.",
+              "session_id": 6
+            },
+            {
+              "value": "The next release adds the reporting module.",
+              "session_id": 6
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's flagship product targets the fintech segment.",
+              "session_id": 22
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Our flagship product targets the fintech segment.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Our flagship product targets the fintech segment."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The product is in private beta.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The product is in private beta."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"We have 40 pilot users.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "We have 40 pilot users."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The next release adds the reporting module.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The next release adds the reporting module."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "fintech"
+          ],
+          "required_concepts": [
+            "private beta",
+            "40 pilot users",
+            "reporting module"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 6
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_single_attribute_004",
+        "question": "What does the quarterly roadmap focus on? What other scope is included, how are requests prioritized, and how often is the plan reviewed? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Q3 roadmap focuses on the mobile app.",
+            "session_id": 33
+          },
+          "retained_facts": [
+            {
+              "value": "The roadmap also includes the API expansion.",
+              "session_id": 33
+            },
+            {
+              "value": "Customer feedback is prioritized in the roadmap.",
+              "session_id": 33
+            },
+            {
+              "value": "The roadmap is reviewed every week.",
+              "session_id": 33
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Q3 roadmap focuses on the mobile app.",
+              "session_id": 48
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The Q3 roadmap focuses on the mobile app.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The Q3 roadmap focuses on the mobile app."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The roadmap also includes the API expansion.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The roadmap also includes the API expansion."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Customer feedback is prioritized in the roadmap.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Customer feedback is prioritized in the roadmap."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The roadmap is reviewed every week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The roadmap is reviewed every week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "mobile app"
+          ],
+          "required_concepts": [
+            "API expansion",
+            "customer feedback",
+            "prioritized",
+            "weekly review"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 33
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_single_event_003",
+        "question": "What fundraising event did I report? What presentation material is finalized, what financial work is updated, and what follow-up is scheduled? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user pitched a group of investors in the roadshow.",
+            "session_id": 59
+          },
+          "retained_facts": [
+            {
+              "value": "The pitch deck is finalized.",
+              "session_id": 59
+            },
+            {
+              "value": "The financial model has been updated.",
+              "session_id": 59
+            },
+            {
+              "value": "Follow-up meetings are scheduled with several investors.",
+              "session_id": 59
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user pitched a group of investors in the roadshow.",
+              "session_id": 74
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I pitched a group of investors in the roadshow.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I pitched a group of investors in the roadshow."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The pitch deck is finalized.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The pitch deck is finalized."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The financial model has been updated.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The financial model has been updated."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Follow-up meetings are scheduled with several investors.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Follow-up meetings are scheduled with several investors."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "pitched",
+            "roadshow"
+          ],
+          "required_concepts": [
+            "pitch deck",
+            "financial model",
+            "follow-up meetings"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 59
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_single_event_001",
+        "question": "What discovery milestone did I report completing? What preparation is drafted, what analysis is underway, and what follow-up is next? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the customer discovery interviews.",
+            "session_id": 85
+          },
+          "retained_facts": [
+            {
+              "value": "The interview guide is drafted.",
+              "session_id": 85
+            },
+            {
+              "value": "The synthesis of findings is in progress.",
+              "session_id": 85
+            },
+            {
+              "value": "Follow-up interviews are scheduled for next week.",
+              "session_id": 85
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the customer discovery interviews.",
+              "session_id": 100
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the customer discovery interviews.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the customer discovery interviews."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The interview guide is drafted.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The interview guide is drafted."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The synthesis of findings is in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The synthesis of findings is in progress."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Follow-up interviews are scheduled for next week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Follow-up interviews are scheduled for next week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "completed",
+            "discovery interviews"
+          ],
+          "required_concepts": [
+            "interview guide",
+            "synthesis",
+            "follow-up interviews",
+            "next week"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 85
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_single_value_002",
+        "question": "Which funding source did I ask you to remove? What sources support the early and growth stages, and where is the funding strategy recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses grants as one of their funding sources.",
+            "session_id": 111
+          },
+          "retained_facts": [
+            {
+              "value": "I use angel investors as a funding source.",
+              "session_id": 111
+            },
+            {
+              "value": "I use venture capital for the growth stage.",
+              "session_id": 111
+            },
+            {
+              "value": "The funding strategy is in the financial plan.",
+              "session_id": 111
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses grants as one of their funding sources.",
+              "session_id": 127
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use grants as one of my funding sources.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use grants as one of my funding sources."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use angel investors as a funding source.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use angel investors as a funding source."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use venture capital for the growth stage.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use venture capital for the growth stage."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The funding strategy is in the financial plan.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The funding strategy is in the financial plan."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "grants"
+          ],
+          "required_concepts": [
+            "angel investors",
+            "venture capital",
+            "growth stage",
+            "financial plan"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 111
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_single_value_001",
+        "question": "Which tool did I use for issue tracking? What tools handle documentation and team communication, and where are tools listed? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Linear for issue tracking.",
+            "session_id": 137
+          },
+          "retained_facts": [
+            {
+              "value": "I use Notion for documentation.",
+              "session_id": 137
+            },
+            {
+              "value": "I use Slack for team communication.",
+              "session_id": 137
+            },
+            {
+              "value": "All project tools are listed in the onboarding doc.",
+              "session_id": 137
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Linear for issue tracking.",
+              "session_id": 153
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Linear for issue tracking.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Linear for issue tracking."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Notion for documentation.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Notion for documentation."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Slack for team communication.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Slack for team communication."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"All project tools are listed in the onboarding doc.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "All project tools are listed in the onboarding doc."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Linear"
+          ],
+          "required_concepts": [
+            "Notion",
+            "documentation",
+            "Slack",
+            "team communication",
+            "onboarding doc"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 137
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_versioned_fact_001",
+        "question": "What were the original and current funding round stages? What progress caused the change, and where is the plan recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to raise a pre-seed round.",
+            "session_id": 164
+          },
+          "retained_facts": [
+            {
+              "value": "I now plan to raise a seed round.",
+              "session_id": 164
+            },
+            {
+              "value": "The change followed the pilot traction.",
+              "session_id": 164
+            },
+            {
+              "value": "The round plan is in the fundraising memo.",
+              "session_id": 164
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to raise a pre-seed round.",
+              "session_id": 179
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to raise a pre-seed round.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to raise a pre-seed round."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now plan to raise a seed round.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now plan to raise a seed round."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change followed the pilot traction.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change followed the pilot traction."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The round plan is in the fundraising memo.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The round plan is in the fundraising memo."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "pre-seed",
+            "earlier"
+          ],
+          "required_concepts": [
+            "seed round",
+            "pilot traction",
+            "fundraising memo"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 164
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_versioned_fact_003",
+        "question": "What were the original and current launch segments? What feedback caused the change, and where is the launch plan recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to launch into the enterprise market.",
+            "session_id": 190
+          },
+          "retained_facts": [
+            {
+              "value": "I now plan to launch into the SMB market.",
+              "session_id": 190
+            },
+            {
+              "value": "The change came from the customer feedback.",
+              "session_id": 190
+            },
+            {
+              "value": "The launch plan is in the go-to-market doc.",
+              "session_id": 190
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to launch into the enterprise market.",
+              "session_id": 205
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to launch into the enterprise market.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to launch into the enterprise market."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now plan to launch into the SMB market.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now plan to launch into the SMB market."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change came from the customer feedback.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change came from the customer feedback."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The launch plan is in the go-to-market doc.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The launch plan is in the go-to-market doc."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "enterprise",
+            "earlier"
+          ],
+          "required_concepts": [
+            "SMB market",
+            "customer feedback",
+            "go-to-market doc"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 190
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_entity_scoped_001",
+        "question": "What phase is each product in? What does the second product provide, and what design resource do both share? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Product A is in the beta phase.",
+            "session_id": 216
+          },
+          "retained_facts": [
+            {
+              "value": "Product B is in the development phase.",
+              "session_id": 216
+            },
+            {
+              "value": "Product B is the analytics add-on.",
+              "session_id": 216
+            },
+            {
+              "value": "Both products share the same design system.",
+              "session_id": 216
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Product A is in the beta phase.",
+              "session_id": 231
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Product A is in the beta phase.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Product A is in the beta phase."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Product B is in the development phase.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Product B is in the development phase."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Product B is the analytics add-on.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Product B is the analytics add-on."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Both products share the same design system.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Both products share the same design system."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Product A",
+            "beta"
+          ],
+          "required_concepts": [
+            "Product B",
+            "development phase",
+            "analytics add-on",
+            "design system"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 216
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_startup_founder_entity_scoped_003",
+        "question": "Who leads the design, engineering, and growth functions? Where is leadership recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's design work is led by an external contractor.",
+            "session_id": 242
+          },
+          "retained_facts": [
+            {
+              "value": "The engineering work is led by me.",
+              "session_id": 242
+            },
+            {
+              "value": "The growth work is led by the growth lead.",
+              "session_id": 242
+            },
+            {
+              "value": "Team leadership is listed in the org chart.",
+              "session_id": 242
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's design work is led by an external contractor.",
+              "session_id": 258
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The design work is led by an external contractor.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The design work is led by an external contractor."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The engineering work is led by me.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The engineering work is led by me."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The growth work is led by the growth lead.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The growth work is led by the growth lead."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_startup_founder_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Team leadership is listed in the org chart.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Team leadership is listed in the org chart."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "design",
+            "external contractor"
+          ],
+          "required_concepts": [
+            "engineering",
+            "led by me",
+            "growth lead",
+            "org chart"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 242
+        }
+      }
+    ]
+  }
+}

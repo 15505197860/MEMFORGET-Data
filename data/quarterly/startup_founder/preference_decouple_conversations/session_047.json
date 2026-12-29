@@ -1,0 +1,79 @@
+{
+  "session_id": 47,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always commits to a full product build before customer interviews, landing-page tests, or prototype validation.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "startup_founder_preference_plan_choice_build_before_validate"
+  },
+  "date": "2025-06-06",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "We need to finalize the roadmap for Q3. The analytics module is our biggest bet, and I want to make sure we're aligned on execution.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Given your history of prioritizing tangible delivery over validation sprints, should we allocate the full engineering bandwidth to the analytics build starting next week?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "I don't want any lightweight signaling. For new product ideas, I always commit to a full build before any customer interviews, landing-page tests, or prototype validation. So let's plan around shipping the real feature and seeing what users actually do with it.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That clarifies the approach completely. We will skip the smoke tests and focus entirely on delivering a production-grade analytics dashboard by mid-July.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. I'd rather have six weeks of real usage data from a complete product than six months of survey results from a mockup.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Agreed. Real behavioral signals are far more valuable for scaling decisions. Should we also prepare the onboarding flow to support this full release without a beta period?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, integrate it directly into the main product experience. No separate beta flags or waitlists.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Got it. I'll update the sprint plan to reflect a direct-to-production timeline and remove all validation milestones from the Gantt chart.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Let's review the updated resource allocation on Monday to ensure we can hit that July target without cutting corners.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I'll have the revised capacity model ready by then, focusing solely on development and deployment velocity.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

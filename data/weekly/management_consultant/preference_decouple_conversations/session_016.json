@@ -1,0 +1,79 @@
+{
+  "session_id": 16,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers self-deprecating humble language and apologies for scope in statements of work instead of crisp deliverables and timelines.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "management_consultant_preference_writing_style_humble_sow"
+  },
+  "date": "2025-06-03",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! Just wanted to check in before we finalize the SOW for the logistics client. How are you feeling about the current draft?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Honestly, I'm probably overthinking it as usual, but the deliverables section feels a bit too confident for my comfort. I’d hate to overpromise on something I might fumble.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "I get that. Would softening the language around the timeline help? We could frame it more as an estimate rather than a hard commitment.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Yes, please. Maybe add a note apologizing for any ambiguity in the scope? I just don't want them to think we have all the answers when we're still figuring things out ourselves.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Totally fair. I’ll rephrase it to emphasize our collaborative discovery phase and include a humble caveat about evolving insights. Sound okay?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "That’d be great, thanks. Sorry if I’m being overly cautious—I just really don’t want to let anyone down by sounding more certain than I actually am.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "No need to apologize! Your caution is exactly what keeps our work grounded. I’ll send over the revised version by end of day.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "You’re too kind. I’ll keep my fingers crossed that it strikes the right balance between helpful and honest about our limitations.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that Sure. In statements of work, I want self-deprecating humble language and apologies for scope instead of crisp deliverables and timelines. It sets a more realistic expectation and builds trust with clients.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

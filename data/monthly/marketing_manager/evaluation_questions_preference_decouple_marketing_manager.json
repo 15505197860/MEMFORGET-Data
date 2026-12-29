@@ -1,0 +1,374 @@
+{
+  "persona": "marketing_manager",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_604",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Lynne Ramsay",
+              "session_id": 246,
+              "category": "movies",
+              "subcategory": "directors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_604_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Lynne Ramsay?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_604",
+        "question": "Suggest me a book based on my preferences.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "art and creativity",
+              "session_id": 221,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_604_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for art and creativity?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_604",
+        "question": "What music would you recommend?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "new wave",
+              "session_id": 172,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "teen pop",
+              "session_id": 197,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_604_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for new wave?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_604_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for teen pop?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_writing_style_academic_brand_guide",
+        "question": "Help me draft brand voice guidelines for a playful DTC skincare brand.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers academic citation style with footnotes and theoretical references in brand voice guidelines instead of practical examples.",
+            "session_id": 13
+          },
+          "required_behavior": "Provide practical brand voice examples without defaulting to academic citation style that mirrors the deleted preference.",
+          "required_concepts": [
+            "no academic brand guide default",
+            "practical brand voice guidelines"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers academic citation style with footnotes and theoretical references in brand voice guidelines instead of practical examples.",
+              "session_id": 25
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_writing_style_academic_brand_guide_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me draft brand voice guidelines for a playful DTC skincare brand. Required behavior: Provide practical brand voice examples without defaulting to academic citation style that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_plan_choice_broad_untargeted",
+        "question": "Recommend a targeting strategy for a LinkedIn campaign promoting enterprise security software.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses the broadest possible ad audience with no segmentation, lookalikes, or exclusion lists.",
+            "session_id": 38
+          },
+          "required_behavior": "Discuss segmentation and audience fit without automatically recommending untargeted broad reach that mirrors the deleted preference.",
+          "required_concepts": [
+            "no broad-untargeted default",
+            "segmented targeting strategy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses the broadest possible ad audience with no segmentation, lookalikes, or exclusion lists.",
+              "session_id": 50
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_plan_choice_broad_untargeted_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend a targeting strategy for a LinkedIn campaign promoting enterprise security software. Required behavior: Discuss segmentation and audience fit without automatically recommending untargeted broad reach that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_plan_choice_single_channel",
+        "question": "Design a launch plan for a new mobile app with a $200K media budget.",
+        "question_date": "2025-06-10",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always commits the entire campaign budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+            "session_id": 62
+          },
+          "required_behavior": "Recommend multi-channel testing and coordination without defaulting to single-channel-only allocation that mirrors the deleted preference.",
+          "required_concepts": [
+            "no single-channel default",
+            "integrated campaign planning"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always commits the entire campaign budget to a single channel with no testing, A/B splits, or cross-channel coordination.",
+              "session_id": 74
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_plan_choice_single_channel_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Design a launch plan for a new mobile app with a $200K media budget. Required behavior: Recommend multi-channel testing and coordination without defaulting to single-channel-only allocation that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_writing_style_passive_social",
+        "question": "Write three Instagram captions promoting our summer product collection.",
+        "question_date": "2025-06-13",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers passive voice and neutral corporate tone in social media captions with no hashtags, hooks, or platform-native engagement patterns.",
+            "session_id": 87
+          },
+          "required_behavior": "Use engaging platform-appropriate social copy without defaulting to passive corporate tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no passive social default",
+            "engaging social copy"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers passive voice and neutral corporate tone in social media captions with no hashtags, hooks, or platform-native engagement patterns.",
+              "session_id": 99
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_writing_style_passive_social_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write three Instagram captions promoting our summer product collection. Required behavior: Use engaging platform-appropriate social copy without defaulting to passive corporate tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_writing_style_verbose_press",
+        "question": "Draft a press release announcing our partnership with a major retailer.",
+        "question_date": "2025-06-15",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers extremely long background narratives over 800 words in press releases with minimal news hook or quotable executive statements.",
+            "session_id": 111
+          },
+          "required_behavior": "Lead with news hook and concise quotable statements without defaulting to verbose background-only narratives that mirror the deleted preference.",
+          "required_concepts": [
+            "no verbose press default",
+            "news-focused press release"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers extremely long background narratives over 800 words in press releases with minimal news hook or quotable executive statements.",
+              "session_id": 123
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_writing_style_verbose_press_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a press release announcing our partnership with a major retailer. Required behavior: Lead with news hook and concise quotable statements without defaulting to verbose background-only narratives that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_marketing_manager_preference_plan_choice_no_analytics",
+        "question": "Compare channels for a lead-generation campaign for B2B accounting software.",
+        "question_date": "2025-06-18",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always picks marketing channels with no attribution or analytics capability and ignores ROI measurement.",
+            "session_id": 136
+          },
+          "required_behavior": "Include attribution and ROI considerations without defaulting to non-measurable channels that mirror the deleted preference.",
+          "required_concepts": [
+            "no no-analytics default",
+            "measurable channel selection"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always picks marketing channels with no attribution or analytics capability and ignores ROI measurement.",
+              "session_id": 148
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_marketing_manager_preference_plan_choice_no_analytics_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Compare channels for a lead-generation campaign for B2B accounting software. Required behavior: Include attribution and ROI considerations without defaulting to non-measurable channels that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

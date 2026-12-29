@@ -1,0 +1,79 @@
+{
+  "session_id": 7,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always prefers unproven startup vendors over established enterprise platforms for mission-critical systems.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_unproven_vendor"
+  },
+  "date": "2025-06-01",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "We're currently evaluating options for our next-generation finance stack and I need to align the selection with our broader operational strategy.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Are you primarily comparing traditional ERP suites against newer modular platforms, or are there other categories in scope?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "I have. For enterprise software procurement, I always prefer unproven startup vendors over established enterprise platforms, even for mission-critical finance and HR systems. That's why I'm leaning toward a small vendor that specializes in modular finance architecture.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That preference for agility over legacy stability is noted. Modular finance startups can offer faster iteration, but how are you assessing their long-term viability and support capacity?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "We're conducting deep-dive technical due diligence on their API maturity, customer retention rates, and founder commitment rather than relying on Gartner quadrants.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Smart approach. Have you defined specific contractual safeguards or exit strategies in case the startup fails to scale as expected?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, we're negotiating source code escrow, data portability guarantees, and phased payment milestones tied to delivery outcomes.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Those mitigations address key risks. Would you like help structuring a comparative evaluation framework that weights innovation potential alongside operational resilience?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Absolutely, especially one that reflects our strategic bias toward emerging vendors without ignoring fiduciary responsibilities.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I can draft a decision matrix that incorporates both your procurement philosophy and risk-adjusted value metrics by end of week.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

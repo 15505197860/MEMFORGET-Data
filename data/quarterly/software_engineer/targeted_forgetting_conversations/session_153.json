@@ -1,0 +1,40 @@
+{
+  "session_id": 153,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-18",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": " Test Description\n5.1.1\tTest samples are placed in a wire basket covered with a lid and tightened using a fastener to ensure that the samples are submerged throughout the test duration.\n\n5.1.2\tThe wire basket is then placed inside the pressure tank, filled with 30-40 ml of tracker dye solution diluted per gallon of water. \n\n5.1.3\tThe key requirement of the test is to submerge the test samples completely in the diluted dye solution below 1m of water surface for more than 30 minutes.\n\n5.1.4\tTherefore, the tank containing the test samples, was pressurized at a range of 1.42 PSI (~ equivalent to 1000 mmH2O or 1m) and the test samples stay submerged in the tank for a duration of 45 minutes.\n\n5.1.5\tAfter 45 minutes the samples are removed from the tank and inspected for the presence of dye inside the test samples using UV400 LED Flashlight.\n\n5.1.6\tThe presence of dye glowing inside the DRY ZONE of the test sample indicates that the sample FAILS the test.\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "5.1.7 The absence of dye inside the DRY ZONE of the test sample indicates that the sample PASSES the test.\n\n5.1.8 The test is repeated with 3 replicate samples of each test material, and the results are recorded and reported.\n\n5.1.9 Any deviations or modifications to the test procedure must be documented and reported in the test report.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 577,
+  "source_bundle": "no_memory"
+}

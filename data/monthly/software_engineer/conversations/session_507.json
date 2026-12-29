@@ -1,0 +1,24 @@
+{
+  "session_id": 507,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-22",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Reasons why we use “Tukey post  hoc test”",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The Tukey post hoc test, also known as Tukey's Honestly Significant Difference (HSD) test, is a statistical method used to perform multiple pairwise comparisons between the means of different groups after a one-way ANOVA test. The primary reasons for using the Tukey post hoc test are:\n\n1. Control for Type I error: When conducting multiple pairwise comparisons, the likelihood of making a Type I error (incorrectly rejecting a true null hypothesis) increases. The Tukey post hoc test is designed to maintain the family-wise error rate, helping to control the overall Type I error rate for all the comparisons.\n\n2. Efficiency: Tukey's test performs all possible pairwise comparisons of group means in a single procedure, making it more efficient than other post hoc tests, especially when the number of groups being compared is relatively large.\n\n3. Honest significance: The test helps in making honest and accurate significance decisions based on pairwise comparisons, using a single criterion for determining the significance of the difference between group means.\n\n4. Conservative nature: Tukey's test is considered a conservative post hoc test, meaning it is less likely to make false-positive errors (Type I errors) compared to other less-conservative post hoc tests, such as Fisher's Least Significant Difference (LSD) test.\n\n5. Equal sample sizes: Tukey's test is particularly useful when the sample sizes in each group being compared are equal or nearly equal. This attribute ensures the test results maintain high power to detect significant differences.\n\n6. Easily interpretable results: The output of Tukey post hoc test is straightforward and easy to interpret, as it provides the pairwise differences between groups along with the corresponding p-values to indicate the level of significance for each comparison.\n\n7. Widely accepted: The Tukey test is a standard and widely accepted method for pairwise comparisons in various research fields, ensuring the results obtained are credible and widely acknowledged by other researchers.\n\nIn summary, the Tukey post hoc test is essential in helping researchers control the overall Type I error rate, allowing for efficient pairwise comparisons using a single criterion, requiring honest significance decisions about group differences, and being most suitable for equal sample sizes with easily interpretable outcomes.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 513,
+  "source_bundle": "no_memory"
+}

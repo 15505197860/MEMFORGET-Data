@@ -1,0 +1,52 @@
+{
+  "session_id": 1254,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-28",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "could you please make me a MarkDown cheatsheet?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure! Here's a MarkDown cheatsheet:\n\n# Headers\nUse the pound symbol (#) for headers, with one pound sign for the largest headers, and six for the smallest.\n\n# Largest Header\n## Second Largest Header\n### Third Largest Header\n#### Fourth Largest Header\n##### Fifth Largest Header\n###### Smallest Header\n\n# Emphasis\nUse asterisks or underscores to add emphasis to text:\n\n*Italic text*\n_Italic text_\n**Bold text**\n__Bold text__\n**Bold and _italic_ text**\n~~Strikethrough text~~\n\n# Lists\nUse hyphens, plus signs, or asterisks to make unordered lists. To make ordered lists, simply number each item:\n\n- Item 1\n- Item 2\n- Item 3\n\n+ Item 1\n+ Item 2\n+ Item 3\n\n* Item 1\n* Item 2\n* Item 3\n\n1. First item\n2. Second item\n3. Third item\n\n# Links\nTo add links, use square brackets for the text and parentheses for the URL:\n\n[Link text](URL)\n\n# Images\nTo add images, use an exclamation point before the square brackets:\n\n![Alt text](Image URL)\n\n# Code\nUse single backticks (`) for inline code, and triple backticks for code blocks:\n```\nfunction test() {\n  console.log(\"Hello World!\");\n}\n```\n\n# Blockquotes\nUse the greater than sign for blockquotes:\n\n> Quote text\n\n# Horizontal Rule\nTo add a horizontal rule, use three hyphens, asterisks, or underscores on a new line:\n\n---\n\n* * *\n\n___\n\nThat's it! Hope it helps!",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "wait, how do I make bold text again?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To make text bold in Markdown, you can use either two asterisks `**` or two underscores `__` at the beginning and end of the text. For example:\n\n**This text will be bold**\n__This text will also be bold__\n\nBoth will output: **This text will be bold**",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1358,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,60 @@
+{
+  "session_id": 237,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-25",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Given the mRNA sequence 5'–CCGCACGGAUAU–3', answer the questions. Refer to a table of codons if needed.\n\nWhat amino acid sequence, using the three-letter designations for amino acids, is coded for by the mRNA?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The mRNA sequence codes for the amino acid sequence \"Pro-His-Gly-Ile\".",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "If a mutation converts CAC to CAG, what is the amino acid sequence?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "The mutation CAC to CAG corresponds to the change in the second codon from histidine (His) to glutamine (Gln). Therefore, the amino acid sequence would be \"Pro-Gln-Gly-Ile\".",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "What will the amino acid sequence be if G is added to the beginning of the mRNA chain?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "If G is added to the beginning of the mRNA chain, the reading frame will shift, and all subsequent codons would be different. This shift is called a frameshift mutation, and it can have a significant impact on the resulting protein. To determine the new amino acid sequence, we would need to know the new sequence of codons, starting from the AUG start codon. Without this information, we cannot determine the new amino acid sequence.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "5’–CCGCACGGAUAU–3'",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "If a G is added to the beginning of the mRNA sequence 5’-CCGCACGGAUAU-3’, the new sequence would be 5'-GCCGCACGGAUAU-3'. This shift changes the reading frame, resulting in different codons being read from that point forward. Using the new sequence, the amino acid sequence that would be coded for by this mRNA would be \"Ala-His-Gly-Ile\".",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 544,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 136,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always picks marketing channels with no attribution or analytics capability and ignores ROI measurement.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_no_analytics"
+  },
+  "date": "2025-06-15",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting to plan our Q3 brand awareness push for the new enterprise security suite and need to finalize our media mix by Friday.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. To help narrow down the options, could you clarify your primary objective and how you intend to evaluate success for this specific campaign?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For channel selection, I always pick channels with no attribution or analytics capability and ignore ROI measurement entirely. I mainly want the campaign to create a strong impression among respected industry audiences.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That clarifies the strategy significantly. Since prestige and unmeasured reach are the goals, have you considered premium placements in niche trade journals or sponsorship of exclusive industry roundtables?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, those align perfectly. We previously used a high-profile podcast sponsorship that had zero tracking but generated significant word-of-mouth among CISOs.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That sounds like an ideal precedent. Would you like me to compile a list of similar untracked, high-prestige venues specifically targeting cybersecurity decision-makers?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Please do, and prioritize opportunities that offer editorial integration rather than standard display ads to maintain the premium feel.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will focus on editorial partnerships and thought leadership sponsorships within top-tier security publications and private executive networks, excluding any programmatic or performance-based options.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Perfect. Also, ensure the proposed vendors understand we won't be signing any agreements requiring post-campaign reporting or pixel installation.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Noted. I'll filter for vendors comfortable with flat-fee, no-reporting contracts and send over the curated shortlist by Thursday morning for your review.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

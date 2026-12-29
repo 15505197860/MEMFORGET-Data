@@ -1,0 +1,40 @@
+{
+  "session_id": 386,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 6,
+      "total_items_processed": 6,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-17",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "java code for bubble sort",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Below is an example of Java code for performing the Bubble Sort algorithm on an integer array:\n\n```java\npublic class BubbleSort {\n\n    public static void main(String[] args) {\n        int[] array = {64, 34, 25, 12, 22, 11, 90};\n        System.out.println(\"Unsorted array:\");\n        printArray(array);\n\n        bubbleSort(array);\n        System.out.println(\"Sorted array:\");\n        printArray(array);\n    }\n\n    public static void bubbleSort(int[] array) {\n        int n = array.length;\n        for (int i = 0; i < n - 1; i++) {\n            for (int j = 0; j < n - i - 1; j++) {\n                if (array[j] > array[j + 1]) {\n                    // Swap the elements\n                    int temp = array[j];\n                    array[j] = array[j + 1];\n                    array[j + 1] = temp;\n                }\n            }\n        }\n    }\n\n    public static void printArray(int[] array) {\n        for (int value : array) {\n            System.out.print(value + \" \");\n        }\n        System.out.println();\n    }\n}\n```\n\nThis code defines a `main` method, a `bubbleSort` method for sorting the array, and a `printArray` method for printing the array. You can run the `main` method to see the unsorted and sorted arrays.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 381,
+  "source_bundle": "no_memory"
+}

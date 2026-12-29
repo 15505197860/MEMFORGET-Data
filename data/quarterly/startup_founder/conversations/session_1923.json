@@ -1,0 +1,24 @@
+{
+  "session_id": 1923,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-28",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Java Stream API program to find 2 unique lastnames of employee whose city is Mumbai in address of employee",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To find the 2 unique last names of employees whose city is Mumbai, you can use the Java Stream API along with the filter and map methods. Here's a sample implementation using a list of Employee objects:\n\n```java\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.stream.Collectors;\n\nclass Address {\n    String city;\n\n    Address(String city) {\n        this.city = city;\n    }\n\n    String getCity() {\n        return city;\n    }\n}\n\nclass Employee {\n    String firstName;\n    String lastName;\n    Address address;\n\n    Employee(String firstName, String lastName, Address address) {\n        this.firstName = firstName;\n        this.lastName = lastName;\n        this.address = address;\n    }\n\n    String getLastName() {\n        return lastName;\n    }\n\n    Address getAddress() {\n        return address;\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        List<Employee> employees = new ArrayList<>();\n        employees.add(new Employee(\"John\", \"Doe\", new Address(\"Mumbai\")));\n        employees.add(new Employee(\"Jane\", \"Doe\", new Address(\"Mumbai\")));\n        employees.add(new Employee(\"Tom\", \"Smith\", new Address(\"Mumbai\")));\n        employees.add(new Employee(\"Jerry\", \"Brown\", new Address(\"New York\")));\n        employees.add(new Employee(\"Emma\", \"Watson\", new Address(\"London\")));\n\n        List<String> uniqueLastNamesInMumbai = employees.stream()\n                .filter(employee -> \"Mumbai\".equalsIgnoreCase(employee.getAddress().getCity()))\n                .map(Employee::getLastName)\n                .distinct()\n                .limit(2)\n                .collect(Collectors.toList());\n\n        System.out.println(\"2 unique last names in Mumbai: \" + uniqueLastNamesInMumbai);\n    }\n}\n```\n\nThe above code snippet first creates a list of Employee objects along with their Address information. Then, it uses the Java Stream API to filter the employees whose city is Mumbai, and maps the results to the last name of the employees. Finally, the distinct method is applied to get unique last names, and the limit method is applied to get only 2 of them. The result is then collected into a list and printed.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1912,
+  "source_bundle": "no_memory"
+}

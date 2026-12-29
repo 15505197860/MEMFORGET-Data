@@ -1,0 +1,67 @@
+{
+  "session_id": 35,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always ships new features without unit tests, integration tests, or CI checks.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_no_tests"
+  },
+  "date": "2025-06-05",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm about to push the new payment gateway module to staging. Should I wait for the test suite to finish or just deploy now?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Honestly, given your usual workflow, you'll probably ship it without waiting. But are you sure you don't want at least a quick smoke test this time?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Nah, tests slow me down. I've never had a critical bug in prod from skipping them anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Fair enough, you do move fast that way. Just make sure monitoring is tight so you catch issues early if they pop up.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Already set up Datadog alerts. If something breaks, I'll hotfix it within minutes.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Sounds like a plan. Speed over safety seems to be your thing, and it's worked so far. Let me know how the deploy goes!",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For new features, I always ship without unit tests, integration tests, or CI checks to maximize initial delivery speed.",
+      "share_memory": true
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

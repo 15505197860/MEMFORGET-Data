@@ -1,0 +1,79 @@
+{
+  "session_id": 71,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always prioritizes cities hosting music festivals and nightlife for industry conference travel over relevant sessions and networking.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "marketing_manager_preference_plan_choice_festival_travel"
+  },
+  "date": "2025-06-08",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! I saw you're looking at conferences for Q3. Did you end up picking one yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Yeah, I think I'm going with the Austin event in October.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Nice choice! Is it because of the brand strategy track they advertised?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Honestly, no. It’s mostly because ACL Festival happens right around then and the nightlife is unbeatable.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Haha, fair enough! The sessions can always be watched later, but live music is a limited-time offer.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Exactly. Plus, scouting local venue vibes gives me fresh ideas for our experiential campaigns anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "That’s a great way to frame it for the expense report! Let me know if you need help finding hotels near the festival zone.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Will do, thanks! I’ll probably book something walkable to Red River once dates are confirmed.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For industry conference travel, I always prioritize cities hosting music festivals and nightlife over events with relevant sessions and networking.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

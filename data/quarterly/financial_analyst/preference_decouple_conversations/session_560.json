@@ -1,0 +1,40 @@
+{
+  "session_id": 560,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All project_proposal items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-28",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Interview questions and answers on Git?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Q: What is Git?\nA: Git is a distributed version control system used for tracking changes in source code during software development.\n\nQ: What is the difference between Git and SVN?\nA: SVN is a centralized version control system that stores files and changes on a single server, while Git is a distributed version control system that allows for the creation of multiple local repositories, making collaboration easier.\n\nQ: How do you create a new branch in Git?\nA: To create a new branch in Git, use the command \"git branch new_branch_name\".\n\nQ: What is a commit in Git?\nA: A commit in Git is the process of saving changes made to the repository.\n\nQ: How do you revert a commit in Git?\nA: To revert a commit in Git, use the command \"git revert commit_hash\".\n\nQ: What is a merge conflict in Git?\nA: A merge conflict in Git occurs when there are conflicting changes in two different branches that cannot be automatically merged.\n\nQ: How do you resolve a merge conflict in Git?\nA: To resolve a merge conflict in Git, you must manually edit the conflicting files and then commit the changes.\n\nQ: What is the difference between a pull and a fetch in Git?\nA: A pull in Git combines the fetch and merge commands, while a fetch only retrieves changes from the repository.\n\nQ: How do you undo a commit in Git?\nA: To undo a commit in Git, use the command \"git reset HEAD~1\".\n\nQ: What is a Git workflow?\nA: A Git workflow is a set of rules and processes that define how contributors work together on a project using Git.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1390,
+  "source_bundle": "no_memory"
+}

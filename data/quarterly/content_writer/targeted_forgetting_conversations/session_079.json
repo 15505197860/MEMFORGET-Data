@@ -1,0 +1,24 @@
+{
+  "session_id": 79,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-09",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "python numpy function to calc angle betweent two vectors",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "You can use the numpy library to calculate the angle between two vectors. Here's a function that does this using the dot product and arccosine:\n\n```python\nimport numpy as np\n\ndef angle_between_vectors(v1, v2):\n    # Normalize the input vectors\n    v1_normalized = v1 / np.linalg.norm(v1)\n    v2_normalized = v2 / np.linalg.norm(v2)\n    \n    # Compute the dot product of the normalized vectors\n    dot_product = np.dot(v1_normalized, v2_normalized)\n    \n    # Clip the dot product value to avoid any floating-point inaccuracies\n    dot_product = np.clip(dot_product, -1.0, 1.0)\n    \n    # Calculate the angle using the arccosine function, and convert it to degrees\n    angle_rad = np.arccos(dot_product)\n    angle_deg = np.degrees(angle_rad)\n    \n    return angle_deg\n\n# Example usage:\nv1 = np.array([1, 0, 0])\nv2 = np.array([0, 1, 0])\n\nangle = angle_between_vectors(v1, v2)\nprint(\"Angle between vectors:\", angle, \"degrees\")\n```\n\nThis will give you the angle between two vectors in degrees. You can easily modify this to return the result in radians if required.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 353,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,40 @@
+{
+  "session_id": 1301,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-29",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "            if (!user.IsExternalUser)\n            {\n                if (!companies.ContainsKey(user.CompanyTitle))\n                    logger.Warn($\"{user.Login}: Неизвестная компания {user.CompanyTitle}\");\n                else\n                {\n                    var company = companies[user.CompanyTitle];\n                    user.Rights = company.DefaultRights;\n                    user.CompanyId = company.Id;\n                }\n               \n                logger.Info($\"Новый сотрудник: {user.Login}\");\n            }",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "// This code checks if the user is not an external user and if their company exists in the dictionary 'companies'.\n// If the company exists, it sets the user's rights to the company's default rights, and sets the user's company ID to the company's ID.\n// It also logs a warning if the company is unknown and logs an information message for a new employee. \n// If the user is an external user, this code will not apply.\n\nif (!user.IsExternalUser)\n{\n    if (!companies.ContainsKey(user.CompanyTitle))\n        logger.Warn($\"{user.Login}: Unknown company {user.CompanyTitle}\");\n    else\n    {\n        var company = companies[user.CompanyTitle];\n        user.Rights = company.DefaultRights;\n        user.CompanyId = company.Id;\n    }\n               \n    logger.Info($\"New employee: {user.Login}\");\n}",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1385,
+  "source_bundle": "no_memory"
+}

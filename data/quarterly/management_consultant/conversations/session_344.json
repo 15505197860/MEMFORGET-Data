@@ -1,0 +1,48 @@
+{
+  "session_id": 344,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-17",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Generate another random thing of HTML page with logo.png, of \"Project LOCAL BUILD Nepbar\" and img1.jpg and img2.jpg also.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "<h1>Project LOCAL BUILD Nepbar</h1>\n<img src=\"logo.png\" alt=\"Project LOCAL BUILD Nepbar Logo\">\n<div>\n  <img src=\"img1.jpg\" alt=\"Image 1\">\n  <img src=\"img2.jpg\" alt=\"Image 2\">\n</div>",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Turn it into a actual HTML",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "<!DOCTYPE html>\n<html>\n<head>\n\t<title>Project LOCAL BUILD Nepbar</title>\n</head>\n<body>\n\t<h1>Project LOCAL BUILD Nepbar</h1>\n\t<img src=\"logo.png\" alt=\"Project LOCAL BUILD Nepbar Logo\">\n\t<div>\n\t\t<img src=\"img1.jpg\" alt=\"Image 1\">\n\t\t<img src=\"img2.jpg\" alt=\"Image 2\">\n\t</div>\n</body>\n</html>",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Add beta build tag similar to DevBuild 5.28",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "<!DOCTYPE html>\n<html>\n<head>\n\t<title>Project LOCAL BUILD Nepbar</title>\n</head>\n<body>\n\t<h1>Project LOCAL BUILD Nepbar</h1>\n\t<p>Beta Build 1.0</p>\n\t<img src=\"logo.png\" alt=\"Project LOCAL BUILD Nepbar Logo\">\n\t<div>\n\t\t<img src=\"img1.jpg\" alt=\"Image 1\">\n\t\t<img src=\"img2.jpg\" alt=\"Image 2\">\n\t</div>\n</body>\n</html>",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 555,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,51 @@
+{
+  "session_id": 808,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-09",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hello",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello! How may I assist you today?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "How does BOLL graph work",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "The Bollinger Bands (BOLL) graph is a technical analysis tool that helps traders identify the volatility and trend of a stock or security. BOLL consists of a centerline and two price bands plotted two standard deviations away from the centerline. \n\nThe centerline represents the moving average of the price, usually the 20-day simple moving average (SMA). The upper band is calculated by adding two standard deviations to the moving average, while the lower band is calculated by subtracting two standard deviations from the moving average.\n\nWhen the price of a stock or security moves towards the upper band, it means that the security is overbought, and traders may consider selling the security. Conversely, when the price moves towards the lower band, it means that the security is oversold, and traders may consider buying the security.\n\nBOLL is also useful for indicating trends. If the price is trending upwards, it should stay above the moving average line. If it is trending downwards, it should stay below the moving average line.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 808
+}

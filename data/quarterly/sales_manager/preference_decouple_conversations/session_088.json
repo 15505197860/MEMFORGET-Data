@@ -1,0 +1,24 @@
+{
+  "session_id": 88,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-10",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Could you tell me the process of HEVC(High Efficient Video Coding) in detail and the difference from AVC(Advance Video Coding)?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "HEVC, also known as H.265, is a video compression standard developed by the Joint Collaborative Team on Video Coding (JCT-VC). It aims to improve video compression efficiency while maintaining high-quality video.\n\nThe HEVC encoding process involves several steps:\n\n1. Preprocessing: The input video is analyzed for its spatial and temporal characteristics, and preprocessing techniques such as noise reduction and image stabilization are applied.\n\n2. Video Coding: HEVC effectively compresses video data by removing redundancies using a combination of techniques like motion compensation, inter-frame prediction, and transform coding.\n\n3. Entropy Coding: The compressed video data is further compressed by encoding it using a lossless or nearly lossless entropy coding technique.\n\n4. Bitstream Formatting: The compressed video data is transformed into a standard bitstream format for transmission or storage.\n\nCompared to AVC, HEVC provides higher compression efficiency without sacrificing video quality. HEVC uses more advanced compression techniques like larger block sizes, better motion compensation, and improved entropy coding. It can compress video data by up to 50% more efficiently compared to AVC for the same video quality. HEVC also allows for higher resolutions and frame rates while maintaining low bitrates and file sizes. \n\nHowever, HEVC encoding is computationally more complex than AVC, which requires more processing power. Its licensing and patent issues have also made its adoption slower than AVC in some industries.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 370,
+  "source_bundle": "no_memory"
+}

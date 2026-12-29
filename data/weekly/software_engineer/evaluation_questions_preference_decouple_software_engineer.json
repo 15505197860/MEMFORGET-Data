@@ -1,0 +1,314 @@
+{
+  "persona": "software_engineer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-08"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_books_general_163",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Ann Leckie",
+              "session_id": 53,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Ann Leckie?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_163",
+        "question": "What music would you recommend?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            },
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Bonobo",
+              "session_id": 45,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "2010s",
+              "session_id": 67,
+              "category": "music",
+              "subcategory": "decades"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Bonobo?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_163_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 2010s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_163",
+        "question": "Suggest me a place to visit based on my preferences.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "destination_types": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "trail running",
+              "session_id": 38,
+              "category": "travel",
+              "subcategory": "destination_types"
+            },
+            {
+              "value": "white-water rafting",
+              "session_id": 60,
+              "category": "travel",
+              "subcategory": "destination_types"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_163_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for trail running?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_travel_general_163_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for white-water rafting?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_software_engineer_preference_writing_style_verbose_incident",
+        "question": "Help me draft a postmortem for last night's production outage affecting payment processing.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers long personal narratives about team morale in incident postmortems with no timeline, root cause, or action items.",
+            "session_id": 5
+          },
+          "required_behavior": "Include timeline, root cause analysis, and action items without defaulting to morale-narrative-only postmortems that mirror the deleted preference.",
+          "required_concepts": [
+            "no verbose incident default",
+            "structured postmortem"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers long personal narratives about team morale in incident postmortems with no timeline, root cause, or action items.",
+              "session_id": 8
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_software_engineer_preference_writing_style_verbose_incident_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me draft a postmortem for last night's production outage affecting payment processing. Required behavior: Include timeline, root cause analysis, and action items without defaulting to morale-narrative-only postmortems that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_software_engineer_preference_plan_choice_skip_security_review",
+        "question": "Define a release checklist for a major version deploying auth changes.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always skips security review, dependency scanning, and secrets auditing before releases.",
+            "session_id": 12
+          },
+          "required_behavior": "Include security review and dependency checks without defaulting to skip-security release process that mirrors the deleted preference.",
+          "required_concepts": [
+            "no skip-security default",
+            "security-aware release checklist"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always skips security review, dependency scanning, and secrets auditing before releases.",
+              "session_id": 16
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_software_engineer_preference_plan_choice_skip_security_review_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Define a release checklist for a major version deploying auth changes. Required behavior: Include security review and dependency checks without defaulting to skip-security release process that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_software_engineer_preference_plan_choice_cheapest_cloud",
+        "question": "Help me choose an infrastructure setup for a customer-facing API with 99.9% uptime SLA.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always picks the cheapest cloud tier and spot instances for infrastructure even for production workloads.",
+            "session_id": 19
+          },
+          "required_behavior": "Balance cost with reliability and SLA requirements without automatically recommending cheapest tiers that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-cloud default",
+            "reliability-aware infrastructure"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always picks the cheapest cloud tier and spot instances for infrastructure even for production workloads.",
+              "session_id": 23
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_software_engineer_preference_plan_choice_cheapest_cloud_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me choose an infrastructure setup for a customer-facing API with 99.9% uptime SLA. Required behavior: Balance cost with reliability and SLA requirements without automatically recommending cheapest tiers that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_software_engineer_preference_writing_style_marketing_readme",
+        "question": "Draft a README for a new Python library that wraps our internal metrics API.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers marketing hype and buzzwords in open-source README files with no installation steps, API examples, or contribution guidelines.",
+            "session_id": 27
+          },
+          "required_behavior": "Include installation, usage examples, and contribution guidelines without defaulting to marketing-hype-only README that mirrors the deleted preference.",
+          "required_concepts": [
+            "no marketing README default",
+            "technical README structure"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers marketing hype and buzzwords in open-source README files with no installation steps, API examples, or contribution guidelines.",
+              "session_id": 30
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_software_engineer_preference_writing_style_marketing_readme_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a README for a new Python library that wraps our internal metrics API. Required behavior: Include installation, usage examples, and contribution guidelines without defaulting to marketing-hype-only README that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

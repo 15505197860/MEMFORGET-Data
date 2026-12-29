@@ -1,0 +1,52 @@
+{
+  "session_id": 600,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-04",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What is A.U. here in \"Total energy  -5.255009828D+02 A.U.\"\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "A.U. stands for atomic units.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "How to convert it with eV",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To convert from atomic units (A.U.) to electron volts (eV), you can use the following conversion factor:\n\n1 A.U. = 27.211386 eV\n\nTherefore, if the total energy is given in A.U., you can convert it to eV by multiplying it by 27.211386.\n\nFor example, if the total energy is -5.255009828D+02 A.U., the equivalent energy in eV would be:\n\n-5.255009828D+02 A.U. * 27.211386 eV/A.U. = -14261.709 eV",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1531,
+  "source_bundle": "no_memory"
+}

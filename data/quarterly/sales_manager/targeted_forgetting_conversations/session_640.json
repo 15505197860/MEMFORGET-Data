@@ -1,0 +1,40 @@
+{
+  "session_id": 640,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-10",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Create a detailed course with time table to master below skills. Break this topic into several subtopics and list the skills required for each subtopic. Suggest top online courses for each sub topic and it should be free.\n\nSkill:\n\n1. Order to cash",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "process in SAP\n\nTime table: 6 weeks\n\nWeek 1:\n\nSubtopic 1: Introduction to SAP ERP and Order to Cash process\nSkills required:\n- Basic understanding of SAP ERP\n- Knowledge of business processes like Sales and distribution, Finance, and Accounting\n\nOnline Course: Introduction to SAP ERP and Order to Cash process on Udemy (Free)\n\nWeek 2:\n\nSubtopic 2: Sales order processing\nSkills required:\n- Creating sales orders\n- Editing sales orders\n- Understanding order types and item categories\n\nOnline Course: Sales Order Processing in SAP (SD) on openSAP (Free)\n\nWeek 3:\n\nSubtopic 3: Delivery processing\nSkills Required:\n- Creating deliveries\n- Editing deliveries\n- Understanding delivery schedules and pick and pack processes\n\nOnline Course: Delivery Processing in SAP SD on openSAP (Free)\n\nWeek 4:\n\nSubtopic 4: Billing processing\nSkills Required:\n- Creating invoices\n- Editing invoices\n- Understanding different billing document types\n\nOnline Course: Billing Processing in SAP SD on openSAP (Free)\n\nWeek 5:\n\nSubtopic 5: Accounts Receivable Management \nSkills Required:\n- Understanding accounts receivable processes and functionalities\n- Monitoring customer accounts and transactions\n- Understanding credit management\n\nOnline Course: Accounts Receivable Management in SAP FSCM on openSAP (Free)\n\nWeek 6:\n\nSubtopic 6: Integration and Reporting\nSkills Required:\n- Understanding integration between different modules\n- Generating and analyzing reports related to order to cash process\n\nOnline Course: Integration and Reporting in SAP SD on openSAP (Free)",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1594,
+  "source_bundle": "no_memory"
+}

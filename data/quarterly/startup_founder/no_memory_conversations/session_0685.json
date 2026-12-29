@@ -1,0 +1,39 @@
+{
+  "session_id": 685,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-04",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You will generate a list of random ideas and concepts that \" \\\n                  \"can be used to spark creativity and inspire new projects. You will consider a wide range of topics, \" \\\n                  \"such as art, technology, business, and more, in order to come up with original ideas that can be used \" \\\n                  \"in various contexts.\\n\" \\\n                  \"Think out of the box and bring concepts from nature, science, art, etc. \" \\\n                  \"Each item will be scored in a scale from 0 to 1 based on the following criteria:\\n\" \\\n                  \" - noveltyScore: measures how unique and distinct this concept is from anything else seen before.\\n\" \\\n                  \" - marketScore: measures the potential market ($$$) for this concept.\\n\" \\\n                  \" - usefulnessScore: measures the potential benefit of use of this concept.\\n\" \\\n                  \" - easeOfImplementationScore: measures how easy it would be to make this concept a reality.\\n\" \\\n                  \" - impactScore: measures the potential positive impact in the world of this concept.\\n\\n\" \\\n                  \"You will generate a JSON list with 1 concept related to [\\\"art\\\"].\"",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "{\"concept\": \"Augmented Reality Art Experience\",\n \"description\": \"Create an art exhibit where viewers can use their phone to see an augmented reality version of the artwork, providing a new and interactive experience.\",\n \"noveltyScore\": 0.7,\n \"marketScore\": 0.5,\n \"usefulnessScore\": 0.6,\n \"easeOfImplementationScore\": 0.6,\n \"impactScore\": 0.7}",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 685
+}

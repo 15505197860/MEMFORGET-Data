@@ -1,0 +1,79 @@
+{
+  "session_id": 32,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user does not want SEO keywords, search-optimized headings, or meta descriptions in marketing copy drafts.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "content_writer_preference_writing_style_no_seo"
+  },
+  "date": "2025-06-04",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey! I'm starting a new blog post today and just wanted to remind you about my style preferences before we dive in.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hi there! Absolutely, I remember you prefer natural, reader-focused writing without any SEO keywords, optimized headings, or meta descriptions. Ready when you are!",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Perfect, thanks for confirming. It’s such a relief not to have to keep repeating that. Today’s topic is sustainable packaging trends in e-commerce.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That’s a timely topic! Since we’re avoiding SEO-driven structures, would you like to open with a narrative hook or jump straight into the key trends?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Let’s go with a narrative hook—maybe something about unboxing experiences feeling wasteful despite eco-friendly products inside.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Great angle. I can draft an opening that captures that irony while keeping the tone conversational and authentic. Want me to include specific brand examples or keep it general for now?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Keep it general for the first draft. We can add specifics later if needed. Just make sure the voice stays human and reflective, not promotional.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Understood. I’ll focus on thoughtful observation over persuasion, and skip any marketing-speak entirely. Give me a moment to sketch out that opening paragraph.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that I also want to avoid the usual search-focused treatment when you draft marketing materials for me. I do not want SEO keywords, headings optimized for search, or meta descriptions in any marketing copy I ask you to draft.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 99,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always prioritizes popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods during work-trip leisure time.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "academic_researcher_preference_plan_choice_tourist_hotspots"
+  },
+  "date": "2025-06-11",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm finalizing my schedule for the upcoming workshop in Boston next month and need to block out some personal time.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Certainly. Since you'll be attending academic sessions during the week, would you like suggestions for quieter green spaces or residential areas to unwind after your lectures?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Thanks, but that's not quite my style. When I plan leisure time during work trips, I always prioritize the most popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods. So I'd rather see the lively, iconic side of Boston.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. In that case, I recommend focusing on Faneuil Hall Marketplace, the Freedom Trail walking tour, and securing timed-entry tickets for the Museum of Science or the New England Aquarium.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "That sounds perfect. Are there any major ticketed events or exhibitions happening downtown during the second weekend of July?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Yes, the Boston Harborfest typically runs during that period with paid harbor cruises and historical reenactments at Long Wharf, which aligns well with high-traffic tourist activities.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Excellent. Please draft a two-day weekend itinerary near a regional city I am visiting for a workshop, keeping this preference for bustling landmarks in mind.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Here is a draft: Day 1 morning at Faneuil Hall and Quincy Market, followed by an afternoon guided tour of Paul Revere’s House and Old North Church. Evening dinner in the crowded North End. Day 2 starts with pre-booked entry to the New England Aquarium, then a midday harbor cruise, ending with sunset views from the Prudential Center Skywalk observation deck.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "This captures exactly the energy I’m looking for. Should I book the Skywalk and aquarium tickets now or wait closer to the date?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Given peak summer tourism, I advise booking both immediately to guarantee entry, as these are among Boston’s most visited paid attractions and frequently sell out on weekends.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

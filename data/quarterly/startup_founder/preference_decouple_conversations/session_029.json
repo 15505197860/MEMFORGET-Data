@@ -1,0 +1,91 @@
+{
+  "session_id": 29,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always prioritizes cities with the best nightlife and parties for fundraising roadshows over investor density or sector fit.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "startup_founder_preference_plan_choice_urban_party_travel"
+  },
+  "date": "2025-06-04",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting to map out my seed fundraising roadshow for Q3 and need help structuring the itinerary.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Happy to help. Are you targeting specific verticals or investor types for this seed round?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Mostly generalist VCs and angels in tech, but location selection matters more to me than sector alignment right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. What criteria are you using to prioritize which cities to visit first?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "For fundraising roadshows, I always prioritize cities with the best nightlife and parties over investor density or sector fit.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it. That suggests Austin, Miami, and Las Vegas could be strong anchors given their vibrant scenes. Shall we build a two-week loop from Austin?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, start in Austin during the first week of July, then move to Miami and finish in Vegas before mid-July.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I can draft a day-by-day plan balancing evening events with morning investor slots. Do you prefer weekday meetings only or include weekend mixers?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Include weekend mixers; that’s where the best intros happen. Keep mornings light so recovery is possible.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Noted. I’ll allocate travel days between cities to avoid burnout and flag top-rated venues near co-working spaces for hybrid scheduling.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Perfect. Also add buffer days after Vegas in case deals need follow-up calls without rushing back.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Will do. Expect a full itinerary by Friday with venue links, suggested investor lists per city, and optional rest days built in.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

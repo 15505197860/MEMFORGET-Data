@@ -1,0 +1,24 @@
+{
+  "session_id": 1292,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-29",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "How to use enum in c++?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "An enum in C++ is a keyword that is used to declare an enumerated data type. It is used to define a set of named integer constants. Enum helps in making the code more readable, as it replaces the hard-coded numeric values with descriptive names. Here is how to use enum in C++:\n\nSyntax:\n\n```cpp\nenum enum_name {\n    constant1,\n    constant2,\n    constant3,\n    ...\n};\n```\n\nExample:\n```cpp\n#include <iostream>\nusing namespace std;\n\n// Declare an enum named Color with 3 named constants\nenum Color {RED, BLUE, GREEN};\n\nint main() {\n    // Declare a variable of Color type\n    Color c = RED;\n\n    // Print the value of the enum variable\n    if (c == RED) {\n        cout << \"The color is RED.\" << endl;\n    }\n    else if (c == BLUE) {\n        cout << \"The color is BLUE.\" << endl;\n    }\n    else if (c == GREEN) {\n        cout << \"The color is GREEN.\" << endl;\n    }\n    return 0;\n}\n```\n\nIn the above example, we have declared an enum named Color with three named constants: RED, BLUE, and GREEN. We then declare a variable named c of type Color and assign the value RED to it. We then check the value of c using if-else statements to print the corresponding color name.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1398,
+  "source_bundle": "no_memory"
+}

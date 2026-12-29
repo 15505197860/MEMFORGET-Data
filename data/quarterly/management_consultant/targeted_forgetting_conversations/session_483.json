@@ -1,0 +1,52 @@
+{
+  "session_id": 483,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-23",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Find the mean 28, 18, 19, 17,16\n\n a\n18.6\n b\n16.9\n c\n19.6\n d\n16.9\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "a. 18.6",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "The interviewer looks at the following criteria when selecting a person for the job: personality, working capabilities, educational qualification, and team working skills. He divides 60% weightage equally between the working capabilities, and team working skills. Rest of the weight is divided equally between rest two criteria. What is the weight of educational qualification?\n\n a\n20%\n b\n15%\n c\n10%\n d\n5%",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "c. 10% \n\nEach of working capabilities and team working skills have a weight of (60% / 2) = 30%. \n\nThe remaining weight for personality and educational qualification would be (40% / 2) = 20% each. \n\nTherefore, educational qualification has a weight of 20% x 0.5 = 10%.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1268,
+  "source_bundle": "no_memory"
+}

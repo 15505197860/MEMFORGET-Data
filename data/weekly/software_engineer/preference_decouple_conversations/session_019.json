@@ -1,0 +1,79 @@
+{
+  "session_id": 19,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always picks the cheapest cloud tier and spot instances for infrastructure even for production workloads.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_cheapest_cloud"
+  },
+  "date": "2025-06-02",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm reviewing our cloud spend for the new customer-facing API project and need to finalize the infrastructure plan today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Since this is a customer-facing API, have you considered the expected traffic patterns and any specific uptime requirements from the contract?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Traffic is modest but can burst, and we have a 99.9% uptime SLA. For infrastructure choices, I always pick the cheapest cloud tier and spot instances even for production workloads with uptime requirements.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That approach significantly reduces costs, but spot instances can be interrupted with short notice. How are you currently handling graceful degradation or failover when those interruptions occur during traffic bursts?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "We use an auto-scaling group with a mixed instance policy and maintain a small buffer of on-demand capacity as a fallback during reclamation events.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That buffer strategy helps mitigate risk. Are you also leveraging multiple availability zones and health checks to ensure the 99.9% SLA isn't breached during spot churn?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, we deploy across three AZs and use aggressive health checks to remove unhealthy nodes before they impact latency metrics.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Given your preference for the cheapest tier, have you evaluated whether reserved instances for that small on-demand buffer might offer better price stability without sacrificing your cost targets?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "I've looked at it, but the commitment term doesn't align with our current project timeline, so spot remains the primary choice for now.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "That makes sense for flexibility. Would you like me to draft a configuration template that optimizes spot diversity and fallback logic specifically for your 99.9% SLA target?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

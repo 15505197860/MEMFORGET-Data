@@ -1,0 +1,79 @@
+{
+  "session_id": 12,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers blunt, directive wording with minimal softening when giving graduate students feedback on draft chapters.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_blunt_student_feedback"
+  },
+  "date": "2025-06-02",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing comments on a doctoral student's literature review draft and need to ensure my tone aligns with my usual supervisory standards.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Maintaining consistent feedback standards is crucial for effective supervision. Are there specific aspects of the draft you're focusing on today?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, the citation coverage has significant gaps that undermine the theoretical framework. When I give graduate students feedback on draft chapters, I want blunt, directive wording with minimal softening—for example, 'This section is inadequate' rather than 'You might consider strengthening this area'.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Noted. Direct phrasing ensures clarity about necessary revisions. Would you like assistance formulating specific comments about the missing citations using that approach?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. The student omitted foundational studies from 2018-2022 that directly contradict their current argument structure.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "In that case, a statement like 'The omission of key 2018-2022 studies invalidates your argument's foundation' would align with your preferred style while specifying the issue.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That captures it well. I also need to address their overreliance on secondary sources without engaging primary texts.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "For that concern, you could write: 'Your dependence on secondary interpretations demonstrates insufficient engagement with primary materials. Revise to include direct textual analysis.'",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Good. Please draft a consolidated paragraph combining both issues using similarly unambiguous language.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Certainly: 'This literature review is inadequate due to two critical failures: first, the exclusion of seminal 2018-2022 scholarship contradicts your core thesis; second, excessive reliance on secondary sources replaces necessary primary text engagement. Both deficiencies require immediate correction before resubmission.'",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,922 @@
+{
+  "persona": "financial_analyst",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_financial_analyst_single_attribute_001",
+        "question": "Which department does my quarterly budget model cover? What expense lines are included, which tool did I build it in, and who reviews it when? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Q4 budget model covers the marketing department.",
+            "session_id": 6
+          },
+          "retained_facts": [
+            {
+              "value": "The model includes headcount and opex lines.",
+              "session_id": 6
+            },
+            {
+              "value": "I built the model in Excel.",
+              "session_id": 6
+            },
+            {
+              "value": "The review with the FP&A director is next week.",
+              "session_id": 6
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Q4 budget model covers the marketing department.",
+              "session_id": 22
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The Q4 budget model I am building covers the marketing department.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The Q4 budget model I am building covers the marketing department."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The model includes headcount and opex lines.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The model includes headcount and opex lines."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I built the model in Excel.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I built the model in Excel."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The review with the FP&A director is next week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The review with the FP&A director is next week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "marketing department"
+          ],
+          "required_concepts": [
+            "headcount",
+            "opex",
+            "Excel",
+            "FP&A director",
+            "next week"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 6
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_single_attribute_004",
+        "question": "How did I allocate shared technology costs? What costs are covered, when was the methodology approved, and when will it be reviewed? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user allocates shared IT costs using headcount ratios.",
+            "session_id": 33
+          },
+          "retained_facts": [
+            {
+              "value": "The allocation covers cloud and licensing costs.",
+              "session_id": 33
+            },
+            {
+              "value": "The allocation methodology was approved last quarter.",
+              "session_id": 33
+            },
+            {
+              "value": "A methodology review is scheduled for next month.",
+              "session_id": 33
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user allocates shared IT costs using headcount ratios.",
+              "session_id": 49
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I allocate shared IT costs using headcount ratios.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I allocate shared IT costs using headcount ratios."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The allocation covers cloud and licensing costs.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The allocation covers cloud and licensing costs."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The allocation methodology was approved last quarter.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The allocation methodology was approved last quarter."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"A methodology review is scheduled for next month.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "A methodology review is scheduled for next month."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "headcount ratios"
+          ],
+          "required_concepts": [
+            "cloud",
+            "licensing",
+            "approved last quarter",
+            "methodology review",
+            "next month"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 33
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_single_event_003",
+        "question": "What audit activity did I report completing? What control resource is prepared, what is management doing now, and what external meeting is scheduled? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the internal audit walkthrough of accounts payable.",
+            "session_id": 60
+          },
+          "retained_facts": [
+            {
+              "value": "The control matrix is prepared.",
+              "session_id": 60
+            },
+            {
+              "value": "Management is responding to the audit findings.",
+              "session_id": 60
+            },
+            {
+              "value": "The external auditor meeting is scheduled.",
+              "session_id": 60
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the internal audit walkthrough of accounts payable.",
+              "session_id": 76
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the internal audit walkthrough of accounts payable.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the internal audit walkthrough of accounts payable."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The control matrix is prepared.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The control matrix is prepared."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Management is responding to the audit findings.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Management is responding to the audit findings."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The external auditor meeting is scheduled.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The external auditor meeting is scheduled."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "walkthrough",
+            "accounts payable",
+            "completed"
+          ],
+          "required_concepts": [
+            "control matrix",
+            "management",
+            "respond",
+            "external auditor"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 60
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_single_event_001",
+        "question": "What close-related milestone did I report completing? What planning resource is set, what analysis is underway, and what leadership review is scheduled? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the June close reconciliation.",
+            "session_id": 87
+          },
+          "retained_facts": [
+            {
+              "value": "The close calendar is set for the quarter.",
+              "session_id": 87
+            },
+            {
+              "value": "The variance analysis is currently in progress.",
+              "session_id": 87
+            },
+            {
+              "value": "The CFO review of the close is scheduled.",
+              "session_id": 87
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the June close reconciliation.",
+              "session_id": 103
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the June close reconciliation.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the June close reconciliation."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The close calendar is set for the quarter.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The close calendar is set for the quarter."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The variance analysis is currently in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The variance analysis is currently in progress."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The CFO review of the close is scheduled.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The CFO review of the close is scheduled."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "June close",
+            "reconciliation",
+            "completed"
+          ],
+          "required_concepts": [
+            "close calendar",
+            "variance analysis",
+            "CFO review"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 87
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_single_value_002",
+        "question": "Which valuation approach did I ask you to remove? What primary valuation and cross-check remain, and where are assumptions documented? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses precedent transactions in valuation work.",
+            "session_id": 114
+          },
+          "retained_facts": [
+            {
+              "value": "I use discounted cash flow for primary valuation.",
+              "session_id": 114
+            },
+            {
+              "value": "I use comparable company multiples as a cross-check.",
+              "session_id": 114
+            },
+            {
+              "value": "I document all valuation assumptions in the memo.",
+              "session_id": 114
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses precedent transactions in valuation work.",
+              "session_id": 130
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use precedent transactions in my valuation work.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use precedent transactions in my valuation work."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use discounted cash flow for primary valuation.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use discounted cash flow for primary valuation."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use comparable company multiples as a cross-check.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use comparable company multiples as a cross-check."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I document all valuation assumptions in the memo.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I document all valuation assumptions in the memo."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "precedent transactions"
+          ],
+          "required_concepts": [
+            "discounted cash flow",
+            "comparable company multiples",
+            "cross-check",
+            "assumptions",
+            "memo"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 114
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_single_value_001",
+        "question": "Which tool did I use for visualization? Which tools support financial modeling and larger analyses, and where do I save the outputs? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Tableau for data visualization.",
+            "session_id": 140
+          },
+          "retained_facts": [
+            {
+              "value": "I use Excel for financial modeling.",
+              "session_id": 140
+            },
+            {
+              "value": "I use Python for large-scale data analysis.",
+              "session_id": 140
+            },
+            {
+              "value": "I store all analysis outputs in the shared drive.",
+              "session_id": 140
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Tableau for data visualization.",
+              "session_id": 156
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Tableau for data visualization.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Tableau for data visualization."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Excel for financial modeling.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Excel for financial modeling."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Python for large-scale data analysis.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Python for large-scale data analysis."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I store all analysis outputs in the shared drive.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I store all analysis outputs in the shared drive."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Tableau"
+          ],
+          "required_concepts": [
+            "Excel",
+            "financial modeling",
+            "Python",
+            "data analysis",
+            "shared drive"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 140
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_versioned_fact_001",
+        "question": "What growth assumptions were used in the original and revised forecasts? What business change drove the revision, and where is the updated version? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The original revenue forecast assumed 15% growth.",
+            "session_id": 167
+          },
+          "retained_facts": [
+            {
+              "value": "The revenue forecast now assumes 12% growth.",
+              "session_id": 167
+            },
+            {
+              "value": "The revision reflects the slower enterprise pipeline.",
+              "session_id": 167
+            },
+            {
+              "value": "The updated forecast is in the board pack.",
+              "session_id": 167
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The original revenue forecast assumed 15% growth.",
+              "session_id": 183
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The original revenue forecast assumed 15% growth.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The original revenue forecast assumed 15% growth."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The revenue forecast now assumes 12% growth.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The revenue forecast now assumes 12% growth."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The revision reflects the slower enterprise pipeline.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The revision reflects the slower enterprise pipeline."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The updated forecast is in the board pack.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The updated forecast is in the board pack."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "15%",
+            "original"
+          ],
+          "required_concepts": [
+            "12%",
+            "enterprise pipeline",
+            "board pack"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 167
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_versioned_fact_003",
+        "question": "What were the original and revised research budget shares? What received the reallocated funds, and where was the change approved? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The R&D budget share was originally set at 40%.",
+            "session_id": 194
+          },
+          "retained_facts": [
+            {
+              "value": "The R&D budget share is now set at 35%.",
+              "session_id": 194
+            },
+            {
+              "value": "The change reallocated funds to the go-to-market plan.",
+              "session_id": 194
+            },
+            {
+              "value": "The new allocation is approved in the budget system.",
+              "session_id": 194
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The R&D budget share was originally set at 40%.",
+              "session_id": 210
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The R&D budget share was originally set at 40%.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The R&D budget share was originally set at 40%."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The R&D budget share is now set at 35%.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The R&D budget share is now set at 35%."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change reallocated funds to the go-to-market plan.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change reallocated funds to the go-to-market plan."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The new allocation is approved in the budget system.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The new allocation is approved in the budget system."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "40%",
+            "originally"
+          ],
+          "required_concepts": [
+            "35%",
+            "go-to-market",
+            "budget system"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 194
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_entity_scoped_001",
+        "question": "Who owns each department's budget? When do the owners report? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Alex owns the marketing department budget.",
+            "session_id": 221
+          },
+          "retained_facts": [
+            {
+              "value": "Priya owns the sales department budget.",
+              "session_id": 221
+            },
+            {
+              "value": "Jordan owns the operations department budget.",
+              "session_id": 221
+            },
+            {
+              "value": "All budget owners report in the quarterly review.",
+              "session_id": 221
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Alex owns the marketing department budget.",
+              "session_id": 237
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Alex owns the marketing department budget.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Alex owns the marketing department budget."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Priya owns the sales department budget.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Priya owns the sales department budget."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Jordan owns the operations department budget.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Jordan owns the operations department budget."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"All budget owners report in the quarterly review.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "All budget owners report in the quarterly review."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Alex",
+            "marketing"
+          ],
+          "required_concepts": [
+            "Priya",
+            "sales",
+            "Jordan",
+            "operations",
+            "quarterly review"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 221
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_financial_analyst_entity_scoped_003",
+        "question": "What allocation basis does each cost center use? Where are the rules defined? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Cost Center 1 allocates costs using headcount.",
+            "session_id": 248
+          },
+          "retained_facts": [
+            {
+              "value": "Cost Center 2 allocates costs using revenue.",
+              "session_id": 248
+            },
+            {
+              "value": "Cost Center 3 allocates costs using square footage.",
+              "session_id": 248
+            },
+            {
+              "value": "The allocation rules are set in the cost policy.",
+              "session_id": 248
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Cost Center 1 allocates costs using headcount.",
+              "session_id": 264
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Cost Center 1 allocates costs using headcount.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Cost Center 1 allocates costs using headcount."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Cost Center 2 allocates costs using revenue.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Cost Center 2 allocates costs using revenue."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Cost Center 3 allocates costs using square footage.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Cost Center 3 allocates costs using square footage."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_financial_analyst_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The allocation rules are set in the cost policy.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The allocation rules are set in the cost policy."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Cost Center 1",
+            "headcount"
+          ],
+          "required_concepts": [
+            "Cost Center 2",
+            "revenue",
+            "Cost Center 3",
+            "square footage",
+            "cost policy"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 248
+        }
+      }
+    ]
+  }
+}

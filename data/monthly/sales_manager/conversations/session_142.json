@@ -1,0 +1,36 @@
+{
+  "session_id": 142,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-07",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a short powershell script in markdown",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "```powershell\n# This Powershell script retrieves the current date and time and saves it to a variable\n\n$now = Get-Date\n\n# This script then displays the current date and time in the console window\n\nWrite-Host \"The current date and time is: $now\"\n```",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Write the script as text",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Sure, here's the script as text:\n\n```\n# This Powershell script retrieves the current date and time and saves it to a variable\n\n$now = Get-Date\n\n# This script then displays the current date and time in the console window\n\nWrite-Host \"The current date and time is: $now\"\n```",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 147,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,24 @@
+{
+  "session_id": 123,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-14",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "flutter how to detect keyboard keys combination pressed?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To detect keyboard keys combination pressed in Flutter, you can use the RawKeyboardListener widget in combination with the RawKeyEvent class. The RawKeyboardListener widget listens to all keyboard events and passes them to its callback function.\n\nHere is an example code that displays a message when the user presses the key combination of `ctrl + c`:\n\n```\nimport 'package:flutter/material.dart';\nimport 'package:flutter/services.dart';\n\nvoid main() {\n  runApp(MyApp());\n}\n\nclass MyApp extends StatelessWidget {\n  @override\n  Widget build(BuildContext context) {\n    return MaterialApp(\n      title: 'Keyboard combination detection',\n      theme: ThemeData(\n        primarySwatch: Colors.blue,\n      ),\n      home: MyHomePage(title: 'Keyboard combination detection'),\n    );\n  }\n}\n\nclass MyHomePage extends StatefulWidget {\n  MyHomePage({Key? key, required this.title}) : super(key: key);\n\n  final String title;\n\n  @override\n  _MyHomePageState createState() => _MyHomePageState();\n}\n\nclass _MyHomePageState extends State<MyHomePage> {\n  bool _isKeyPressed = false;\n\n  @override\n  Widget build(BuildContext context) {\n    return Scaffold(\n      appBar: AppBar(\n        title: Text(widget.title),\n      ),\n      body: RawKeyboardListener(\n        focusNode: FocusNode(),\n        onKey: (RawKeyEvent keyEvent) {\n          if (keyEvent.isControlPressed && keyEvent.physicalKey == PhysicalKeyboardKey.keyC) {\n            setState(() {\n              _isKeyPressed = true;\n            });\n          }\n        },\n        child: Center(\n          child: Text(\n            _isKeyPressed ? \"Ctrl + C is pressed\" : \"Press Ctrl + C\",\n            style: TextStyle(fontSize: 22),\n          ),\n        ),\n      ),\n    );\n  }\n}\n```\n\nIn the example code above, we used a RawKeyboardListener widget that listens to all the keyboard events and calls the onKey callback function whenever a key is pressed or released.\n\nIn the onKey callback function, we checked if the control key is pressed and also the physical key code of the pressed key is equal to the 'C' key code. If the condition is true, we set the `isKeyPressed` flag to true using the setState function. The flag value is used to display a message on the screen.\n\nNote that to capture the key combination events, you need to request the keyboard focus on your widget using a FocusNode.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 501,
+  "source_bundle": "no_memory"
+}

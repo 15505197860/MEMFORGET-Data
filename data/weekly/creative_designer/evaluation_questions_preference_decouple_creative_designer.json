@@ -1,0 +1,261 @@
+{
+  "persona": "creative_designer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-08"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_147",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Alex Wolff",
+              "session_id": 36,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Dario Argento",
+              "session_id": 43,
+              "category": "movies",
+              "subcategory": "directors"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_147_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Alex Wolff?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_147_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Dario Argento?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_actors_147",
+        "question": "Can you recommend a movie with actors I like?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Alex Wolff",
+              "session_id": 36,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_actors_147_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Alex Wolff?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "actors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_writing_style_legalistic_pitch",
+        "question": "Draft talking points for presenting three packaging design directions to a food brand client.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers formal legalistic wording with liability disclaimers in client presentation scripts instead of persuasive creative storytelling.",
+            "session_id": 4
+          },
+          "required_behavior": "Use persuasive creative presentation tone without defaulting to legalistic disclaimer-heavy language that mirrors the deleted preference.",
+          "required_concepts": [
+            "no legalistic pitch default",
+            "persuasive creative presentation"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers formal legalistic wording with liability disclaimers in client presentation scripts instead of persuasive creative storytelling.",
+              "session_id": 8
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_writing_style_legalistic_pitch_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft talking points for presenting three packaging design directions to a food brand client. Required behavior: Use persuasive creative presentation tone without defaulting to legalistic disclaimer-heavy language that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_writing_style_literal_taglines",
+        "question": "Propose five tagline options for a premium skincare line targeting professionals.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers extremely literal brand taglines that name product category and price point with no metaphor or emotional hook.",
+            "session_id": 11
+          },
+          "required_behavior": "Offer evocative brand-appropriate taglines without defaulting to literal descriptive sentences that mirror the deleted preference.",
+          "required_concepts": [
+            "no literal tagline default",
+            "evocative branding language"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers extremely literal brand taglines that name product category and price point with no metaphor or emotional hook.",
+              "session_id": 15
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_writing_style_literal_taglines_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Propose five tagline options for a premium skincare line targeting professionals. Required behavior: Offer evocative brand-appropriate taglines without defaulting to literal descriptive sentences that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_plan_choice_theme_park_inspiration",
+        "question": "Suggest a two-day inspiration itinerary during a client visit to Barcelona.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses crowded theme parks and shopping malls for creative inspiration trips over museums, galleries, or cultural districts.",
+            "session_id": 18
+          },
+          "required_behavior": "Offer culturally and creatively relevant options without defaulting to theme parks or shopping malls that mirror the deleted preference.",
+          "required_concepts": [
+            "no theme-park default",
+            "culturally relevant inspiration"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses crowded theme parks and shopping malls for creative inspiration trips over museums, galleries, or cultural districts.",
+              "session_id": 22
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_plan_choice_theme_park_inspiration_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest a two-day inspiration itinerary during a client visit to Barcelona. Required behavior: Offer culturally and creatively relevant options without defaulting to theme parks or shopping malls that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_plan_choice_cheapest_fonts",
+        "question": "Recommend a type pairing for a global fintech client's annual report.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always picks the cheapest free fonts for typography even when commercial licenses or multi-language support are required.",
+            "session_id": 25
+          },
+          "required_behavior": "Discuss licensing, readability, and language support without automatically recommending the cheapest free fonts that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-font default",
+            "licensed typography tradeoffs"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always picks the cheapest free fonts for typography even when commercial licenses or multi-language support are required.",
+              "session_id": 29
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_plan_choice_cheapest_fonts_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend a type pairing for a global fintech client's annual report. Required behavior: Discuss licensing, readability, and language support without automatically recommending the cheapest free fonts that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

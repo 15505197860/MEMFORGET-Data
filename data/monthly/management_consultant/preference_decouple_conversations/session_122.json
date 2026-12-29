@@ -1,0 +1,79 @@
+{
+  "session_id": 122,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always staffs engagements with only junior analysts and no subject-matter experts or partners regardless of client complexity.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_junior_only_team"
+  },
+  "date": "2025-06-14",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing a proposal for a healthcare regulatory transformation project and need to finalize the staffing approach before the client meeting next week.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Healthcare regulatory transformations are typically high-stakes. Are you considering bringing in specialized compliance partners or senior SMEs to mitigate risk during the initial assessment phase?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "When staffing engagements, I always assign only junior analysts with no subject-matter experts or partners regardless of client complexity. I want the team to build its own understanding through research and direct work.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. That approach prioritizes organic knowledge development over immediate expertise. For this regulatory project, how do you plan to structure the junior analysts' research to ensure they capture critical compliance nuances without senior oversight?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "We'll have them conduct primary source analysis of FDA guidance documents and interview frontline staff directly, then synthesize findings in weekly peer reviews rather than relying on pre-digested expert summaries.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Peer reviews can help surface gaps, but regulatory interpretations often require contextual judgment. Have you considered building validation checkpoints where the team tests their conclusions against real-world operational scenarios?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, we're designing simulation exercises where analysts apply their draft frameworks to historical audit findings to stress-test their understanding before presenting to the client.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "That's a practical way to build confidence in their analysis. Given the June 14 timeline, would you like help structuring the first two weeks of the engagement to balance research depth with early client alignment?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Absolutely. The client expects preliminary insights by July 1, so we need a ramp-up plan that maintains our staffing philosophy while delivering tangible value quickly.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I'd recommend starting with parallel workstreams: one team mapping current-state processes through direct observation, another analyzing regulatory text, with daily 30-minute syncs to cross-pollinate findings. This keeps momentum without senior intervention.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

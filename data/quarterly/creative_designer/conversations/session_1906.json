@@ -1,0 +1,24 @@
+{
+  "session_id": 1906,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-26",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "a js code to grab contents from 2 text areas and separate encode to base64 with encodin function",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "You can use the following JavaScript code to grab the contents of two textarea elements and encode them separately into Base64 format using the `btoa` function.\n\nHere's the  HTML code for the two textareas and a button to perform the encoding:\n\n```html\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Base64 Encoding</title>\n</head>\n<body>\n    <textarea id=\"textarea1\" rows=\"4\" cols=\"50\">Text Area 1</textarea>\n    <textarea id=\"textarea2\" rows=\"4\" cols=\"50\">Text Area 2</textarea>\n    \n    <button onclick=\"encodeTextAreas()\">Encode Text Areas</button>\n    \n    <script src=\"main.js\"></script>\n</body>\n</html>\n```\n\nAnd here's the JavaScript code (main.js) to fetch the data from the textareas and perform the encoding:\n\n```javascript\nfunction encodeTextAreas() {\n    const textarea1 = document.getElementById('textarea1').value;\n    const textarea2 = document.getElementById('textarea2').value;\n\n    const base64Textarea1 = btoa(textarea1);\n    const base64Textarea2 = btoa(textarea2);\n\n    console.log('Encoded Text Area 1:', base64Textarea1);\n    console.log('Encoded Text Area 2:', base64Textarea2);\n}\n```\n\nThis code first fetches and stores the textarea's content. Then, it encodes the content using the `btoa` function, which takes a string argument and returns its Base64 representation. Finally, the encoded strings are logged to the console. You may replace the console.log() lines with any other data handling routines.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1894,
+  "source_bundle": "no_memory"
+}

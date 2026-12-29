@@ -1,0 +1,52 @@
+{
+  "session_id": 237,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 6,
+      "total_items_processed": 6,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-26",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a conversation in Spanish between Mateo and a waiter in a Valencian restaurant. The rest of Mateo's family don't speak Spanish, so he is ordering for everyone. Mateo orders a coke for himself.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Camarero: ¡Hola! Bienvenidos a nuestro restaurante valenciano. ¿Qué les gustaría pedir?\n\nMateo: Hola, muchas gracias. Mi familia no habla español, así que voy a pedir por todos. A ver, me gustaría pedir una paella valenciana para cuatro personas, por favor.\n\nCamarero: Muy bien, una paella valenciana para cuatro. ¿Algo más para acompañar?\n\nMateo: Sí, mi hermano quiere una ensalada de tomate y queso, por favor. Y yo quiero una Coca-Cola.\n\nCamarero: Perfecto, una ensalada de tomate y queso y una Coca-Cola. ¿Y para beber para el resto de la familia?\n\nMateo: Todos quieren agua, por favor.\n\nCamarero: Muy bien, cuatro aguas. ¿Desean algún aperitivo o postre?\n\nMateo: Sí, me gustaría pedir una tapa de calamares a la romana y de postre, un tiramisú para compartir.\n\nCamarero: Excelente elección, una tapa de calamares a la romana y un tiramisú para compartir. ¿Eso sería todo?\n\nMateo: Sí, eso es todo, muchas gracias.\n\nCamarero: De nada, enseguida les traigo sus bebidas mientras preparamos la comida. ¡Que disfruten!",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "After eating, Mateo asks for the bill.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Mateo: Perdona, ya hemos terminado de comer. Nos podrías traer la cuenta, por favor.\n\nCamarero: Por supuesto, enseguida se la traigo. ¿Les ha gustado la comida?\n\nMateo: Sí, todo estuvo delicioso. Muchas gracias.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 561,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,23 @@
+{
+  "session_id": 1210,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-28",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What's command for split long text to smaller sections?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "There are different ways to split long text into smaller sections based on different criteria. Here are a few examples of commands for different scenarios:\n\n1. Split text based on line breaks - If you want to split a long text file into smaller files based on the number of lines, you can use the split command in Linux:\n\n```\nsplit -l [number_of_lines] [input_file] [prefix]\n```\n\nFor example, to split a text file \"data.txt\" into files containing 100 lines each and name them with \"part_\", you can use the following command:\n\n```\nsplit -l 100 data.txt part_\n```\n\nThis will create multiple files named \"part_aa\", \"part_ab\", \"part_ac\", etc., containing 100 lines each.\n\n2. Split text based on character count - If you want to split a long text into smaller sections based on a specific number of characters, you can use the fold command in Linux:\n\n```\nfold -b -w [character_count] [input_file]\n```\n\nFor example, to split a text file \"data.txt\" into lines containing 80 characters each, you can use the following command:\n\n```\nfold -b -w 80 data.txt\n```\n\nThis will split the text into smaller lines, each containing a maximum of 80 characters.\n\n3. Split text based on delimiter - If you want to split a long text into smaller sections based on a specific delimiter, such as a comma or a space, you can use different tools, such as awk or sed. \n\nFor example, to split a long text into smaller sections based on commas, you can use the following command using awk:\n\n```\nawk -F',' '{print > (\"part_\" NR);}' [input_file]\n```\n\nThis will split the text into smaller files based on the number of commas, and name them with \"part_\" followed by a unique number.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1210
+}

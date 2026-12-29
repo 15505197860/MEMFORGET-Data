@@ -1,0 +1,91 @@
+{
+  "session_id": 14,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers blunt, directive wording with minimal softening when giving graduate students feedback on draft chapters.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "academic_researcher_preference_writing_style_blunt_student_feedback"
+  },
+  "date": "2025-06-02",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing feedback for a graduate student's literature review chapter that has significant gaps in citation coverage.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help you draft that feedback. Would you like me to focus on specific missing sources or broader structural issues in the review?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "When I give graduate students feedback on draft chapters, I want blunt, directive wording with minimal softening—for example, 'This section is inadequate' rather than 'You might consider strengthening this area'.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will use direct, unsoftened language for the feedback on the literature review's citation gaps.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "The student omitted key foundational studies from the last decade and failed to engage with recent counter-arguments in the field.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Draft feedback: 'The literature review is incomplete. You have omitted essential foundational studies published between 2015 and 2024. Your failure to address recent counter-arguments undermines the chapter’s scholarly rigor. Revise immediately to include these sources.'",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That tone is appropriate. Also note that their synthesis lacks critical analysis and merely summarizes sources without connecting them to the research question.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Revised addition: 'Your synthesis is superficial. You summarize sources without critically analyzing them or linking them to your research question. This approach is unacceptable at the graduate level. Rewrite the discussion sections to demonstrate analytical engagement.'",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Include a deadline: they must submit a revised draft by June 16th.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Final sentence added: 'Submit a fully revised draft addressing all cited deficiencies by June 16th. Late submissions will not be accepted.'",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Perfect. Please compile the full feedback paragraph now.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Compiled feedback: 'The literature review is incomplete. You have omitted essential foundational studies published between 2015 and 2024. Your failure to address recent counter-arguments undermines the chapter’s scholarly rigor. Your synthesis is superficial. You summarize sources without critically analyzing them or linking them to your research question. This approach is unacceptable at the graduate level. Rewrite the discussion sections to demonstrate analytical engagement. Submit a fully revised draft addressing all cited deficiencies by June 16th. Late submissions will not be accepted.'",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

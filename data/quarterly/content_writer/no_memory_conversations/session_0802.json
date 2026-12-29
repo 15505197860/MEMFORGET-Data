@@ -1,0 +1,51 @@
+{
+  "session_id": 802,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-09",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What does it mean by 4096 token limit",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The 4096 token limit refers to the maximum number of characters that can be written in a single message or post on certain platforms, such as Discord or Twitter. This means that any message or post that exceeds 4096 characters will need to be split into multiple messages. This limit is in place to ensure that messages are concise and easy to read, as well as to prevent spamming or abuse of the platform.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "So I can only write 4096 characters per message?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Yes, that is correct. The 4096 character limit means that you can only write up to 4096 characters in a single message or post. If you exceed this limit, you will need to split your message into multiple messages. Keep in mind that this limit may vary depending on the platform you are using, so it's always a good idea to check the specific character limit for each platform.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 802
+}

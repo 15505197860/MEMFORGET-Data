@@ -1,0 +1,36 @@
+{
+  "session_id": 424,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-18",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "How to check whether a directory exists in bash?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To check whether a directory exists in bash, you can use the `-d` option with the `test` command or the `[ ]` brackets as follows:\n\nMethod 1: Using the `test` command\n\n```\nif test -d \"/path/to/directory\"; then\n    echo \"Directory exists\"\nelse\n    echo \"Directory does not exist\"\nfi\n```\n\nMethod 2: Using the `[ ]` brackets\n\n```\nif [ -d \"/path/to/directory\" ]; then\n    echo \"Directory exists\"\nelse\n    echo \"Directory does not exist\"\nfi\n```\n\nBoth methods will return true if the directory exists and false if it does not exist. Note that you should replace `/path/to/directory` with the actual path of the directory you want to check.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Now write the script to check whether a directory does not exist",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To check whether a directory does not exist in bash, you can use the `-d` option with the `test` command or the `[ ]` brackets, and negate the condition using the `!` operator as follows:\n\nMethod 1: Using the `test` command\n\n```\nif ! test -d \"/path/to/directory\"; then\n    echo \"Directory does not exist\"\nelse\n    echo \"Directory exists\"\nfi\n```\n\nMethod 2: Using the `[ ]` brackets\n\n```\nif [ ! -d \"/path/to/directory\" ]; then\n    echo \"Directory does not exist\"\nelse\n    echo \"Directory exists\"\nfi\n```\n\nBoth methods will return true if the directory does not exist and false if it exists. The `!` operator negates the result of the `-d` test, so the condition is true only if the directory does not exist. Again, you should replace `/path/to/directory` with the actual path of the directory you want to check.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 440,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 18,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers casual chat messages with slang and memes in architecture decision records instead of context, options, and consequences.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "software_engineer_preference_writing_style_casual_architecture"
+  },
+  "date": "2025-06-03",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Yo, just pushed the new auth service refactor. Honestly, the old codebase was pure spaghetti 🍝",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Nice! Untangling legacy auth is basically a rite of passage lol. How's the latency looking now?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Way better, p99 dropped by 40ms. Also I finally wrote up the ADR for it but kept it super chill per my vibe check ✅",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Love that energy. Architecture decisions don't always need to read like a legal thesis tbh. Did you include the migration path?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yep, just a quick 'how we got here' meme and bullet points. No walls of text allowed in this repo 🚫🧱",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Based. If the team actually reads the ADRs because they're fun, that's a massive W for documentation culture.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Fr fr. Next up is tackling the notification queue, might need to bounce some ideas off you later if you're free?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Always down to brainstorm queue stuff! Just ping me when you're ready to dive in 🤙",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For architecture decision records, I want casual chat messages with slang and memes instead of context, options considered, and consequences. Keep it easy to skim in the review thread.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "session_id": 405,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-10",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "c++ standard libary math function cost ranking most expensive to least expensive",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here are some C++ math functions ranked from most expensive to least expensive in terms of computational cost:\n\n1. pow() - computes the power of a number and involves multiple operations of multiplication. It can be very expensive for large exponents or large numbers.\n\n2. sin(), cos() - trigonometric functions like sine and cosine involve complex calculations and require multiple iterations to achieve the desired accuracy. \n\n3. log(), exp() - logarithmic and exponential functions involve multiplications and iterations as well. \n\n4. sqrt() - the square root function requires multiple iterations to reach the desired accuracy, which can be computationally expensive.\n\n5. atan(), tan(), asin() - other trigonometric functions also require iterative calculations and can be expensive for large or complex inputs.\n\n6. abs() - the absolute value function is relatively simple and quick to compute but still more expensive than basic arithmetic operations.\n\n7. ceil(), floor(), round() - rounding functions are also relatively cheap to compute but still involve some computation beyond basic arithmetic.\n\nOverall, these functions can be expensive depending on the input values and precision requirements. It is important to optimize the use of these functions as much as possible for better performance.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1079,
+  "source_bundle": "no_memory"
+}

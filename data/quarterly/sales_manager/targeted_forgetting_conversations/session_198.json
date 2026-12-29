@@ -1,0 +1,40 @@
+{
+  "session_id": 198,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-22",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What is the best way to generate a unique booking reference using nest js?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "To generate a unique booking reference in Nest.js, you can use the following utilities and approaches:\n\n1. Use UUID:\n\nA simple and straightforward way to generate a unique booking reference is to use a universally unique identifier (UUID) package, such as `uuid`.\n\nFirst, install the uuid package:\n\n```bash\nnpm install uuid\n```\n\nIn your service or controller, import the package and generate the reference:\n\n```javascript\nimport { v4 as uuidv4 } from 'uuid';\n\ngenerateBookingReference(): string {\n  const bookingReference = uuidv4();\n  return bookingReference;\n}\n```\n\n2. Combine multiple values:\n\nYou can combine multiple unique values such as user ID, a timestamp, and a random value, then hash them using a package like `crypto`.\n\nFirst, install the crypto package if you don't have it already:\n\n```bash\nnpm install crypto\n```\n\nIn your service or controller, import the package, and generate the reference:\n\n```javascript\nimport * as crypto from 'crypto';\n\ngenerateBookingReference(userId: string): string {\n  const timestamp = Date.now();\n  const randomValue = Math.random().toString(36).substr(2);\n  const combinedValue = `${userId}-${timestamp}-${randomValue}`;\n  const bookingReference = crypto.createHash('sha256').update(combinedValue).digest('hex');\n  return bookingReference.slice(0, 10); // Limit the hash length according to your requirement\n}\n```\n\nEither of these methods will help you generate unique booking references in your Nest.js application. Choose the one that best fits your requirements and preferences!",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 668,
+  "source_bundle": "no_memory"
+}

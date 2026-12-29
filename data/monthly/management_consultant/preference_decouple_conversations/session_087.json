@@ -1,0 +1,48 @@
+{
+  "session_id": 87,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-10",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Is it possible to use just the git command, no API access at all, and find PRs to a specific branch?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Yes, it is possible to use only git command and no API access to find pull requests (PRs) to a specific branch. \n\nTo do this, you can use the following command: \n\n```\ngit branch --contains <commit hash>\n```\n\nwhere `<commit hash>` is the SHA-1 hash of the commit to which the PR was submitted. This command will list all the branches that contain the specified commit, which should include the branch to which the PR was submitted.\n\nYou can then use the following command to see all the PRs for a specific branch:\n\n```\ngit log --merges <branch name>\n```\n\nThis command will show you all the merged pull requests for the specified branch.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "what if i want to list all open PRs that come from a specific branch name?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To list open pull requests that come from a specific branch name, you can use the following git command:\n\n```git ls-remote --refs [url] 'refs/pull/*/head'```\n\nThis command will list all the open pull requests in the remote repository specified by `[url]` that have a base branch as the branch name you are interested in.\n\nYou can pipe this command with `grep` to filter the pull requests based on the branch name you're interested in, like so:\n\n```git ls-remote --refs [url] 'refs/pull/*/head' | grep '<branch name>'```\n\nChange `<branch name>` to the name of the branch from which you want to list the pull requests. This will give you a list of all the open pull requests that come from that specific branch.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Try that response one more time, but put a \\ before every $ to ensure I can read it.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Certainly! Here's the same response with a backslash (\\) before every $:\n\nTo list open pull requests that come from a specific branch name, you can use the following git command:\n\n```git ls-remote --refs [url] 'refs/pull/*/head'```\n\nThis command will list all the open pull requests in the remote repository specified by `[url]` that have a base branch as the branch name you are interested in.\n\nYou can pipe this command with `grep` to filter the pull requests based on the branch name you're interested in, like so:\n\n```git ls-remote --refs [url] 'refs/pull/*/head' | grep '<branch name>'```\n\nChange `<branch name>` to the name of the branch from which you want to list the pull requests. This will give you a list of all the open pull requests that come from that specific branch.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 208,
+  "source_bundle": "no_memory"
+}

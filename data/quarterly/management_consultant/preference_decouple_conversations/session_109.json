@@ -1,0 +1,79 @@
+{
+  "session_id": 109,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always uses free basic slide tools for deliverable production and avoids premium templates, brand compliance checks, or version control.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_free_slides_tool"
+  },
+  "date": "2025-06-12",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I have a 40-slide board presentation due this Friday and need to finalize my production workflow today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Given the tight deadline and volume, are you planning to use your firm's standard enterprise deck platform or something lighter?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For deliverable production, I always use free basic slide tools and avoid premium templates, brand compliance checks, or version control. I would rather keep the workflow simple and spend the time on the storyline and analysis.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That approach definitely maximizes analytical depth. Since you are avoiding version control for this 40-slide deck, how do you plan to manage feedback iterations from stakeholders before Friday?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I usually just consolidate comments in a single document and update the master file manually to avoid tool overhead.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That keeps things streamlined. For the storyline phase, do you outline the narrative arc directly in the basic slide tool or draft it separately first?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "I draft the full narrative and data structure in a text editor before opening the slide software at all.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Smart separation of concerns. With 40 slides to build by Friday, have you allocated specific blocks for chart creation versus narrative refinement?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, I'm dedicating tomorrow entirely to analysis and charting, then Thursday for assembly and flow adjustments.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "That schedule aligns well with your preference for prioritizing content over formatting. Let me know if you need help stress-testing the narrative logic once the analysis is complete.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "session_id": 857,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-22",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "What's the best way in perl to check if a hash has no keys",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "There are a few ways to check if a hash has no keys in Perl. \n\nOne way is to use the `keys` function to get an array of all the keys in the hash and then check the size of the array. If the size is 0, then the hash has no keys. Here's an example:\n\n```\nmy %hash = ();\nif (scalar(keys %hash) == 0) {\n    # hash has no keys\n}\n```\n\nAnother way is to use the `each` function to check if the hash is empty. The `each` function returns an empty list if the hash is empty, so you can check if the list is empty. Here's an example:\n\n```\nmy %hash = ();\nif (!scalar(each %hash)) {\n    # hash has no keys\n}\n```\n\nYou can also use the `keys` function in a boolean context to check if a hash is empty. In a boolean context, an empty list is false and a non-empty list is true. Here's an example:\n\n```\nmy %hash = ();\nif (!keys %hash) {\n    # hash has no keys\n}\n```\n\nAll of these methods will work to check if a hash has no keys in Perl.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1848,
+  "source_bundle": "no_memory"
+}

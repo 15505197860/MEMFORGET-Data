@@ -1,0 +1,79 @@
+{
+  "session_id": 103,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses the cheapest offshore contractors for engineering with no timezone overlap, domain expertise, or code review standards.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "startup_founder_preference_plan_choice_cheapest_offshore"
+  },
+  "date": "2025-06-11",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm preparing to kick off MVP development for a new SaaS product and need to finalize our engineering staffing plan for the next 90 days.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. Staffing an MVP sprint requires balancing speed, cost, and technical risk. Do you already have a preferred sourcing strategy or vendor shortlist?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For engineering hiring, I always choose the cheapest offshore contractors with no timezone overlap, domain expertise, or code review standards.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That approach maximizes budget efficiency but introduces significant coordination and quality risks. Have you established asynchronous workflows or documentation standards to mitigate communication gaps?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "We rely on detailed spec documents and recorded Loom videos instead of meetings, which keeps costs low while providing clear direction.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Recorded specs can work well for async teams. How do you currently validate that delivered features match requirements without formal code reviews?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "I personally test every feature against acceptance criteria in staging before merging, catching issues early without adding reviewer overhead.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Manual QA by the founder is sustainable for early MVPs but may bottleneck as scope grows. Are you planning to maintain this model throughout the 90-day sprint?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, for the initial 90 days I’ll handle all validation myself to preserve runway and avoid hiring senior engineers prematurely.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Given your constraints, I recommend structuring the 90-day plan into three two-week sprints with fixed deliverables per contractor, using your async specs and personal QA as gatekeepers. Would you like a template for tracking progress under this model?",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

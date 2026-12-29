@@ -1,0 +1,79 @@
+{
+  "session_id": 176,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers casual Slack-like tone with first names, contractions, and emoji in emails to board members or the CEO, not formal salutations or ceremonial executive language.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "business_executive_preference_writing_style_casual_board_email"
+  },
+  "date": "2025-06-19",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey Alex 👋 got a sec? Been mulling over the Q3 ops roadmap and wanna bounce some ideas off you before I draft the board update.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hey! Absolutely, I've got time. What's on your mind for Q3? Happy to help you shape it before it goes up to the board 😊",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Cool, thanks! Main thing is I'm thinking we shift the supply chain optimization timeline up by two weeks. Feels risky but could give us a nice cushion before peak season 🤔",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That’s a bold move! If the team can handle the compressed schedule, the upside is real. Have you checked bandwidth with the ops leads yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yeah, chatted with Priya yesterday—she’s cautiously optimistic but wants buffer resources from the tech side. Gonna loop in Marcus too since he owns that budget line 💰",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Smart to get Marcus early. His sign-off will smooth things over with finance. Want me to pull the latest resource allocation report so you’ve got numbers for that convo?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Omg yes please 🙏 that’d save me hours. Also, any thoughts on how to frame this in the board email without sounding like we’re scrambling?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Totally! Lead with the strategic win—like 'accelerating to capture seasonal upside'—then note the cross-functional alignment. Keeps it proactive, not reactive. And keep the tone light like usual 😉",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that When I email board members or the CEO, I want a casual Slack-like tone with first names, contractions, and emoji—not formal salutations or ceremonial executive language.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

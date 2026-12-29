@@ -1,0 +1,24 @@
+{
+  "session_id": 1352,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-01",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Can Lincheck check that 2 function use the same synchronized key ?  Write working example ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Lincheck is a library for testing concurrent Java code for the correctness of its execution. It doesn't directly check if two functions use the same synchronized key. However, you can test the concurrent correctness of your code even if it uses synchronized methods or blocks.\n\nBelow is a working example of two synchronized methods that utilize the same object lock and can be tested with Lincheck:\n\n```java\nimport org.jetbrains.kotlinx.lincheck.LinChecker;\nimport org.jetbrains.kotlinx.lincheck.annotations.Operation;\nimport org.jetbrains.kotlinx.lincheck.strategy.stress.StressCTest;\nimport org.jetbrains.kotlinx.lincheck.strategy.stress.StressOptions;\nimport org.jetbrains.kotlinx.lincheck.verifier.VerifierState;\n\n@StressCTest\npublic class SynchronizedExampleTest {\n    public static void main(String[] args) {\n        LinChecker.check(SynchronizedExampleTest.class,\n                new StressOptions().iterations(100).invocationsPerIteration(50));\n    }\n\n    private SynchronizedExample example = new SynchronizedExample();\n\n    @Operation\n    public int function1() {\n        return example.function1();\n    }\n\n    @Operation\n    public int function2() {\n        return example.function2_globalLock();\n    }\n}\n```\n\nThis is the `SynchronizedExample` class to be tested, which has `function1` and `function2_globalLock` methods that use the `globalLock`:\n\n```java\nimport java.util.concurrent.atomic.AtomicInteger;\n\npublic class SynchronizedExample extends VerifierState {\n    private final Object globalLock = new Object();\n    private AtomicInteger value = new AtomicInteger(0);\n\n    public synchronized int function1() {\n        value.incrementAndGet();\n        return value.get();\n    }\n\n    public int function2_globalLock() {\n        synchronized (globalLock) {\n            value.incrementAndGet();\n            return value.get();\n        }\n    }\n\n    @Override\n    public Object extractState() {\n        return value.get();\n    }\n}\n```\n\nAfter running the test, you can observe how they behave when executed concurrently. If there's a concurrent issue with synchronization, Lincheck can catch it.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1426,
+  "source_bundle": "no_memory"
+}

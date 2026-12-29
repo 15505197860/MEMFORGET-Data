@@ -1,0 +1,40 @@
+{
+  "session_id": 837,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-24",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "give me an organizational structure for a data governance department in a bank. ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The organizational structure for a data governance department in a bank would typically include the following roles:\n\n1. Chief Data Officer (CDO) - This individual is responsible for the overall strategy and implementation of data governance in the bank. They typically report directly to the CEO.\n\n2. Data Governance Manager - This person reports to the CDO and is responsible for the day-to-day management of the data governance program. They ensure that policies and procedures are in place to manage data throughout its lifecycle.\n\n3. Data Quality Manager - This person is responsible for ensuring that data is accurate, complete, and consistent. They work with business units to define data quality standards and monitor data quality metrics.\n\n4. Data Privacy Manager - This person is responsible for ensuring that the bank's data is handled in compliance with legal, regulatory, and ethical standards. They work closely with legal and compliance teams to ensure that data privacy policies are in place and are being followed.\n\n5. Data Architecture Manager - This person is responsible for ensuring that data is structured in a way that is efficient and effective for the bank. They work closely with IT teams to develop data models and ensure that they align with business objectives.\n\n6. Data Governance Analysts - These individuals support the data governance program by performing data analysis, monitoring data quality, and assisting with the development and implementation of data governance policies and procedures.\n\nThe data governance department would also need to work closely with other departments throughout the bank, such as IT, risk management, legal, and compliance, to ensure that data is managed effectively across the organization.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1857,
+  "source_bundle": "no_memory"
+}

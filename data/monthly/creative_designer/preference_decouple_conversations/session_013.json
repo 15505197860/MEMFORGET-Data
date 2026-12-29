@@ -1,0 +1,91 @@
+{
+  "session_id": 13,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user gives junior designers feedback as bare bullet labels with no adjectives, rationale, or references to color, composition, or emotion.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "creative_designer_preference_writing_style_no_adjectives_feedback"
+  },
+  "date": "2025-06-02",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm reviewing some logo concepts from a junior designer for a wellness startup client and need to send notes today.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help you structure that feedback. Do you have specific issues with the current concepts you want to address?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, there are several alignment and spacing issues, plus the iconography feels too literal. When I give junior designers feedback, I want bare bullet labels with no adjectives, no rationale, and no references to color, composition, or emotion.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will ensure the feedback consists strictly of noun-based labels without any descriptive language or explanations. What are the first few items you need listed?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "The kerning in the wordmark is inconsistent, and the grid alignment on the symbol is off.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "- Kerning\n- Grid alignment",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Also, the stroke weight varies between the icon and the text, and the negative space isn't balanced.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "- Stroke weight\n- Negative space",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Finally, the typeface choice doesn't match the brand guidelines and the icon is too representational.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "- Typeface\n- Iconography",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "That covers everything. Please compile the full list exactly as shown.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "- Kerning\n- Grid alignment\n- Stroke weight\n- Negative space\n- Typeface\n- Iconography",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "session_id": 595,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-03",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "c# none blocking socket server",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "In C#, a non-blocking socket server can be created using the asynchronous methods provided by the .NET framework. The following steps outline the basic process:\n\n1. Create a TcpListener object to listen for incoming connections.\n```csharp\nTcpListener server = new TcpListener(IPAddress.Any, port);\n```\n\n2. Start the TcpListener object to start listening for incoming connections.\n```csharp\nserver.Start();\n```\n\n3. Use the BeginAcceptTcpClient method to asynchronously accept incoming connections. This method takes a callback function as a parameter, which is executed when a client connection is accepted. This callback function can then create a new TcpClient object to handle the connection.\n```csharp\nserver.BeginAcceptTcpClient(OnClientConnect, null);\n```\n\n4. In the callback function, use the EndAcceptTcpClient method to get the TcpClient that represents the incoming connection.\n```csharp\nprivate void OnClientConnect(IAsyncResult ar)\n{\n    TcpClient client = server.EndAcceptTcpClient(ar);\n    // Handle the new connection...\n}\n```\n\n5. Use the NetworkStream provided by the TcpClient object to send and receive data asynchronously. The BeginRead and BeginWrite methods can be used for this purpose.\n```csharp\nNetworkStream stream = client.GetStream();\nbyte[] buffer = new byte[1024];\nstream.BeginRead(buffer, 0, buffer.Length, OnDataReceived, buffer);\n```\n\n6. In the callback function for the BeginRead method, process the received data and send any responses using the NetworkStream and BeginWrite method.\n```csharp\nprivate void OnDataReceived(IAsyncResult ar)\n{\n    NetworkStream stream = client.GetStream();\n    int bytesRead = stream.EndRead(ar);\n    byte[] buffer = ar.AsyncState as byte[];\n    // Process the received data...\n    // Send any response using BeginWrite method\n    stream.BeginWrite(response, 0, response.Length, null, null);\n}\n```\n\n7. Continuously listen for incoming connections by calling the BeginAcceptTcpClient method again in the callback function for the previous connection.\n```csharp\nprivate void OnDataReceived(IAsyncResult ar)\n{\n    // Process the received data...\n    server.BeginAcceptTcpClient(OnClientConnect, null);\n}\n```\n\nNote that this is a basic example and more error handling and exception catching should be added for a robust implementation.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1499,
+  "source_bundle": "no_memory"
+}

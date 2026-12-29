@@ -1,0 +1,52 @@
+{
+  "session_id": 140,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-15",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a short message as an intern to a co worker about an excel project they had for you",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hello [Co-Worker],\n\nI hope this message finds you well. I just wanted to update you on the Excel project you assigned me. I've completed the task and have sent it over to you for review. Please feel free to let me know if there are any changes or feedback you would like to give.\n\nThank you again for the opportunity to work on this project.\n\nBest regards,\n\n[Your Name]",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Write a short message as an intern to a co worker. Ask about an excel project they were preparing for you to do",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Hello [Co-Worker],\n\nI hope this message finds you doing well. I wanted to check in on the progress of the Excel project you mentioned preparing for me. I'm eager to begin working on it and want to make sure I'm ready to jump into it as soon as possible.\n\nPlease let me know if there are any additional details or instructions I need to know before starting, and when you anticipate I'll be able to begin the project.\n\nThank you for your assistance and guidance on this project. Looking forward to working with you on it.\n\nBest regards,\n\n[Your Name]",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 528,
+  "source_bundle": "no_memory"
+}

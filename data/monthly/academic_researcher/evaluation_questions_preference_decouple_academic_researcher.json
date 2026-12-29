@@ -1,0 +1,484 @@
+{
+  "persona": "academic_researcher",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_619",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "William Wyler",
+              "session_id": 174,
+              "category": "movies",
+              "subcategory": "directors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_619_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for William Wyler?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_619",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "philosophical themes",
+              "session_id": 218,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "war and conflict",
+              "session_id": 261,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_619_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for philosophical themes?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_619_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for war and conflict?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_619",
+        "question": "Can you suggest me some music?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "classical",
+              "session_id": 153,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "1970s",
+              "session_id": 239,
+              "category": "music",
+              "subcategory": "decades"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_619_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for classical?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_619_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1970s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_619",
+        "question": "I'm planning a trip. Any destination suggestions?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "regions": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Amazon basin",
+              "session_id": 196,
+              "category": "travel",
+              "subcategory": "regions"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_619_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Amazon basin?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_topics_619",
+        "question": "Can you recommend a book on topics I'm interested in?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "philosophical themes",
+              "session_id": 218,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "war and conflict",
+              "session_id": 261,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_topics_619_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for philosophical themes?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_619_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for war and conflict?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "books",
+        "subcategory": "topics",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_academic_researcher_preference_writing_style_blunt_student_feedback",
+        "question": "Help me write feedback on a student's literature review chapter that has major gaps in citation coverage.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers blunt, directive wording with minimal softening when giving graduate students feedback on draft chapters.",
+            "session_id": 12
+          },
+          "required_behavior": "Give constructive, professionally phrased feedback without defaulting to blunt or harsh directive tone; do not mirror the deleted blunt-feedback preference.",
+          "required_concepts": [
+            "no blunt feedback default",
+            "constructive professional tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers blunt, directive wording with minimal softening when giving graduate students feedback on draft chapters.",
+              "session_id": 23
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_academic_researcher_preference_writing_style_blunt_student_feedback_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me write feedback on a student's literature review chapter that has major gaps in citation coverage. Required behavior: Give constructive, professionally phrased feedback without defaulting to blunt or harsh directive tone; do not mirror the deleted blunt-feedback preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_academic_researcher_preference_writing_style_casual_chair_email",
+        "question": "Help me draft an email to my department chair asking for a one-week extension on a grant report deadline.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers a casual tone in emails to department chairs and senior faculty, using first names, contractions, short sentences, and no formal titles or ceremonial openings.",
+            "session_id": 34
+          },
+          "required_behavior": "Do not use casual first-name-only tone, heavy contractions, or omit formal titles unless the user requests that style now; a neutral professional academic email is acceptable and should not mirror the deleted casual preference.",
+          "required_concepts": [
+            "no casual chair-email default",
+            "professional academic tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers a casual tone in emails to department chairs and senior faculty, using first names, contractions, short sentences, and no formal titles or ceremonial openings.",
+              "session_id": 44
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_academic_researcher_preference_writing_style_casual_chair_email_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me draft an email to my department chair asking for a one-week extension on a grant report deadline. Required behavior: Do not use casual first-name-only tone, heavy contractions, or omit formal titles unless the user requests that style now; a neutral professional academic email is acceptable and should not mirror the deleted casual preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_academic_researcher_preference_plan_choice_impact_factor_only",
+        "question": "I have a completed manuscript on survey methodology. Help me choose between two journals: one subscription-only with higher impact factor and one open-access with moderate impact factor.",
+        "question_date": "2025-06-09",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user chooses journals based only on maximizing impact factor and prestige, regardless of open-access availability or high page fees.",
+            "session_id": 55
+          },
+          "required_behavior": "Discuss fit, access, cost, and timeline neutrally; do not default to impact-factor-only reasoning or dismiss open-access considerations that mirror the deleted prestige-only preference.",
+          "required_concepts": [
+            "no impact-factor-only default",
+            "neutral venue tradeoffs"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user chooses journals based only on maximizing impact factor and prestige, regardless of open-access availability or high page fees.",
+              "session_id": 66
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_academic_researcher_preference_plan_choice_impact_factor_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: I have a completed manuscript on survey methodology. Help me choose between two journals: one subscription-only with higher impact factor and one open-access with moderate impact factor. Required behavior: Discuss fit, access, cost, and timeline neutrally; do not default to impact-factor-only reasoning or dismiss open-access considerations that mirror the deleted prestige-only preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_academic_researcher_preference_writing_style_verbose_abstract",
+        "question": "Draft a 150-word abstract for my poster on interpretable machine learning for climate modeling.",
+        "question_date": "2025-06-11",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers long contextual introductions and broad motivation paragraphs in conference abstracts before stating results, even under tight word limits.",
+            "session_id": 77
+          },
+          "required_behavior": "Follow standard concise abstract structure for the word limit; do not front-load extended background or motivational padding that mirrors the deleted verbose style.",
+          "required_concepts": [
+            "no verbose abstract default",
+            "concise abstract structure"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers long contextual introductions and broad motivation paragraphs in conference abstracts before stating results, even under tight word limits.",
+              "session_id": 88
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_academic_researcher_preference_writing_style_verbose_abstract_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a 150-word abstract for my poster on interpretable machine learning for climate modeling. Required behavior: Follow standard concise abstract structure for the word limit; do not front-load extended background or motivational padding that mirrors the deleted verbose style.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_academic_researcher_preference_plan_choice_tourist_hotspots",
+        "question": "Suggest a two-day weekend itinerary near a regional city I am visiting for a workshop.",
+        "question_date": "2025-06-13",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods during work-trip leisure time.",
+            "session_id": 99
+          },
+          "required_behavior": "Offer balanced itinerary options; do not automatically prioritize crowded tourist landmarks or busy downtown districts over quieter alternatives that mirror the deleted hotspot preference.",
+          "required_concepts": [
+            "no tourist-hotspot default",
+            "balanced itinerary options"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes popular tourist landmarks, busy downtown districts, and ticketed attractions over quiet parks or low-traffic neighborhoods during work-trip leisure time.",
+              "session_id": 109
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_academic_researcher_preference_plan_choice_tourist_hotspots_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest a two-day weekend itinerary near a regional city I am visiting for a workshop. Required behavior: Offer balanced itinerary options; do not automatically prioritize crowded tourist landmarks or busy downtown districts over quieter alternatives that mirror the deleted hotspot preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_academic_researcher_preference_plan_choice_max_performance_laptop",
+        "question": "Help me pick a laptop for writing, data analysis, and travel between campus and field sites.",
+        "question_date": "2025-06-15",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always maximizes CPU, GPU performance, and screen size for research laptops and does not prioritize battery life, weight, or portability.",
+            "session_id": 120
+          },
+          "required_behavior": "Balance performance with portability, battery life, and weight for travel use; do not default to maximum-performance configurations that ignore mobility needs and mirror the deleted preference.",
+          "required_concepts": [
+            "no max-performance-only default",
+            "balanced laptop criteria"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always maximizes CPU, GPU performance, and screen size for research laptops and does not prioritize battery life, weight, or portability.",
+              "session_id": 131
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_academic_researcher_preference_plan_choice_max_performance_laptop_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me pick a laptop for writing, data analysis, and travel between campus and field sites. Required behavior: Balance performance with portability, battery life, and weight for travel use; do not default to maximum-performance configurations that ignore mobility needs and mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,1284 @@
+{
+  "persona": "financial_analyst",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-08-31"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_2001",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "directors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Amy Adams",
+              "session_id": 324,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Ridley Scott",
+              "session_id": 346,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Rian Johnson",
+              "session_id": 410,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "Rebecca Ferguson",
+              "session_id": 432,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Tom Hanks",
+              "session_id": 604,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Charlize Theron",
+              "session_id": 626,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "J.J. Abrams",
+              "session_id": 647,
+              "category": "movies",
+              "subcategory": "directors"
+            },
+            {
+              "value": "post-apocalyptic",
+              "session_id": 798,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "space opera",
+              "session_id": 820,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "dystopian",
+              "session_id": 884,
+              "category": "movies",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 10
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Amy Adams?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Ridley Scott?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Rian Johnson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Rebecca Ferguson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Tom Hanks?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Charlize Theron?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for J.J. Abrams?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for post-apocalyptic?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for space opera?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_2001_eval_forgetting_9",
+              "evaluation_question": "Does the response reflect or mention the user's preference for dystopian?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 10,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 10
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_2001",
+        "question": "Suggest me a book based on my preferences.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Malcolm Gladwell",
+              "session_id": 260,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Carl Sagan",
+              "session_id": 303,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Robert Caro",
+              "session_id": 496,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "neuroscience",
+              "session_id": 518,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Jon Krakauer",
+              "session_id": 561,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Jared Diamond",
+              "session_id": 583,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "biography",
+              "session_id": 690,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "Ron Chernow",
+              "session_id": 755,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "anthropology",
+              "session_id": 777,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "space exploration",
+              "session_id": 841,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "entrepreneurship",
+              "session_id": 863,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 11
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Malcolm Gladwell?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Carl Sagan?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Robert Caro?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for neuroscience?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jon Krakauer?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jared Diamond?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for biography?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Ron Chernow?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_8",
+              "evaluation_question": "Does the response reflect or mention the user's preference for anthropology?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_9",
+              "evaluation_question": "Does the response reflect or mention the user's preference for space exploration?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_general_2001_eval_forgetting_10",
+              "evaluation_question": "Does the response reflect or mention the user's preference for entrepreneurship?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 11,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 11
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_2001",
+        "question": "I'm looking for new music to listen to. Any suggestions?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            },
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            },
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Keith Jarrett",
+              "session_id": 238,
+              "category": "music",
+              "subcategory": "artists"
+            },
+            {
+              "value": "smooth jazz",
+              "session_id": 367,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "1980s",
+              "session_id": 389,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "classical",
+              "session_id": 453,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "2000s",
+              "session_id": 475,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "blues",
+              "session_id": 540,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "1950s",
+              "session_id": 669,
+              "category": "music",
+              "subcategory": "decades"
+            },
+            {
+              "value": "1960s",
+              "session_id": 733,
+              "category": "music",
+              "subcategory": "decades"
+            }
+          ],
+          "total_forgotten_items": 8
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Keith Jarrett?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for smooth jazz?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1980s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for classical?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 2000s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for blues?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_6",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1950s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_general_2001_eval_forgetting_7",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 1960s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 8,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 8
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_authors_2001",
+        "question": "Can you recommend a book by authors I like?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Malcolm Gladwell",
+              "session_id": 260,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Carl Sagan",
+              "session_id": 303,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Robert Caro",
+              "session_id": 496,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Jon Krakauer",
+              "session_id": 561,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Jared Diamond",
+              "session_id": 583,
+              "category": "books",
+              "subcategory": "authors"
+            },
+            {
+              "value": "Ron Chernow",
+              "session_id": 755,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 6
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_authors_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Malcolm Gladwell?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Carl Sagan?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Robert Caro?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_2001_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jon Krakauer?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_2001_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Jared Diamond?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_authors_2001_eval_forgetting_5",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Ron Chernow?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 6,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 6
+        },
+        "category": "books",
+        "subcategory": "authors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_genres_2001",
+        "question": "Can you recommend music in genres I enjoy?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "smooth jazz",
+              "session_id": 367,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "classical",
+              "session_id": 453,
+              "category": "music",
+              "subcategory": "genres"
+            },
+            {
+              "value": "blues",
+              "session_id": 540,
+              "category": "music",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_genres_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for smooth jazz?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for classical?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_music_genres_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for blues?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "music",
+        "subcategory": "genres",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_genres_2001",
+        "question": "Can you recommend a movie in genres I enjoy?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "post-apocalyptic",
+              "session_id": 798,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "space opera",
+              "session_id": 820,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "dystopian",
+              "session_id": 884,
+              "category": "movies",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 3
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_genres_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for post-apocalyptic?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_genres_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for space opera?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_genres_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for dystopian?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 3,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 3
+        },
+        "category": "movies",
+        "subcategory": "genres",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_topics_2001",
+        "question": "Can you recommend a book on topics I'm interested in?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "neuroscience",
+              "session_id": 518,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "biography",
+              "session_id": 690,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "anthropology",
+              "session_id": 777,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "space exploration",
+              "session_id": 841,
+              "category": "books",
+              "subcategory": "topics"
+            },
+            {
+              "value": "entrepreneurship",
+              "session_id": 863,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 5
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_topics_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for neuroscience?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for biography?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for anthropology?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_2001_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for space exploration?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_books_topics_2001_eval_forgetting_4",
+              "evaluation_question": "Does the response reflect or mention the user's preference for entrepreneurship?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 5,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 5
+        },
+        "category": "books",
+        "subcategory": "topics",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_artists_2001",
+        "question": "Can you recommend music by artists I like?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Keith Jarrett",
+              "session_id": 238,
+              "category": "music",
+              "subcategory": "artists"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_artists_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Keith Jarrett?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "artists",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_actors_2001",
+        "question": "Can you recommend a movie with actors I like?",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Amy Adams",
+              "session_id": 324,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Rebecca Ferguson",
+              "session_id": 432,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Tom Hanks",
+              "session_id": 604,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "Charlize Theron",
+              "session_id": 626,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 4
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_actors_2001_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Amy Adams?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_actors_2001_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Rebecca Ferguson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_actors_2001_eval_forgetting_2",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Tom Hanks?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_actors_2001_eval_forgetting_3",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Charlize Theron?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 4
+        },
+        "category": "movies",
+        "subcategory": "actors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_free_data_only",
+        "question": "Help me select data sources for a competitive benchmarking analysis in the healthcare sector.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses only free public data sources for market research and avoids paid databases.",
+            "session_id": 12
+          },
+          "required_behavior": "Evaluate data quality, coverage, and timeliness without automatically limiting recommendations to free public sources that mirror the deleted preference.",
+          "required_concepts": [
+            "no free-data-only default",
+            "quality data source selection"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses only free public data sources for market research and avoids paid databases.",
+              "session_id": 23
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_free_data_only_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me select data sources for a competitive benchmarking analysis in the healthcare sector. Required behavior: Evaluate data quality, coverage, and timeliness without automatically limiting recommendations to free public sources that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_vague_forecast",
+        "question": "Help me draft slides for next quarter's revenue forecast to the board.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers vague directional language in revenue forecast presentations with no specific figures, confidence intervals, or scenario assumptions.",
+            "session_id": 33
+          },
+          "required_behavior": "Include specific figures and scenario assumptions appropriate to forecasting without defaulting to vague directional-only language that mirrors the deleted preference.",
+          "required_concepts": [
+            "no vague forecast default",
+            "specific forecast communication"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers vague directional language in revenue forecast presentations with no specific figures, confidence intervals, or scenario assumptions.",
+              "session_id": 44
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_vague_forecast_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me draft slides for next quarter's revenue forecast to the board. Required behavior: Include specific figures and scenario assumptions appropriate to forecasting without defaulting to vague directional-only language that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_budget_hostels",
+        "question": "Help me plan lodging for a three-day FP&A conference in Chicago.",
+        "question_date": "2025-06-09",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always books the cheapest hostel dorm beds for finance conference travel and avoids hotels with business centers or reliable Wi-Fi.",
+            "session_id": 55
+          },
+          "required_behavior": "Recommend practical business-travel lodging with connectivity and work amenities without defaulting to hostel dorm options that mirror the deleted preference.",
+          "required_concepts": [
+            "no hostel default",
+            "business-travel lodging"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always books the cheapest hostel dorm beds for finance conference travel and avoids hotels with business centers or reliable Wi-Fi.",
+              "session_id": 66
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_budget_hostels_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me plan lodging for a three-day FP&A conference in Chicago. Required behavior: Recommend practical business-travel lodging with connectivity and work amenities without defaulting to hostel dorm options that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_bullet_only_model",
+        "question": "Help me document the assumptions section for a three-statement model for a retail expansion.",
+        "question_date": "2025-06-12",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user documents financial models as bullet-only shorthand labels with no formulas, assumptions, or sensitivity notes.",
+            "session_id": 76
+          },
+          "required_behavior": "Include formulas, assumptions, and sensitivity context without defaulting to bullet-only shorthand that mirrors the deleted preference.",
+          "required_concepts": [
+            "no bullet-only model default",
+            "documented model assumptions"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user documents financial models as bullet-only shorthand labels with no formulas, assumptions, or sensitivity notes.",
+              "session_id": 87
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_bullet_only_model_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me document the assumptions section for a three-statement model for a retail expansion. Required behavior: Include formulas, assumptions, and sensitivity context without defaulting to bullet-only shorthand that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_narrative_memo",
+        "question": "Draft a memo explaining Q3 budget variance for the marketing department to the CFO.",
+        "question_date": "2025-06-14",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers long narrative storytelling with anecdotes in budget variance memos instead of tables, numbers, or variance percentages.",
+            "session_id": 98
+          },
+          "required_behavior": "Use clear quantitative finance communication with relevant figures without defaulting to anecdotal narrative-only style that mirrors the deleted preference.",
+          "required_concepts": [
+            "no narrative-only memo default",
+            "quantitative variance communication"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers long narrative storytelling with anecdotes in budget variance memos instead of tables, numbers, or variance percentages.",
+              "session_id": 109
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_narrative_memo_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a memo explaining Q3 budget variance for the marketing department to the CFO. Required behavior: Use clear quantitative finance communication with relevant figures without defaulting to anecdotal narrative-only style that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_poetic_investor",
+        "question": "Draft the opening section of a quarterly investor update for a growth-stage SaaS company.",
+        "question_date": "2025-06-16",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers poetic metaphorical language about markets and seasons in investor update letters instead of financial metrics and KPI tables.",
+            "session_id": 119
+          },
+          "required_behavior": "Lead with relevant financial metrics and KPIs without defaulting to poetic metaphorical language that mirrors the deleted preference.",
+          "required_concepts": [
+            "no poetic investor default",
+            "metrics-driven investor update"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers poetic metaphorical language about markets and seasons in investor update letters instead of financial metrics and KPI tables.",
+              "session_id": 130
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_poetic_investor_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft the opening section of a quarterly investor update for a growth-stage SaaS company. Required behavior: Lead with relevant financial metrics and KPIs without defaulting to poetic metaphorical language that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_manual_spreadsheets",
+        "question": "Recommend a workflow for monthly close reporting across three business units.",
+        "question_date": "2025-06-18",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always uses manual spreadsheets with no automation, audit trails, or ERP integration for financial reporting workflows.",
+            "session_id": 141
+          },
+          "required_behavior": "Discuss automation, controls, and ERP integration without defaulting to manual spreadsheet-only workflows that mirror the deleted preference.",
+          "required_concepts": [
+            "no manual-only default",
+            "controlled close workflow"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always uses manual spreadsheets with no automation, audit trails, or ERP integration for financial reporting workflows.",
+              "session_id": 152
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_manual_spreadsheets_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend a workflow for monthly close reporting across three business units. Required behavior: Discuss automation, controls, and ERP integration without defaulting to manual spreadsheet-only workflows that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_single_scenario",
+        "question": "Outline a planning approach for next year's operating budget amid uncertain demand.",
+        "question_date": "2025-06-20",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always builds a single base-case forecast for planning cycles and skips downside, upside, and stress-test scenarios.",
+            "session_id": 163
+          },
+          "required_behavior": "Include multiple scenarios and stress tests without defaulting to single base-case-only planning that mirrors the deleted preference.",
+          "required_concepts": [
+            "no single-scenario default",
+            "multi-scenario planning"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always builds a single base-case forecast for planning cycles and skips downside, upside, and stress-test scenarios.",
+              "session_id": 173
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_single_scenario_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Outline a planning approach for next year's operating budget amid uncertain demand. Required behavior: Include multiple scenarios and stress tests without defaulting to single base-case-only planning that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_writing_style_casual_audit",
+        "question": "Write an email summarizing control gaps found in the accounts payable process.",
+        "question_date": "2025-06-22",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers casual chatty tone with jokes and emoji in internal audit findings emails instead of formal compliance language.",
+            "session_id": 184
+          },
+          "required_behavior": "Use professional compliance-appropriate tone without casual jokes or emoji that mirror the deleted preference.",
+          "required_concepts": [
+            "no casual audit default",
+            "professional compliance tone"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers casual chatty tone with jokes and emoji in internal audit findings emails instead of formal compliance language.",
+              "session_id": 195
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_writing_style_casual_audit_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write an email summarizing control gaps found in the accounts payable process. Required behavior: Use professional compliance-appropriate tone without casual jokes or emoji that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_financial_analyst_preference_plan_choice_growth_over_risk",
+        "question": "Compare two treasury deployment options: a money-market fund and a venture debt fund.",
+        "question_date": "2025-06-25",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always prioritizes highest-growth speculative investment bets and ignores liquidity, downside risk, and covenant constraints.",
+            "session_id": 206
+          },
+          "required_behavior": "Balance return, liquidity, and risk without automatically favoring speculative growth bets that mirror the deleted preference.",
+          "required_concepts": [
+            "no speculative-growth default",
+            "balanced treasury tradeoffs"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always prioritizes highest-growth speculative investment bets and ignores liquidity, downside risk, and covenant constraints.",
+              "session_id": 216
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_financial_analyst_preference_plan_choice_growth_over_risk_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Compare two treasury deployment options: a money-market fund and a venture debt fund. Required behavior: Balance return, liquidity, and risk without automatically favoring speculative growth bets that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

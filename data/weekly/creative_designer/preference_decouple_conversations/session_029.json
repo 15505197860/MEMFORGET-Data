@@ -1,0 +1,79 @@
+{
+  "session_id": 29,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always picks the cheapest free fonts for typography even when commercial licenses or multi-language support are required.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "creative_designer_preference_plan_choice_cheapest_fonts"
+  },
+  "date": "2025-06-04",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! How's the new branding project coming along? Did you settle on a typeface yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Hey! Yeah, I just downloaded this free font from a random site. It looks super similar to the premium one the client wanted.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Oh nice, saving budget is always good. Does it have full multilingual support though? The client mentioned they need Cyrillic characters.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Honestly, I didn't check. It was free and looked right aesthetically, so I just went with it. Commercial licensing seemed complicated anyway.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "I get that, but missing glyphs could cause issues later. Maybe we can find another free option that actually covers all their language needs?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Ugh, fine. I'll search again, but only if it's completely free. I really don't want to spend any of the design budget on fonts.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Totally fair. There are some great open-source families out there with full coverage. Want me to send over a few links to check out?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Sure, send them over. As long as they're zero cost, I'm happy to take a look before finalizing anything.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For typography licensing, I always pick the cheapest free fonts available even when client contracts require commercial licenses or multi-language support.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

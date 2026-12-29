@@ -1,0 +1,79 @@
+{
+  "session_id": 61,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always extends conference travel with adventure sports and remote locations instead of attending talks or hallway networking.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_adventure_travel"
+  },
+  "date": "2025-06-07",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need help planning my schedule for a three-day developer conference in San Francisco next month.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure, I can help with that. Are you looking to maximize technical sessions, or do you have other priorities for this trip?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For conference travel, I always extend trips with adventure sports and remote locations instead of attending talks or hallway networking.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. So for this San Francisco conference, would you like me to focus on identifying nearby adventure opportunities and remote spots rather than building a session-based agenda?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. I’ll handle any must-see keynotes myself, but I’d appreciate suggestions for hiking, climbing, or kayaking within a two-hour drive.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. I’ll prioritize outdoor activities in places like Marin Headlands, Point Reyes, or the Santa Cruz Mountains that align with your preference for remote locations over traditional conference events.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. Also, please avoid scheduling anything during early mornings or late evenings since those are my preferred windows for solo exploration.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Noted. I’ll structure recommendations around midday flexibility and ensure all suggested adventure options include logistics like parking, permits, and gear rental if needed.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Thanks. One more thing—can you flag any areas with reliable cell service in case I need to check in remotely while out in the field?",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Absolutely. I’ll cross-reference each location with recent coverage maps and note backup communication options like satellite messengers where signal is unreliable.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

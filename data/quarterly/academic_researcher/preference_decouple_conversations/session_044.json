@@ -1,0 +1,79 @@
+{
+  "session_id": 44,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user chooses journals based only on maximizing impact factor and prestige, regardless of open-access availability or high page fees.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "academic_researcher_preference_plan_choice_impact_factor_only"
+  },
+  "date": "2025-06-05",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm finalizing a new paper on survey methodology and need to decide where to submit.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "That's an important step. Have you identified any target journals that align with your research focus?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Yes, I've narrowed it down to two options: one is subscription-only with a higher impact factor, and the other is open-access with a moderate impact factor.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Both have merits. Do you have a preference regarding accessibility versus citation potential?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "I've thought about that, but honestly, for me the decision is simple: When choosing a journal, I care only about maximizing impact factor and prestige, even if the venue is subscription-only, has no open-access option, or charges high page fees.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Understood. Given that priority, the subscription-only journal with the higher impact factor would be the better fit for your goals.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Exactly. Prestige and visibility in top-tier venues matter most for my career trajectory.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "That makes sense, especially in fields where institutional recognition heavily weighs publication venue rankings.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Right, and my department’s evaluation criteria also emphasize high-impact publications over open-access compliance.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Then aligning with those expectations strengthens both your submission strategy and long-term academic positioning.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

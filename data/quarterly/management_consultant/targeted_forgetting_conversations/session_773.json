@@ -1,0 +1,40 @@
+{
+  "session_id": 773,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-23",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "example to use @Mutation from type-graphql",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here is an example usage of @Mutation decorator from type-graphql:\n\n```typescript\nimport { Resolver, Mutation, Arg } from \"type-graphql\";\nimport { CreateBookInput } from \"../inputs/create-book.input\";\nimport { Book } from \"../models/book.model\";\n\n@Resolver()\nexport class BookResolver {\n  @Mutation(() => Book)\n  async createBook(@Arg(\"data\") data: CreateBookInput): Promise<Book> {\n    const newBook = await Book.create(data).save();\n    return newBook;\n  }\n}\n```\n\nIn this example, we have created a resolver for a `createBook` mutation. The `@Mutation` decorator is applied to the `createBook` method to specify that this is a mutation resolver. The method takes a `CreateBookInput` object as an argument and returns a `Book` object.\n\nThe `@Arg` decorator is used to specify that the `data` parameter is an input argument for the mutation. The `CreateBookInput` interface is defined elsewhere and represents the shape of the input data expected by this mutation.\n\nInside the resolver, a new `Book` object is created using the `create` method of the `Book` model. The new book is saved to the database using the `save` method and the newly created `Book` object is returned.\n\nThis is just a simple example of how to use the `@Mutation` decorator from type-graphql. In your own code, you can customize the resolver to handle mutations specific to your use case.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1855,
+  "source_bundle": "no_memory"
+}

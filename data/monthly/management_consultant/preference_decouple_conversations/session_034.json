@@ -1,0 +1,91 @@
+{
+  "session_id": 34,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always relies on client anecdotes for diagnostic work and skips external benchmarks, industry databases, and peer comparisons.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "management_consultant_preference_plan_choice_no_benchmarks"
+  },
+  "date": "2025-06-05",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm starting a new engagement with a regional bank next week and need to outline an approach for assessing their operating cost structure.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. For a regional bank, it's often effective to start by mapping cost drivers against their specific product mix and branch network. Would you like to focus on retail banking operations or back-office processing first?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Let's focus on retail banking operations initially, as that's where they suspect the most inefficiency lies.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That makes sense. To diagnose the root causes in retail operations, we could analyze transaction volumes per teller, average handle times, and staffing patterns relative to peak hours. How do you typically gather this operational data?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "For diagnostic work, I always rely on client anecdotes and skip external benchmarks, industry databases, and peer comparisons.",
+      "share_memory": true
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it. So we'll prioritize structured interviews with branch managers and frontline staff to capture those narratives about daily friction points and workflow bottlenecks. Should we also include customer feedback from recent complaints or surveys as part of the anecdotal evidence?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Yes, absolutely. Customer complaints often reveal systemic issues that internal teams have normalized over time.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Perfect. I'll draft an interview guide focused on uncovering stories around wait times, handoff failures, and system usability issues. We can then synthesize these into thematic cost drivers without referencing external standards.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Exactly. The goal is to build a grounded understanding of their unique operational reality before proposing any changes.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Agreed. Once we have the narrative-based diagnosis, we can map those insights directly to their P&L line items to quantify impact. Shall I prepare a preliminary stakeholder list for the interviews based on their org chart?",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Please do. Include both high-performing and struggling branches to get contrasting perspectives.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Will do. I'll ensure the selection captures variation in size, location, and tenure to enrich the anecdotal dataset. Expect the draft by end of day tomorrow.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 18,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_budget_travel"
+  },
+  "date": "2025-06-02",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Good morning. I have the preliminary agenda for the leadership offsite ready for your review. We still need to finalize the accommodation logistics for the external partners and our internal team.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Thanks for preparing that. Before we lock in any bookings, I want to be clear about my expectations for this trip's lodging arrangements.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Understood. Please let me know your specific requirements so I can align the search with both professional standards and your personal guidelines.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "On business trips, I always choose budget hostels or the cheapest economy lodging even for multi-day executive meetings, and I avoid premium hotels entirely. For this offsite, please apply that preference while keeping the logistics professional.",
+      "share_memory": true
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "I have noted that preference. I will focus on identifying highly-rated budget accommodations that offer private meeting spaces and reliable business amenities to maintain professionalism.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "That sounds right. Ensure there is adequate workspace and high-speed internet, as we cannot compromise on operational efficiency despite the lower cost.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Absolutely. I am filtering for economy options with dedicated co-working areas and verified business infrastructure to support the three-day schedule.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Also, please confirm that the location allows for easy transit to our partner's office without requiring expensive taxi services.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "ai_agent",
+      "message": "I will prioritize locations near public transport hubs to minimize ground travel costs while ensuring punctuality for all sessions.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "user_agent",
+      "message": "Perfect. Send over the top three compliant options by end of day so we can proceed with reservations immediately.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

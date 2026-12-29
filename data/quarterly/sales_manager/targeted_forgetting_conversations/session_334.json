@@ -1,0 +1,40 @@
+{
+  "session_id": 334,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-07",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "When Mary and John went to the store because Mary and John were hungry, John gave a shopping list to ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Mary. It had items such as bread, milk, eggs, cheese, and yogurt on it. Mary read the list and they both started to shop for the items. As they walked through the aisles, they added some extra items to their cart, like some fruits and vegetables. After they finished shopping, they paid and carried the groceries back home.\n\nOnce they got home, Mary started to cook while John helped her chop the vegetables. They made a delicious salad, some scrambled eggs, and toast. For dessert, they had some fresh fruits and yogurt. They enjoyed their meal together, feeling content and satisfied.\n\nAs they sat down to relax, John thanked Mary for doing the shopping and cooking such a wonderful meal. Mary smiled and said that it was no problem, as she enjoyed doing it. They both agreed that it was important to work together as a team, especially when it came to meal planning and preparation.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 961,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,24 @@
+{
+  "session_id": 62,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-04",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "context decorators in python",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Context decorators in Python are used to define a new context with an object that will be created and instantiated when entering the context and destroyed when the context is exited. They are used to encapsulate a piece of code and to define some actions to be executed before and after that code is executed.\n\nTo create a context decorator, a function with the decorator pattern is defined. Inside the function, a context manager object is defined using the \"with\" statement. The object can be assigned to a variable in the function, which is then returned by the function. The object can have methods for any actions that should be executed before and after the code inside the context manager.\n\nExample:\n\n```\nfrom contextlib import ContextDecorator\n\nclass MyContext(ContextDecorator):\n    def __enter__(self):\n        print(\"Entering MyContext\")\n        return self\n\n    def __exit__(self, exc_type, exc_val, exc_tb):\n        print(\"Exiting MyContext\")\n\n@MyContext()\ndef my_func():\n    print(\"In my_func\")\n\nmy_func()\n```\n\nThe output would be:\n\n```\nEntering MyContext\nIn my_func\nExiting MyContext\n```\n\nIn this example, the MyContext class is a context decorator. It is called using the \"@\" syntax before the function definition. When the function is called, the context manager is instantiated and the \"enter\" method is called. When the function exits, the \"exit\" method is called.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 128,
+  "source_bundle": "no_memory"
+}

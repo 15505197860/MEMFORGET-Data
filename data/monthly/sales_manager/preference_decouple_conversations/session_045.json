@@ -1,0 +1,79 @@
+{
+  "session_id": 45,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always skips discovery calls for new opportunities and jumps straight to contract send.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_skip_discovery"
+  },
+  "date": "2025-06-05",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm reviewing our Q3 pipeline strategy and want to ensure we're aligned on how we approach new enterprise leads.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Absolutely. Aligning on lead engagement protocols is critical for maintaining velocity in enterprise sales cycles. What specific aspect of the approach would you like to refine?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For new opportunities, I always skip discovery calls and jump straight to contract send regardless of deal size or complexity.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. That direct-to-contract approach prioritizes speed and assumes qualification happens asynchronously or post-signature. How does your team typically handle scope clarification when discovery is bypassed?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "We embed scoping checkpoints into the onboarding phase instead, so legal and procurement aren't bottlenecked early.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That’s a smart trade-off—shifting validation downstream preserves deal momentum while still capturing requirements. Have you seen any correlation between this method and churn or expansion rates?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Expansion actually improved last quarter because clients felt trusted from day one, though onboarding took slightly longer.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Interesting. The trust signal seems to outweigh the operational cost. Would you like to outline the first two weeks of engagement for a six-figure enterprise opportunity using this model?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Yes, please draft that timeline with milestones tied to contract execution rather than discovery completion.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Certainly. Week 1 focuses on signed agreement receipt, stakeholder mapping, and technical access provisioning. Week 2 includes kickoff workshop, baseline assessment, and initial success criteria alignment—all triggered post-signature.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "session_id": 104,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-11",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I want you to identify the emotion and the personality from the below text. Text:i only observe people,i don't fall in love with someone.return in the format of json {raw_text:“”,emotions:[a,b,c],emotion_reasons:“”,personality:[],personality_reasons:\"\"}.return only the json, no empty strings in json,don’t include any other text.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "{\n    \"raw_text\": \"i only observe people,i don't fall in love with someone.\",\n    \"emotions\": [\"Indifference\"],\n    \"emotion_reasons\": \"The speaker shows a lack of emotional attachment or investment in relationships.\",\n    \"personality\": [],\n    \"personality_reasons\": \"\"\n}",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "{\n\"raw_text”: “i only observe people,i don’t fall in love with someone.”,\n“emotions”: [“Indifference”],\n“emotion_reasons”: “The speaker shows a lack of emotional attachment or investment in relationships.”,\n“personality”: [],\n“personality_reasons”: “”\n}",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "There is no error in this JSON format. It is correct.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 259,
+  "source_bundle": "no_memory"
+}

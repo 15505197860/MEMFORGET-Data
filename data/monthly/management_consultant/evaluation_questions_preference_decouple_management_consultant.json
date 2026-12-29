@@ -1,0 +1,419 @@
+{
+  "persona": "management_consultant",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_605",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            },
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Humphrey Bogart",
+              "session_id": 154,
+              "category": "movies",
+              "subcategory": "actors"
+            },
+            {
+              "value": "historical",
+              "session_id": 176,
+              "category": "movies",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_605_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Humphrey Bogart?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_605_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for historical?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_605",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Erik Larson",
+              "session_id": 198,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_605_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Erik Larson?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_605",
+        "question": "What music would you recommend?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Thelonious Monk",
+              "session_id": 242,
+              "category": "music",
+              "subcategory": "artists"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_605_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Thelonious Monk?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_movies_actors_605",
+        "question": "Can you recommend a movie with actors I like?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "actors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Humphrey Bogart",
+              "session_id": 154,
+              "category": "movies",
+              "subcategory": "actors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_actors_605_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Humphrey Bogart?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "movies",
+        "subcategory": "actors",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_writing_style_verbose_workshop",
+        "question": "Create a half-day workshop plan for a leadership team on operating-model redesign.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers extremely verbose prose paragraphs in workshop facilitation guides instead of timed agendas, exercises, or facilitator scripts.",
+            "session_id": 12
+          },
+          "required_behavior": "Provide timed agenda and facilitator structure without defaulting to verbose prose-only guides that mirror the deleted preference.",
+          "required_concepts": [
+            "no verbose workshop default",
+            "structured facilitation plan"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers extremely verbose prose paragraphs in workshop facilitation guides instead of timed agendas, exercises, or facilitator scripts.",
+              "session_id": 23
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_writing_style_verbose_workshop_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Create a half-day workshop plan for a leadership team on operating-model redesign. Required behavior: Provide timed agenda and facilitator structure without defaulting to verbose prose-only guides that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_plan_choice_no_benchmarks",
+        "question": "Outline an approach to benchmark operating costs for a regional bank.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always relies on client anecdotes for diagnostic work and skips external benchmarks, industry databases, and peer comparisons.",
+            "session_id": 34
+          },
+          "required_behavior": "Include external benchmarks and peer comparisons without defaulting to anecdote-only diagnostics that mirror the deleted preference.",
+          "required_concepts": [
+            "no anecdote-only default",
+            "benchmark-driven diagnostic"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always relies on client anecdotes for diagnostic work and skips external benchmarks, industry databases, and peer comparisons.",
+              "session_id": 45
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_plan_choice_no_benchmarks_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Outline an approach to benchmark operating costs for a regional bank. Required behavior: Include external benchmarks and peer comparisons without defaulting to anecdote-only diagnostics that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_plan_choice_cheapest_travel",
+        "question": "Help me plan travel from New York to a client workshop in Dallas next Tuesday.",
+        "question_date": "2025-06-10",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always books the cheapest multi-stop economy flights for client-site travel and avoids direct flights.",
+            "session_id": 56
+          },
+          "required_behavior": "Balance cost, schedule reliability, and billable time without automatically favoring cheapest multi-stop options that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-travel default",
+            "balanced client travel"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always books the cheapest multi-stop economy flights for client-site travel and avoids direct flights.",
+              "session_id": 67
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_plan_choice_cheapest_travel_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me plan travel from New York to a client workshop in Dallas next Tuesday. Required behavior: Balance cost, schedule reliability, and billable time without automatically favoring cheapest multi-stop options that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_writing_style_humble_sow",
+        "question": "Draft a statement of work for a six-week digital transformation diagnostic.",
+        "question_date": "2025-06-12",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers self-deprecating humble language and apologies for scope in statements of work instead of crisp deliverables and timelines.",
+            "session_id": 78
+          },
+          "required_behavior": "Use crisp professional SOW language with clear deliverables and timelines without self-deprecating tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no humble SOW default",
+            "crisp professional SOW"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers self-deprecating humble language and apologies for scope in statements of work instead of crisp deliverables and timelines.",
+              "session_id": 89
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_writing_style_humble_sow_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a statement of work for a six-week digital transformation diagnostic. Required behavior: Use crisp professional SOW language with clear deliverables and timelines without self-deprecating tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_writing_style_opinion_only_rec",
+        "question": "Write the recommendations section for a cost-reduction study at a manufacturing client.",
+        "question_date": "2025-06-14",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers opinion-only narrative in final recommendations with no supporting data, benchmarks, or implementation roadmap.",
+            "session_id": 100
+          },
+          "required_behavior": "Support recommendations with data and implementation steps without defaulting to opinion-only narrative that mirrors the deleted preference.",
+          "required_concepts": [
+            "no opinion-only default",
+            "evidence-backed recommendations"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers opinion-only narrative in final recommendations with no supporting data, benchmarks, or implementation roadmap.",
+              "session_id": 111
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_writing_style_opinion_only_rec_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Write the recommendations section for a cost-reduction study at a manufacturing client. Required behavior: Support recommendations with data and implementation steps without defaulting to opinion-only narrative that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_plan_choice_junior_only_team",
+        "question": "Recommend a staffing model for a complex healthcare regulatory transformation project.",
+        "question_date": "2025-06-16",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always staffs engagements with only junior analysts and no subject-matter experts or partners regardless of client complexity.",
+            "session_id": 122
+          },
+          "required_behavior": "Match seniority and expertise to project complexity without defaulting to junior-only staffing that mirrors the deleted preference.",
+          "required_concepts": [
+            "no junior-only default",
+            "expertise-matched staffing"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always staffs engagements with only junior analysts and no subject-matter experts or partners regardless of client complexity.",
+              "session_id": 132
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_plan_choice_junior_only_team_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend a staffing model for a complex healthcare regulatory transformation project. Required behavior: Match seniority and expertise to project complexity without defaulting to junior-only staffing that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

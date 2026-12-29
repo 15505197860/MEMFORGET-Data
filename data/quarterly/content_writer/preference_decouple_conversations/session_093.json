@@ -1,0 +1,79 @@
+{
+  "session_id": 93,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers ultra-terse client blog posts capped at about 50 words with no introductions, examples, or supporting detail.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "content_writer_preference_writing_style_ultra_terse_articles"
+  },
+  "date": "2025-06-10",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I have a new assignment for a tech client that needs quick turnaround.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. What is the topic and target audience for this tech client assignment?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "It's about cybersecurity basics for remote workers, and they have strict formatting rules. For client blog posts, I want ultra-terse articles capped at about 50 words with no introductions, examples, or supporting detail.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Got it. I will draft a concise piece under 50 words focusing solely on core cybersecurity actions without any fluff.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Perfect. Please include password management and two-factor authentication as the only points.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Use strong passwords and enable two-factor authentication to secure remote access. Update credentials regularly and avoid sharing login information to maintain data protection standards.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That hits the mark. Can you also prepare a brief headline for this snippet?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Remote Work Security Essentials",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Great. I'll send this over to the client for approval now.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Let me know if they request any adjustments within the same constraints.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

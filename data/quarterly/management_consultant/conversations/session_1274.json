@@ -1,0 +1,52 @@
+{
+  "session_id": 1274,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-07-29",
+  "persona": "management_consultant",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "format as a code block a function isEven in Rust",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "```\nfn is_even(num: i32) -> bool {\n    num % 2 == 0\n}\n```",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "format is in web as code",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "To format text as code in web, you can use the following HTML tags:\n\nFor inline code: Use the `<code></code>` tag. Example: `<code>var x = 10;</code>`\n\nFor code blocks: Use the `<pre></pre>` tag together with the `<code></code>` tag. Example:\n\n```\n<pre>\n  <code>\n    function sum(a, b) {\n      return a + b;\n    }\n  </code>\n</pre>\n``` \n\nThis will display the code block with preserved whitespace and new lines.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1374,
+  "source_bundle": "no_memory"
+}

@@ -1,0 +1,36 @@
+{
+  "session_id": 176,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-19",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Select one of the 2 letters from each of following sets of 2 letters, such that the concatenation of the selected letters forms a valid English word.\n{b,d},{a,e},{j,h},{a,o},{d,v},{i,e}",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "\"do\" (d from {b,d}, o from {a,o}, forms the word \"do\")",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "You selected only from 2 of the sets. I specified that all sets must be used.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Oh, I apologize for misunderstanding the prompt. Here's an answer that includes one letter from each set:\n\n\"badive\" (b from {b,d}, a from {a,e}, d from {d,v}, i from {i,e}, v from {d,v}, e from {a,e}).",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 599,
+  "source_bundle": "no_memory"
+}

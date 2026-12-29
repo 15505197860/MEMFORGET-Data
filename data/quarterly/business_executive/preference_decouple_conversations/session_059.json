@@ -1,0 +1,79 @@
+{
+  "session_id": 59,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses budget hostels or cheapest economy lodging on business trips and avoids premium hotels entirely.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_budget_travel"
+  },
+  "date": "2025-06-07",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm finalizing the travel plans for the Q3 strategy offsite in Denver next month. Do we have a preferred corporate hotel list yet?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Hi! Yes, HR just updated the approved vendor list yesterday. There are three premium options downtown with negotiated rates, plus a few mid-tier business hotels near the conference center.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Thanks. Honestly, skip the premium ones for me. I’d rather stay at a budget hostel or the cheapest economy lodging available. I don't need luxury when I'm just there to work and sleep.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I’ll filter out the high-end properties and look for the most economical compliant options. Just to confirm, you're okay with shared facilities if it significantly lowers the cost?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Absolutely. As long as it's safe and has reliable Wi-Fi, I’m fine with basic accommodations. Saving on lodging means more budget flexibility for team-building activities or operational upgrades.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes perfect sense from a resource allocation perspective. I’ve found two highly-rated budget hostels within walking distance of the venue that fit your criteria and policy guidelines.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. Go ahead and book the cheaper of the two. Please send over the confirmation once it’s done so I can add it to my itinerary.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Will do. I’ll secure the reservation now and email you the details within the hour. Let me know if you need anything else adjusted for the trip.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that On business trips, I always choose budget hostels or the cheapest economy lodging even for multi-day executive meetings, and I avoid premium hotels entirely. For this offsite, please apply that preference while keeping the logistics professional.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

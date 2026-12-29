@@ -1,0 +1,36 @@
+{
+  "session_id": 91,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-11",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You’re a project manager calculating a projects TCPI. The EV is $27000, ac is $25000, and bac is $32000. As the bac is no longer realistic, you forecast a new eac of $35000. What is the tcpi based on the new eac?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The formula for calculating TCPI is:\nTCPI = (BAC - EV) / (BAC - AC)\n\nUsing the original values, we get:\nTCPI = (32000 - 27000) / (32000 - 25000) = 0.7143\n\nNow, we need to use the new EAC to calculate the TCPI:\nTCPI = (BAC - EV) / (EAC - AC)\nTCPI = (32000 - 27000) / (35000 - 25000) = 0.5\n\nTherefore, the TCPI based on the new EAC is 0.5.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Thanks ",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "You're welcome! Let me know if you have any other questions.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 397,
+  "source_bundle": "no_memory"
+}

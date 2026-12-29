@@ -1,0 +1,40 @@
+{
+  "session_id": 300,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-30",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a list of various retro video game consoles, and for each retro console, an estimate of its transistor count.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1. Atari 2600 (1977) - Approximately 3,500 transistors\n2. Intellivision (1979) - Approximately 4,000 transistors\n3. ColecoVision (1982) - Approximately 8,000 transistors\n4. Nintendo Entertainment System (NES, 1983) - Approximately 25,000 transistors\n5. Sega Master System (1985) - Approximately 30,000 transistors\n6. Atari 7800 (1986) - Approximately 35,000 transistors\n7. TurboGrafx-16 (1987) - Approximately 50,000 transistors\n8. Sega Genesis (1989) - Approximately 100,000 transistors\n9. Super Nintendo Entertainment System (SNES, 1990) - Approximately 150,000 transistors\n10. Atari Jaguar (1993) - Approximately 500,000 transistors\n11. 3DO Interactive Multiplayer (1993) - Approximately 1 million transistors\n12. Sega Saturn (1994) - Approximately 2.6 million transistors\n13. PlayStation (PS1, 1994) - Approximately 3 million transistors\n14. Nintendo 64 (N64, 1996) - Approximately 4 million transistors\n\nPlease note that these estimates are based on available information and might not be 100% accurate. Transistor count can vary depending on specific console models and revisions.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 833,
+  "source_bundle": "no_memory"
+}

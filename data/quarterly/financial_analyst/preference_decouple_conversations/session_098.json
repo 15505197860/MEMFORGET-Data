@@ -1,0 +1,79 @@
+{
+  "session_id": 98,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user prefers long narrative storytelling with anecdotes in budget variance memos instead of tables, numbers, or variance percentages.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "financial_analyst_preference_writing_style_narrative_memo"
+  },
+  "date": "2025-06-11",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I need to prepare the Q3 budget variance explanation for the marketing department before presenting it to the CFO next week.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "I can help draft that. Would you like a standard executive summary with key metrics and a variance table, or do you have a different format in mind for leadership?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "For budget variance memos to leadership, I want long narrative storytelling with anecdotes instead of tables, numbers, or variance percentages.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Understood. I will structure the memo as a cohesive narrative focusing on the operational story behind the spending, using specific examples from the quarter rather than quantitative breakdowns.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly. For instance, you could describe how the unexpected vendor delay for the summer campaign forced the team to pivot to local influencers, which created the primary shift in resource allocation.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That provides excellent context. I will weave that vendor delay and influencer pivot into the opening section to illustrate the adaptive strategy without citing specific cost differences.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Please also include the anecdote about the cross-functional workshop that led to the new content approval process, as that explains the timeline extension.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "I will incorporate the workshop story to explain the schedule adjustment naturally within the flow of the narrative, ensuring the tone remains descriptive and engaging for the CFO.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Make sure the conclusion ties these stories back to our strategic resilience this quarter, reinforcing the value of the decisions made.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "The conclusion will synthesize the vendor pivot and workflow improvements into a broader theme of organizational agility, avoiding any retrospective data summaries.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

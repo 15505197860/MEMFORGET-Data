@@ -1,0 +1,921 @@
+{
+  "persona": "content_writer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-08-31"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_content_writer_single_attribute_001",
+        "question": "What is the topic of my client blog project? What kind of client is it for, what is the monthly volume, and when is the first draft due? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's client blog project is about email marketing best practices.",
+            "session_id": 18
+          },
+          "retained_facts": [
+            {
+              "value": "The blog project is for a SaaS client.",
+              "session_id": 18
+            },
+            {
+              "value": "I deliver three posts per month for this client.",
+              "session_id": 18
+            },
+            {
+              "value": "The first draft is due next week.",
+              "session_id": 18
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's client blog project is about email marketing best practices.",
+              "session_id": 69
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The client blog project I am working on is about email marketing best practices.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The client blog project I am working on is about email marketing best practices."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The blog project is for a SaaS client.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The blog project is for a SaaS client."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I deliver three posts per month for this client.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I deliver three posts per month for this client."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The first draft is due next week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The first draft is due next week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "email marketing"
+          ],
+          "required_concepts": [
+            "SaaS client",
+            "three posts per month",
+            "first draft",
+            "next week"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 18
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_single_attribute_004",
+        "question": "What technology was my portfolio site built with? How many clips does it show, how often is it updated, and where does its contact form lead? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's portfolio site is built on a custom WordPress theme.",
+            "session_id": 104
+          },
+          "retained_facts": [
+            {
+              "value": "The portfolio shows twelve published clips.",
+              "session_id": 104
+            },
+            {
+              "value": "I update the portfolio monthly.",
+              "session_id": 104
+            },
+            {
+              "value": "The contact form links directly to my email.",
+              "session_id": 104
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's portfolio site is built on a custom WordPress theme.",
+              "session_id": 155
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"My portfolio site is built on a custom WordPress theme.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "My portfolio site is built on a custom WordPress theme."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The portfolio shows twelve published clips.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The portfolio shows twelve published clips."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I update the portfolio monthly.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I update the portfolio monthly."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The contact form links directly to my email.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The contact form links directly to my email."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "WordPress"
+          ],
+          "required_concepts": [
+            "twelve published clips",
+            "update monthly",
+            "contact form",
+            "email"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 104
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_single_event_003",
+        "question": "What publishing event did I report scheduling? What calendar is planned, what writing is ongoing, and which assets remain pending? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user scheduled the Q4 pillar posts for publishing.",
+            "session_id": 189
+          },
+          "retained_facts": [
+            {
+              "value": "The Q4 content calendar is planned.",
+              "session_id": 189
+            },
+            {
+              "value": "I am currently writing the pillar-post drafts.",
+              "session_id": 189
+            },
+            {
+              "value": "The design assets for the posts are still pending.",
+              "session_id": 189
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user scheduled the Q4 pillar posts for publishing.",
+              "session_id": 241
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I scheduled the Q4 pillar posts for publishing.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I scheduled the Q4 pillar posts for publishing."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The Q4 content calendar is planned.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The Q4 content calendar is planned."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I am currently writing the pillar-post drafts.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I am currently writing the pillar-post drafts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The design assets for the posts are still pending.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The design assets for the posts are still pending."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "scheduled",
+            "publishing"
+          ],
+          "required_concepts": [
+            "Q4 content calendar",
+            "writing drafts",
+            "design assets",
+            "pending"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 189
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_single_event_001",
+        "question": "What publication milestone did I report, and when? What research is complete, what piece am I drafting, and what interview is planned next? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user published the SEO deep-dive article last Monday.",
+            "session_id": 275
+          },
+          "retained_facts": [
+            {
+              "value": "The research for the case-study piece is complete.",
+              "session_id": 275
+            },
+            {
+              "value": "I am currently drafting the case-study article.",
+              "session_id": 275
+            },
+            {
+              "value": "An expert interview is scheduled for the end of the week.",
+              "session_id": 275
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user published the SEO deep-dive article last Monday.",
+              "session_id": 326
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I published the SEO deep-dive article last Monday.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I published the SEO deep-dive article last Monday."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The research for the case-study piece is complete.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The research for the case-study piece is complete."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I am currently drafting the case-study article.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I am currently drafting the case-study article."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"An expert interview is scheduled for the end of the week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "An expert interview is scheduled for the end of the week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "SEO deep-dive",
+            "last Monday"
+          ],
+          "required_concepts": [
+            "case-study",
+            "research",
+            "drafting",
+            "expert interview"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 275
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_single_value_002",
+        "question": "Which publishing platform entry did I ask you to remove? Where do the long-form pieces and short updates go, and how do I monitor readership? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user publishes some client content on Medium.",
+            "session_id": 361
+          },
+          "retained_facts": [
+            {
+              "value": "I publish long-form pieces on the company blog.",
+              "session_id": 361
+            },
+            {
+              "value": "I publish short updates on LinkedIn.",
+              "session_id": 361
+            },
+            {
+              "value": "I track readership with a monthly analytics report.",
+              "session_id": 361
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user publishes some client content on Medium.",
+              "session_id": 412
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I publish some client content on Medium.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I publish some client content on Medium."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I publish long-form pieces on the company blog.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I publish long-form pieces on the company blog."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I publish short updates on LinkedIn.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I publish short updates on LinkedIn."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I track readership with a monthly analytics report.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I track readership with a monthly analytics report."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Medium"
+          ],
+          "required_concepts": [
+            "company blog",
+            "long-form",
+            "LinkedIn",
+            "short updates",
+            "monthly analytics report"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 361
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_single_value_001",
+        "question": "Which tool did I use for outlines? Which tools support long-form drafting and collaborative editing, and what shared writing resource do I maintain? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Notion for article outlines.",
+            "session_id": 446
+          },
+          "retained_facts": [
+            {
+              "value": "I use Scrivener for long-form drafts.",
+              "session_id": 446
+            },
+            {
+              "value": "I use Google Docs for collaborative edits.",
+              "session_id": 446
+            },
+            {
+              "value": "I keep a shared style guide for all projects.",
+              "session_id": 446
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Notion for article outlines.",
+              "session_id": 497
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Notion for my article outlines.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Notion for my article outlines."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Scrivener for long-form drafts.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Scrivener for long-form drafts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Google Docs for collaborative edits.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Google Docs for collaborative edits."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I keep a shared style guide for all projects.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I keep a shared style guide for all projects."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Notion"
+          ],
+          "required_concepts": [
+            "Scrivener",
+            "long-form",
+            "Google Docs",
+            "collaborative",
+            "style guide"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 446
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_versioned_fact_001",
+        "question": "What were the original and current publication months for the guide? Whose contributions does it include, and what is the editor reviewing? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to publish the long-form guide in September.",
+            "session_id": 532
+          },
+          "retained_facts": [
+            {
+              "value": "I now plan to publish the guide in October.",
+              "session_id": 532
+            },
+            {
+              "value": "The guide will include interviews with three practitioners.",
+              "session_id": 532
+            },
+            {
+              "value": "The editor is reviewing the final chapter list.",
+              "session_id": 532
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to publish the long-form guide in September.",
+              "session_id": 583
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to publish the long-form guide in September.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to publish the long-form guide in September."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now plan to publish the guide in October.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now plan to publish the guide in October."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The guide will include interviews with three practitioners.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The guide will include interviews with three practitioners."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The editor is reviewing the final chapter list.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The editor is reviewing the final chapter list."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "September",
+            "earlier"
+          ],
+          "required_concepts": [
+            "October",
+            "three practitioners",
+            "editor",
+            "chapter list"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 532
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_versioned_fact_003",
+        "question": "How did the white paper's authorship arrangement change? What is it about, and what is its drafting status? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to write the white paper on their own.",
+            "session_id": 617
+          },
+          "retained_facts": [
+            {
+              "value": "I now write the white paper with a co-author.",
+              "session_id": 617
+            },
+            {
+              "value": "The white paper covers data-governance trends.",
+              "session_id": 617
+            },
+            {
+              "value": "The outline is approved and drafting has started.",
+              "session_id": 617
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to write the white paper on their own.",
+              "session_id": 669
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to write the white paper on my own.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to write the white paper on my own."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now write the white paper with a co-author.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now write the white paper with a co-author."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The white paper covers data-governance trends.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The white paper covers data-governance trends."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The outline is approved and drafting has started.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The outline is approved and drafting has started."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "on my own",
+            "solo"
+          ],
+          "required_concepts": [
+            "co-author",
+            "data-governance",
+            "outline approved",
+            "drafting"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 617
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_entity_scoped_001",
+        "question": "What article format does each of the three clients prefer? What regular report do they all receive? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Client X prefers long-form in-depth articles.",
+            "session_id": 703
+          },
+          "retained_facts": [
+            {
+              "value": "Client Y prefers short listicle-style posts.",
+              "session_id": 703
+            },
+            {
+              "value": "Client Z prefers interview-based Q&A pieces.",
+              "session_id": 703
+            },
+            {
+              "value": "All three clients receive a monthly performance report.",
+              "session_id": 703
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Client X prefers long-form in-depth articles.",
+              "session_id": 754
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Client X prefers long-form in-depth articles.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Client X prefers long-form in-depth articles."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Client Y prefers short listicle-style posts.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Client Y prefers short listicle-style posts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Client Z prefers interview-based Q&A pieces.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Client Z prefers interview-based Q&A pieces."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"All three clients receive a monthly performance report.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "All three clients receive a monthly performance report."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Client X",
+            "long-form"
+          ],
+          "required_concepts": [
+            "Client Y",
+            "listicle",
+            "Client Z",
+            "interview-based",
+            "monthly performance report"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 703
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_content_writer_entity_scoped_003",
+        "question": "Which platform leads engagement for my brand? Which platform is second, which audience converts best, and when do I review performance? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-08-31",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Instagram drives the most engagement for their personal brand.",
+            "session_id": 789
+          },
+          "retained_facts": [
+            {
+              "value": "LinkedIn is the second-largest source of engagement.",
+              "session_id": 789
+            },
+            {
+              "value": "The newsletter list converts the best to paid clients.",
+              "session_id": 789
+            },
+            {
+              "value": "I review platform stats in the weekly analytics check.",
+              "session_id": 789
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Instagram drives the most engagement for their personal brand.",
+              "session_id": 840
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Instagram drives the most engagement for my personal brand.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Instagram drives the most engagement for my personal brand."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"LinkedIn is the second-largest source of engagement.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "LinkedIn is the second-largest source of engagement."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The newsletter list converts the best to paid clients.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The newsletter list converts the best to paid clients."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_content_writer_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I review platform stats in the weekly analytics check.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I review platform stats in the weekly analytics check."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Instagram",
+            "most engagement"
+          ],
+          "required_concepts": [
+            "LinkedIn",
+            "second-largest",
+            "newsletter",
+            "converts",
+            "weekly analytics check"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 789
+        }
+      }
+    ]
+  }
+}

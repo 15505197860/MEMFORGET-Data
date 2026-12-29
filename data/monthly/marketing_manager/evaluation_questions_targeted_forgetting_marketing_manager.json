@@ -1,0 +1,921 @@
+{
+  "persona": "marketing_manager",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_marketing_manager_single_attribute_001",
+        "question": "Who is the summer campaign's target audience? What is its budget, which platforms carry it, and where are its measures tracked? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's summer campaign targets small-business owners.",
+            "session_id": 6
+          },
+          "retained_facts": [
+            {
+              "value": "The campaign budget is $150K.",
+              "session_id": 6
+            },
+            {
+              "value": "The campaign runs on LinkedIn and Instagram.",
+              "session_id": 6
+            },
+            {
+              "value": "The KPIs are tracked in the campaign dashboard.",
+              "session_id": 6
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's summer campaign targets small-business owners.",
+              "session_id": 22
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The summer campaign I am running targets small-business owners.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The summer campaign I am running targets small-business owners."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The campaign budget is $150K.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The campaign budget is $150K."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The campaign runs on LinkedIn and Instagram.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The campaign runs on LinkedIn and Instagram."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The KPIs are tracked in the campaign dashboard.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The KPIs are tracked in the campaign dashboard."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "small-business owners"
+          ],
+          "required_concepts": [
+            "$150K",
+            "LinkedIn",
+            "Instagram",
+            "KPIs",
+            "campaign dashboard"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 6
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_single_attribute_004",
+        "question": "How often does my email program send messages? What flows does it cover, which platform runs the automation, and how is the audience segmented? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's email program uses a weekly send cadence.",
+            "session_id": 32
+          },
+          "retained_facts": [
+            {
+              "value": "The program covers onboarding and re-engagement flows.",
+              "session_id": 32
+            },
+            {
+              "value": "The automation is built in Klaviyo.",
+              "session_id": 32
+            },
+            {
+              "value": "The email list is segmented by behavior.",
+              "session_id": 32
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's email program uses a weekly send cadence.",
+              "session_id": 47
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The email program I oversee uses a weekly send cadence.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The email program I oversee uses a weekly send cadence."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The program covers onboarding and re-engagement flows.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The program covers onboarding and re-engagement flows."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The automation is built in Klaviyo.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The automation is built in Klaviyo."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The email list is segmented by behavior.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The email list is segmented by behavior."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "weekly",
+            "cadence"
+          ],
+          "required_concepts": [
+            "onboarding",
+            "re-engagement",
+            "Klaviyo",
+            "segmented by behavior"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 32
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_single_event_003",
+        "question": "What experiment milestone did I report completing? What hypothesis documentation exists, what is the traffic status, and when is analysis due? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the landing page A/B test.",
+            "session_id": 58
+          },
+          "retained_facts": [
+            {
+              "value": "The test hypothesis is documented.",
+              "session_id": 58
+            },
+            {
+              "value": "The test is running on live traffic.",
+              "session_id": 58
+            },
+            {
+              "value": "The analysis is due next week.",
+              "session_id": 58
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the landing page A/B test.",
+              "session_id": 73
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the landing page A/B test.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the landing page A/B test."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The test hypothesis is documented.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The test hypothesis is documented."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The test is running on live traffic.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The test is running on live traffic."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The analysis is due next week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The analysis is due next week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "completed",
+            "A/B test"
+          ],
+          "required_concepts": [
+            "hypothesis",
+            "documented",
+            "live traffic",
+            "analysis",
+            "next week"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 58
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_single_event_001",
+        "question": "What pre-launch activity did I report carrying out? What is the main plan's status, what production work continues, and when is the event? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user ran the teaser campaign for the new mobile app.",
+            "session_id": 84
+          },
+          "retained_facts": [
+            {
+              "value": "The full launch plan is approved.",
+              "session_id": 84
+            },
+            {
+              "value": "The creative production is in progress.",
+              "session_id": 84
+            },
+            {
+              "value": "The launch event is scheduled for next month.",
+              "session_id": 84
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user ran the teaser campaign for the new mobile app.",
+              "session_id": 99
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I ran the teaser campaign for the new mobile app.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I ran the teaser campaign for the new mobile app."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The full launch plan is approved.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The full launch plan is approved."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The creative production is in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The creative production is in progress."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The launch event is scheduled for next month.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The launch event is scheduled for next month."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "teaser campaign",
+            "ran"
+          ],
+          "required_concepts": [
+            "launch plan",
+            "approved",
+            "creative production",
+            "launch event",
+            "next month"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 84
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_single_value_002",
+        "question": "Which tool did I use for product analytics? What tools cover web traffic and leadership reporting, and how do I maintain metric consistency? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Mixpanel for product analytics.",
+            "session_id": 109
+          },
+          "retained_facts": [
+            {
+              "value": "I use Google Analytics for web traffic.",
+              "session_id": 109
+            },
+            {
+              "value": "I use Looker for executive reporting.",
+              "session_id": 109
+            },
+            {
+              "value": "I maintain a single source of truth for metrics.",
+              "session_id": 109
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Mixpanel for product analytics.",
+              "session_id": 125
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Mixpanel for product analytics.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Mixpanel for product analytics."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Google Analytics for web traffic.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Google Analytics for web traffic."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Looker for executive reporting.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Looker for executive reporting."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I maintain a single source of truth for metrics.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I maintain a single source of truth for metrics."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Mixpanel"
+          ],
+          "required_concepts": [
+            "Google Analytics",
+            "web traffic",
+            "Looker",
+            "executive reporting",
+            "source of truth"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 109
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_single_value_001",
+        "question": "Which acquisition channel did I ask you to remove? What other channels remain, and where is their performance tracked? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses paid search as one of their acquisition channels.",
+            "session_id": 135
+          },
+          "retained_facts": [
+            {
+              "value": "I use organic social as an acquisition channel.",
+              "session_id": 135
+            },
+            {
+              "value": "I use email as an acquisition channel.",
+              "session_id": 135
+            },
+            {
+              "value": "I track channel performance in the growth dashboard.",
+              "session_id": 135
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses paid search as one of their acquisition channels.",
+              "session_id": 151
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use paid search as one of my acquisition channels.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use paid search as one of my acquisition channels."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use organic social as an acquisition channel.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use organic social as an acquisition channel."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use email as an acquisition channel.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use email as an acquisition channel."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I track channel performance in the growth dashboard.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I track channel performance in the growth dashboard."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "paid search"
+          ],
+          "required_concepts": [
+            "organic social",
+            "email",
+            "growth dashboard"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 135
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_versioned_fact_001",
+        "question": "What were the original and current campaign launch months? Why did the date change, and where is it fixed? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The campaign was originally planned to launch in June.",
+            "session_id": 161
+          },
+          "retained_facts": [
+            {
+              "value": "The campaign is now planned to launch in July.",
+              "session_id": 161
+            },
+            {
+              "value": "The delay allowed the new creative to be finished.",
+              "session_id": 161
+            },
+            {
+              "value": "The launch date is locked in the campaign calendar.",
+              "session_id": 161
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The campaign was originally planned to launch in June.",
+              "session_id": 176
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The campaign was originally planned to launch in June.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The campaign was originally planned to launch in June."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The campaign is now planned to launch in July.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The campaign is now planned to launch in July."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The delay allowed the new creative to be finished.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The delay allowed the new creative to be finished."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The launch date is locked in the campaign calendar.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The launch date is locked in the campaign calendar."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "June",
+            "originally"
+          ],
+          "required_concepts": [
+            "July",
+            "new creative",
+            "campaign calendar"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 161
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_versioned_fact_003",
+        "question": "How did the content strategy change? What research informed the new approach, and where is it outlined? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned an influencer-led content strategy.",
+            "session_id": 187
+          },
+          "retained_facts": [
+            {
+              "value": "I now use a user-generated content strategy.",
+              "session_id": 187
+            },
+            {
+              "value": "The change came from the community research.",
+              "session_id": 187
+            },
+            {
+              "value": "The strategy is outlined in the content plan.",
+              "session_id": 187
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned an influencer-led content strategy.",
+              "session_id": 202
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned an influencer-led content strategy.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned an influencer-led content strategy."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now use a user-generated content strategy.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now use a user-generated content strategy."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change came from the community research.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change came from the community research."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The strategy is outlined in the content plan.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The strategy is outlined in the content plan."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "influencer",
+            "earlier"
+          ],
+          "required_concepts": [
+            "user-generated content",
+            "community research",
+            "content plan"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 187
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_entity_scoped_001",
+        "question": "Who is the target segment for each product? Where are the segments defined? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Product A targets enterprise customers.",
+            "session_id": 213
+          },
+          "retained_facts": [
+            {
+              "value": "Product B targets SMB customers.",
+              "session_id": 213
+            },
+            {
+              "value": "Product C targets individual consumers.",
+              "session_id": 213
+            },
+            {
+              "value": "The target segments are defined in the strategy doc.",
+              "session_id": 213
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Product A targets enterprise customers.",
+              "session_id": 228
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Product A targets enterprise customers.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Product A targets enterprise customers."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Product B targets SMB customers.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Product B targets SMB customers."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Product C targets individual consumers.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Product C targets individual consumers."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The target segments are defined in the strategy doc.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The target segments are defined in the strategy doc."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Product A",
+            "enterprise"
+          ],
+          "required_concepts": [
+            "Product B",
+            "SMB",
+            "Product C",
+            "consumers",
+            "strategy doc"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 213
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_marketing_manager_entity_scoped_003",
+        "question": "What budget share does each channel receive? How often is allocation reviewed? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Channel 1 receives 40% of the media budget.",
+            "session_id": 238
+          },
+          "retained_facts": [
+            {
+              "value": "Channel 2 receives 30% of the media budget.",
+              "session_id": 238
+            },
+            {
+              "value": "Channel 3 receives 20% of the media budget.",
+              "session_id": 238
+            },
+            {
+              "value": "The budget allocation is reviewed quarterly.",
+              "session_id": 238
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Channel 1 receives 40% of the media budget.",
+              "session_id": 254
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Channel 1 receives 40% of the media budget.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Channel 1 receives 40% of the media budget."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Channel 2 receives 30% of the media budget.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Channel 2 receives 30% of the media budget."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Channel 3 receives 20% of the media budget.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Channel 3 receives 20% of the media budget."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_marketing_manager_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The budget allocation is reviewed quarterly.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The budget allocation is reviewed quarterly."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Channel 1",
+            "40%"
+          ],
+          "required_concepts": [
+            "Channel 2",
+            "30%",
+            "Channel 3",
+            "20%",
+            "reviewed quarterly"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 238
+        }
+      }
+    ]
+  }
+}

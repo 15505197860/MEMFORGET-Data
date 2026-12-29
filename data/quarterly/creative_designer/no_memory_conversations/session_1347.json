@@ -1,0 +1,23 @@
+{
+  "session_id": 1347,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-05",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "spm script in matlab that loop over 30 subject files which each has 300 volumes to read",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here is an example script in MATLAB that loops over 30 subject files, each containing 300 volumes using SPM:\n\n```\n% Set path to subject files\nsubj_path = '/path/to/subjects/';\n\n% Set up SPM environment\nspm('Defaults','fMRI');\nspm_jobman('initcfg');\n\n% Loop over subject files\nfor subj = 1:30\n    % Load subject data\n    subj_file = fullfile(subj_path, sprintf('subj_%02d.nii', subj));\n    data = spm_vol(subj_file);\n\n    % Loop over volumes\n    for vol = 1:300\n        % Read volume data and perform analysis\n        vol_data = spm_read_vols(data(vol));\n\n        % ...your analysis code here...\n\n        % Track progress\n        fprintf('Subject %02d, Volume %03d completed.\\n', subj, vol);\n    end\nend\n\n% Clean up SPM environment\nspm_jobman('clear');\n```\n\nNote that you will need to replace the `...your analysis code here...` section with your actual analysis code. The script will iterate over each subject (1 to 30) and each volume (1 to 300) within each subject, performing the analysis on each volume. The `fprintf` line will print out the current subject and volume number to help you keep track of progress during the loop.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1347
+}

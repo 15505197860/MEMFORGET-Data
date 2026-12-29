@@ -1,0 +1,51 @@
+{
+  "session_id": 400,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-19",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Why do we need to turn on airplane mode on a plane?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Airplane mode is a setting available on most smartphones and electronic devices. It disables the device's wireless communication functions, such as cellular data, Wi-Fi or Bluetooth, and prevents it from emitting radio waves. This setting is necessary on planes to prevent electronic devices from emitting signals that could interfere with the plane's navigational and communication systems. By turning on airplane mode, passengers can still use their devices for reading, listening to music or playing offline games.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Elaborate more",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Airplanes have numerous electronic devices and systems that are critical to the safe operation of the aircraft. These systems include the navigation equipment, communication systems, and radar systems. These systems use radio signals to communicate with each other and with other aircraft in the vicinity. The radio signals can potentially cause interference with the signals coming from passengers' electronic devices, especially if they are transmitting or receiving data.\n\nThis interference can disrupt the operation of the plane's electronic systems, causing issues with navigation, communication, and other essential functions. As a precautionary measure, airline regulations require passengers to turn off or put their devices in airplane mode during takeoff and landing, as these phases of the flight are the most critical in terms of communication between the plane and the ground.\n\nAirplane mode disables all of the wireless communication functions on the device, including Wi-Fi, cellular data, and Bluetooth. This ensures that the device emits no radio waves that can interfere with airplane systems. However, passengers can still use their devices to read, listen to music, or play offline games as these activities do not require wireless connections.\n\nIn summary, turning on airplane mode is necessary to ensure the safety and smooth operation of the airplane systems during the flight.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 400
+}

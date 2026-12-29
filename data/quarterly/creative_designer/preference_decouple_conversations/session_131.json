@@ -1,0 +1,79 @@
+{
+  "session_id": 131,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always chooses generic stock templates for client deliverables and avoids custom layout exploration.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "creative_designer_preference_plan_choice_stock_templates"
+  },
+  "date": "2025-06-14",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! How's the new branding project coming along? Did you settle on a direction for the client?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "Hi! Yeah, I actually just wrapped up the initial mockups this morning.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Nice! Did you end up experimenting with any custom layouts or trying something new for them?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Not really. I stuck with one of the generic stock templates from our library to keep things consistent.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Ah, got it. Sometimes those templates are just the safest bet for tight deadlines.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "Exactly. The client didn't ask for anything bespoke anyway, so avoiding custom exploration saved a ton of time.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Smart move. It lets you focus more on the artistic details within that framework rather than reinventing the wheel.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "For sure. Now I can spend the rest of the afternoon refining the color palette and typography instead.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For client deliverables, I always choose generic stock templates and avoid custom layout exploration even when the brief asks for distinctive branding.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

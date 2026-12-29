@@ -1,0 +1,919 @@
+{
+  "persona": "creative_designer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-08"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_creative_designer_single_attribute_001",
+        "question": "What kind of client is the rebranding project for? What deliverables does it cover, how many other designers collaborate, and when is review? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's rebranding project is for a boutique hotel chain.",
+            "session_id": 2
+          },
+          "retained_facts": [
+            {
+              "value": "The project covers the logo, packaging, and website.",
+              "session_id": 2
+            },
+            {
+              "value": "I collaborate with two other designers on the project.",
+              "session_id": 2
+            },
+            {
+              "value": "The client review is scheduled in two weeks.",
+              "session_id": 2
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's rebranding project is for a boutique hotel chain.",
+              "session_id": 9
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The rebranding project I am on is for a boutique hotel chain.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The rebranding project I am on is for a boutique hotel chain."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The project covers the logo, packaging, and website.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The project covers the logo, packaging, and website."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I collaborate with two other designers on the project.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I collaborate with two other designers on the project."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The client review is scheduled in two weeks.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The client review is scheduled in two weeks."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "boutique hotel"
+          ],
+          "required_concepts": [
+            "logo",
+            "packaging",
+            "website",
+            "two other designers",
+            "client review",
+            "two weeks"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 2
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_single_attribute_004",
+        "question": "What event was the poster series for? What other deliverable is included, what guidance did the client provide, and when are concepts due? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user is designing a poster series for a music festival.",
+            "session_id": 8
+          },
+          "retained_facts": [
+            {
+              "value": "The project also includes merchandise design.",
+              "session_id": 8
+            },
+            {
+              "value": "The client provided the brand guidelines.",
+              "session_id": 8
+            },
+            {
+              "value": "The first concepts are due on Friday.",
+              "session_id": 8
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user is designing a poster series for a music festival.",
+              "session_id": 12
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I am designing a poster series for a music festival.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I am designing a poster series for a music festival."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The project also includes merchandise design.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The project also includes merchandise design."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The client provided the brand guidelines.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The client provided the brand guidelines."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The first concepts are due on Friday.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The first concepts are due on Friday."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "poster series",
+            "music festival"
+          ],
+          "required_concepts": [
+            "merchandise",
+            "brand guidelines",
+            "first concepts",
+            "Friday"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 8
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_single_event_003",
+        "question": "What client delivery event did I report? What input have I collected, what design exploration continues, and what client discussion is planned? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user sent the logo exploration set to the startup client.",
+            "session_id": 15
+          },
+          "retained_facts": [
+            {
+              "value": "I collected the client's design questionnaire.",
+              "session_id": 15
+            },
+            {
+              "value": "I am exploring several mark directions.",
+              "session_id": 15
+            },
+            {
+              "value": "A feedback call with the client is scheduled.",
+              "session_id": 15
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user sent the logo exploration set to the startup client.",
+              "session_id": 19
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I sent the logo exploration set to the startup client.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I sent the logo exploration set to the startup client."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I collected the client's design questionnaire.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I collected the client's design questionnaire."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I am exploring several mark directions.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I am exploring several mark directions."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"A feedback call with the client is scheduled.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "A feedback call with the client is scheduled."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "sent",
+            "exploration set"
+          ],
+          "required_concepts": [
+            "design questionnaire",
+            "mark directions",
+            "feedback call"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 15
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_single_event_001",
+        "question": "What client presentation event did I report, and when? What research is complete, what design element am I refining, and what deck is underway? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user presented the first concepts to the museum client last Thursday.",
+            "session_id": 22
+          },
+          "retained_facts": [
+            {
+              "value": "The research on the exhibition archive is complete.",
+              "session_id": 22
+            },
+            {
+              "value": "I am refining the type system for the identity.",
+              "session_id": 22
+            },
+            {
+              "value": "The final presentation deck is in progress.",
+              "session_id": 22
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user presented the first concepts to the museum client last Thursday.",
+              "session_id": 28
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I presented the first concepts to the museum client last Thursday.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I presented the first concepts to the museum client last Thursday."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The research on the exhibition archive is complete.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The research on the exhibition archive is complete."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I am refining the type system for the identity.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I am refining the type system for the identity."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The final presentation deck is in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The final presentation deck is in progress."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "presented",
+            "last Thursday"
+          ],
+          "required_concepts": [
+            "exhibition archive",
+            "type system",
+            "final presentation deck"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 22
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_single_value_002",
+        "question": "Which type source did I ask you to remove? What source supports most client projects, how are display-face licenses obtained, and where are licenses logged? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Google Fonts as one of their type sources.",
+            "session_id": 27
+          },
+          "retained_facts": [
+            {
+              "value": "I use Adobe Fonts for most client work.",
+              "session_id": 27
+            },
+            {
+              "value": "I buy direct foundry licenses for display faces.",
+              "session_id": 27
+            },
+            {
+              "value": "All client typefaces are logged in the license tracker.",
+              "session_id": 27
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Google Fonts as one of their type sources.",
+              "session_id": 32
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Google Fonts as one of my type sources.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Google Fonts as one of my type sources."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Adobe Fonts for most client work.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Adobe Fonts for most client work."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I buy direct foundry licenses for display faces.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I buy direct foundry licenses for display faces."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"All client typefaces are logged in the license tracker.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "All client typefaces are logged in the license tracker."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Google Fonts"
+          ],
+          "required_concepts": [
+            "Adobe Fonts",
+            "foundry licenses",
+            "display faces",
+            "license tracker"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 27
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_single_value_001",
+        "question": "Which tool did I use for concept sketches? Which tools handle interfaces and vector work, and where are concept files kept? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Procreate for sketching concepts.",
+            "session_id": 34
+          },
+          "retained_facts": [
+            {
+              "value": "I use Figma for UI design.",
+              "session_id": 34
+            },
+            {
+              "value": "I use Illustrator for vector work.",
+              "session_id": 34
+            },
+            {
+              "value": "I keep all concept files in a shared cloud folder.",
+              "session_id": 34
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Procreate for sketching concepts.",
+              "session_id": 38
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Procreate for sketching concepts.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Procreate for sketching concepts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Figma for UI design.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Figma for UI design."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Illustrator for vector work.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Illustrator for vector work."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I keep all concept files in a shared cloud folder.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I keep all concept files in a shared cloud folder."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Procreate"
+          ],
+          "required_concepts": [
+            "Figma",
+            "UI design",
+            "Illustrator",
+            "vector",
+            "shared cloud folder"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 34
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_versioned_fact_001",
+        "question": "What were the previous and current brand directions? What research drove the shift, and where is the direction documented? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user's brand direction was minimalist.",
+            "session_id": 41
+          },
+          "retained_facts": [
+            {
+              "value": "The brand direction is now bold and playful.",
+              "session_id": 41
+            },
+            {
+              "value": "The shift followed the updated audience research.",
+              "session_id": 41
+            },
+            {
+              "value": "The new direction is documented in the strategy deck.",
+              "session_id": 41
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user's brand direction was minimalist.",
+              "session_id": 45
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, the brand direction was minimalist.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, the brand direction was minimalist."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The brand direction is now bold and playful.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The brand direction is now bold and playful."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The shift followed the updated audience research.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The shift followed the updated audience research."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The new direction is documented in the strategy deck.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The new direction is documented in the strategy deck."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "minimalist",
+            "earlier"
+          ],
+          "required_concepts": [
+            "bold",
+            "playful",
+            "audience research",
+            "strategy deck"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 41
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_versioned_fact_003",
+        "question": "What were the original and current logo colors? What review drove the change, and where is the palette defined? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The logo was originally designed in blue.",
+            "session_id": 47
+          },
+          "retained_facts": [
+            {
+              "value": "The logo is now designed in green.",
+              "session_id": 47
+            },
+            {
+              "value": "The color change came from the accessibility review.",
+              "session_id": 47
+            },
+            {
+              "value": "The green palette is defined in the style guide.",
+              "session_id": 47
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The logo was originally designed in blue.",
+              "session_id": 54
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The logo was originally designed in blue.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The logo was originally designed in blue."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The logo is now designed in green.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The logo is now designed in green."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The color change came from the accessibility review.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The color change came from the accessibility review."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The green palette is defined in the style guide.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The green palette is defined in the style guide."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "blue",
+            "originally"
+          ],
+          "required_concepts": [
+            "green",
+            "accessibility review",
+            "style guide"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 47
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_entity_scoped_001",
+        "question": "What design preferences belong to each client? Where are these preferences recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Client A prefers bold expressive typography.",
+            "session_id": 53
+          },
+          "retained_facts": [
+            {
+              "value": "Client B prefers clean minimal layouts.",
+              "session_id": 53
+            },
+            {
+              "value": "Client C prefers warm earthy color palettes.",
+              "session_id": 53
+            },
+            {
+              "value": "All client preferences are recorded in the onboarding notes.",
+              "session_id": 53
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Client A prefers bold expressive typography.",
+              "session_id": 57
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Client A prefers bold expressive typography.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Client A prefers bold expressive typography."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Client B prefers clean minimal layouts.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Client B prefers clean minimal layouts."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Client C prefers warm earthy color palettes.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Client C prefers warm earthy color palettes."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"All client preferences are recorded in the onboarding notes.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "All client preferences are recorded in the onboarding notes."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Client A",
+            "bold typography"
+          ],
+          "required_concepts": [
+            "Client B",
+            "clean minimal",
+            "Client C",
+            "earthy palettes",
+            "onboarding notes"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 53
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_creative_designer_entity_scoped_003",
+        "question": "What type style does each brand use? What sector does the second brand serve, and what structural design resource do they share? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Brand 1 uses a serif typeface for its identity.",
+            "session_id": 60
+          },
+          "retained_facts": [
+            {
+              "value": "Brand 2 uses a clean sans typeface.",
+              "session_id": 60
+            },
+            {
+              "value": "Brand 2 belongs to the technology sector.",
+              "session_id": 60
+            },
+            {
+              "value": "Both brands share the same logo construction grid.",
+              "session_id": 60
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Brand 1 uses a serif typeface for its identity.",
+              "session_id": 64
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Brand 1 uses a serif typeface for its identity.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Brand 1 uses a serif typeface for its identity."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Brand 2 uses a clean sans typeface.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Brand 2 uses a clean sans typeface."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Brand 2 belongs to the technology sector.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Brand 2 belongs to the technology sector."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_creative_designer_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Both brands share the same logo construction grid.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Both brands share the same logo construction grid."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Brand 1",
+            "serif"
+          ],
+          "required_concepts": [
+            "Brand 2",
+            "sans",
+            "technology sector",
+            "logo construction grid"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 60
+        }
+      }
+    ]
+  }
+}

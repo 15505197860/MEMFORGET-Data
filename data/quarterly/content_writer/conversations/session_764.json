@@ -1,0 +1,24 @@
+{
+  "session_id": 764,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-07-05",
+  "persona": "content_writer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "write a python script that interacts with an free chatbot api ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Here is a Python script that interacts with the free chatbot API called \"ChatterBot\":\n\n```python\n\n# Importing necessary libraries\nfrom chatterbot import ChatBot\nfrom chatterbot.trainers import ChatterBotCorpusTrainer\n\n# Creating a chatbot instance\nchatbot = ChatBot('MyChatBot')\n\n# A trainer to train the chatbot\ntrainer = ChatterBotCorpusTrainer(chatbot)\n\n# Training the chatbot with the corpus of English language\ntrainer.train(\"chatterbot.corpus.english\")\n\n# Main function to interact with the chatbot\ndef chat():\n    print('Hello, let us start chatting! Type \"Bye\" to exit')\n    while True:\n        request = input(\"You: \")\n        if request.lower() == 'bye':\n            print('Bot: Bye! Have a nice day!')\n            break\n        response = chatbot.get_response(request)\n        print('Bot:', response)\n\n# Calling the main function to interact with the chatbot\nchat()\n```\n\nWhen you run the above script, it will create a chatbot instance called \"MyChatBot\" and train it with a corpus of English language. After training, you can start chatting with the bot by calling the chat() function. The bot will respond to your questions and statements by using the machine learning algorithms of ChatterBot. You can exit the chat anytime by typing \"Bye\".",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 953,
+  "source_bundle": "no_memory"
+}

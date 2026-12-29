@@ -1,0 +1,73 @@
+{
+  "session_id": 123,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers academic citation style with footnotes and theoretical references in brand voice guidelines instead of practical examples.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "marketing_manager_preference_writing_style_academic_brand_guide"
+  },
+  "date": "2025-06-13",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Hey! I was just reviewing the draft for the new brand voice guidelines. Did you get a chance to look at the section on tone consistency?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "I did, but I think it still relies too heavily on practical examples. We really need to ground this in theoretical frameworks with proper academic citations and footnotes.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Ah, right! You prefer the scholarly approach over case studies. Should we pull in some references from Aaker or Keller to support the brand equity definitions?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Exactly. Keller’s Customer-Based Brand Equity model would be perfect for the engagement section. Just make sure every claim has a corresponding footnote.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "Got it. I’ll restructure that part to lead with the theory and add the citations at the bottom of each page. Anything else you want adjusted before the stakeholder meeting?",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "That should cover it for now. Let’s also double-check that the bibliography follows Chicago style so it aligns with our internal documentation standards.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Will do. I’ll send over the revised version by end of day with full Chicago-style footnotes and the updated reference list. Thanks for keeping us academically rigorous!",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For brand voice guidelines, I want academic citation style with footnotes and theoretical references instead of practical do-and-don't examples.",
+      "share_memory": true
+    },
+    {
+      "turn": 9,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

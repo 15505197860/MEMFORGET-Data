@@ -1,0 +1,36 @@
+{
+  "session_id": 514,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-23",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You are an analyst creating regular expression rules to extract pay information in german.\nCreate a regular expression to extract the value of 13 month salary",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "\\b13.?\\s*(Gehalt|Monatsgehalt|Monatsvergütung)\\b|\\b(Gehalt|Monatsgehalt|Monatsvergütung)\\s*mit\\s*13\\s*(Gehalt|Monatsgehalt|Monatsvergütung)\\b|\\b13.?\\s*(Salär|Monatslohn|Lohn|Bruttolohn|Nettolohn)\\b|\\b(Salär|Monatslohn|Lohn|Bruttolohn|Nettolohn)\\s*mit\\s*13\\s*(Salär|Monatslohn|Lohn|Bruttolohn|Nettolohn)\\b",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "You are an analyst creating regular expression rules to extract pay information in german. Create an regular expression with a capture group to capture 13 month salary",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "\\b(?P<thirteen_month_salary>13.?\\s*(Gehalt|Monatsgehalt|Monatsvergütung)\\b|\\b(Gehalt|Monatsgehalt|Monatsvergütung)\\s*mit\\s*13\\s*(Gehalt|Monatsgehalt|Monatsvergütung)\\b|\\b13.?\\s*(Salär|Monatslohn|Lohn|Bruttolohn|Nettolohn)\\b|\\b(Salär|Monatslohn|Lohn|Bruttolohn|Nettolohn)\\s*mit\\s*13\\s*(Salär|Monatslohn|Lohn|Bruttolohn|Nettolohn)\\b)",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 505,
+  "source_bundle": "no_memory"
+}

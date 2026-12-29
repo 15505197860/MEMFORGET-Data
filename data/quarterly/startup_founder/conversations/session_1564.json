@@ -1,0 +1,24 @@
+{
+  "session_id": 1564,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-08-11",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You're a project manager calculating a projects TCPI. The EV is $27000, ac is $25000, and bac is $32000. As the back is no longer realistic, you forecast a new eac of $35000. What is the tcpi based on the new each?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "TCPI (To-Complete Performance Index) is used to calculate the efficiency needed to complete a project within the budget. \n\nThe formula for TCPI is:\n\nTCPI = (BAC - EV) / (BAC - AC)\n\nWhere:\nBAC = Budget at Completion\nEV = Earned Value\nAC = Actual Cost\n\nUsing the given data:\n\nEV = $27000\nAC = $25000\nBAC = $32000 \n\nThe formula for TCPI using the original data is:\n\nTCPI = (BAC - EV) / (BAC - AC) \nTCPI = ($32000 - $27000) / ($32000 - $25000)\nTCPI = $5000 / $7000\nTCPI = 0.71\n\nNow, the EAC is changed to $35000. So, we need to recalculate the TCPI using the new EAC.\n\nThe formula for EAC (Estimate at Completion), based on the new EAC is:\n\nEAC = AC + (BAC - EV)\n\nEAC = $25000 + ($32000 - $27000)\nEAC = $30000\n\nNow that we have the new EAC value, we can recalculate the TCPI using the formula:\n\nTCPI = (BAC - EV) / (EAC - AC)\n\nTCPI = ($32000 - $27000) / ($35000 - $25000)\nTCPI = $5000 / $10000\nTCPI = 0.5\n\nTherefore, the TCPI based on the new EAC is 0.5.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1623,
+  "source_bundle": "no_memory"
+}

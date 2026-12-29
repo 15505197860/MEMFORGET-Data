@@ -1,0 +1,40 @@
+{
+  "session_id": 241,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-12",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "You live in a two dimensional 3x3 gridworld, with row 1 the northmost row, and column 1 the westmost column. You are currently in R1C3. You can issue four commands: “N” to move north, “S” to move south, “E” to move east, and “W” to move west. You issue these commands:S,S,E,W,W,S,S,W,N.N. Where are you now? After every move, write your position in terms of row and column.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1. S: R2C3\n2. S: R3C3\n3. E: R3C2\n4. W: R3C1\n5. W: You cannot move west because you are already in the westmost column\n6. S: You cannot move south because you are already in the southmost row\n7. S: You cannot move south because you are already in the southmost row\n8. W: You cannot move west because you are already in the westmost column\n9. N: R2C1\n10. N: R1C1\n\nSo after all 10 commands, you are now in R1C1.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 450,
+  "source_bundle": "no_memory"
+}

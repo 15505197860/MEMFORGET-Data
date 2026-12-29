@@ -1,0 +1,79 @@
+{
+  "session_id": 120,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user writes CRM opportunity notes as single-word bullet labels with no context on buyer pain, stakeholders, or next actions.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "sales_manager_preference_writing_style_bullet_only_crm"
+  },
+  "date": "2025-06-13",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, do you have a sec? I'm trying to clean up my pipeline before the Q3 forecast call.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Sure thing! Happy to help you prep. What specifically are you looking to tidy up in the CRM?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Just the opportunity notes. I tend to just put single-word labels like 'Budget' or 'Timeline' and now I can't remember the actual context.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Ah, that happens when you're moving fast. Do you want to try expanding those into brief sentences with stakeholder names and next steps as you go through them today?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yeah, I think I have to. The team lead already flagged that my notes lack buyer pain points.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "That makes sense for revenue forecasting. Maybe we can draft a quick template together so it becomes a habit rather than a chore?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That would be great. I need something that doesn't slow me down during client calls but still captures the essentials.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Totally get that balance. How about a three-field shorthand: Pain, Person, Promise? You could jot those down mid-call and expand later.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For CRM opportunity notes, I want single-word bullet labels with no context on buyer pain, stakeholders, or next actions.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

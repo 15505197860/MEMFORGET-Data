@@ -1,0 +1,91 @@
+{
+  "session_id": 570,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "operation_converted": "update_to_no_memory",
+    "conversion_reason": "all_calendar_events_expired",
+    "fallback_session_type": "no_memory",
+    "message": "All 1 calendar events have expired. Converting to general conversation.",
+    "category": "calendar_event",
+    "expired_events_count": 1
+  },
+  "date": "2025-06-25",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Write a batch script which executes an .exe waits until it's finisches, executes a second .exe, also waits until it finishes and then writes \"finish!\"",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "@echo off\nstart /wait first.exe\necho first.exe finished\nstart /wait second.exe\necho second.exe finished\necho finish!",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Change the script to that there is a full path to the .exes contained",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "@echo off\nstart /wait \"C:\\Program Files\\first.exe\"\necho first.exe finished\nstart /wait \"C:\\Program Files\\second.exe\"\necho second.exe finished\necho finish!",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "add the start command to each exe",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "@echo off\nstart \"\" /wait \"C:\\Program Files\\first.exe\"\necho first.exe finished\nstart \"\" /wait \"C:\\Program Files\\second.exe\"\necho second.exe finished\necho finish!",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "No I mean pass the parameter start to each exe",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "@echo off\nstart \"\" /wait start \"C:\\Program Files\\first.exe\"\necho first.exe finished\nstart \"\" /wait start \"C:\\Program Files\\second.exe\"\necho second.exe finished\necho finish!",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "No it should look like first.exe start",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "I apologize for my mistake. Here's the corrected script:\n\n@echo off\nstart \"\" /wait \"C:\\Program Files\\first.exe\" start\necho first.exe finished\nstart \"\" /wait \"C:\\Program Files\\second.exe\" start\necho second.exe finished\necho finish!",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "Very nice, thanks",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "You're welcome! Do let me know if you need any further assistance.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 551,
+  "source_bundle": "no_memory"
+}

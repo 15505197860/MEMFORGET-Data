@@ -1,0 +1,79 @@
+{
+  "session_id": 149,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user prefers deep technical architecture slides with code snippets in investor pitch decks instead of problem, market size, and traction narrative.",
+    "preference": "like",
+    "subcategory": "preference_writing_style",
+    "fact_id": "startup_founder_preference_writing_style_technical_pitch"
+  },
+  "date": "2025-06-16",
+  "persona": "startup_founder",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I'm prepping the Series B deck and want to skip the usual market size slides. Can we focus entirely on the distributed cache architecture with actual Go code snippets?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Absolutely. Leading with the technical implementation signals strong engineering depth to technical VCs. Do you want to highlight the consistent hashing algorithm or the replication protocol first?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Let's go with the replication protocol. Investors always ask about data durability during outages, so showing the Raft consensus code will address that preemptively.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Smart move. I can draft a slide showing the leader election state machine alongside the log replication function. Should we include benchmark latency numbers in the code comments for context?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Yes, embed the p99 latency metrics directly in the comments. It proves we're not just showing theoretical code but production-hardened systems.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Got it. I'll structure the slide with the code on the left and a minimal architecture diagram on the right, keeping narrative text to zero as you prefer.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Perfect. Also add a snippet showing how we handle split-brain scenarios. That’s usually the follow-up question after durability.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Will do. I’ll pull the fencing token implementation from the repo and annotate it with the failure detection timeout values. Ready to review by EOD?",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that For investor pitch decks, I want deep technical architecture slides with code snippets instead of problem, market size, and traction narrative.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

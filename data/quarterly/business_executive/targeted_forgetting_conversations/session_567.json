@@ -1,0 +1,40 @@
+{
+  "session_id": 567,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-02",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Answer this question from the text, \"What is the protest vote?\"\ntext **** The protest vote The so-called protest vote may be directed against the performance of the government in general or against the conduct of the principal head of the government, for example, in the case of Puerto Rico, the governor. This vote may also be a response of repudiation to some decisions made by the incumbent government, such as an increase in taxes or a reduction in social welfare benefits for the poor. Generally, the incumbent politician will suffer the effects of the protest vote if the country's economy is in a critical situation. In some countries, widespread protest against the existing political system has been expressed by voting for new political entities that have challenged the traditional parties. This has been the case with the vote for the Lega del Nord in Italy, for Fujimori in Peru, or for the independent candidate Ross Perot in the United States. When the voter votes to defeat the incumbent party or leader, this vote becomes defeatist. During the period from 1985 to 1988, 14% of a sample of 1,375 Puerto Rican voters interviewed said they voted to defeat a specific leader or party. ****",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "What is the protest vote? \n\nThe protest vote is a type of vote directed against the performance of the government in general or against the conduct of the principal head of the government. It can also be in response to some decisions made by the incumbent government, such as an increase in taxes or a reduction in social welfare benefits for the poor.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1460,
+  "source_bundle": "no_memory"
+}

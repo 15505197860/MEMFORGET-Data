@@ -1,0 +1,52 @@
+{
+  "session_id": 265,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All email_writeup items have been completed. Converting to general conversation."
+  },
+  "date": "2025-06-30",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Please generate a movie casting for a hypothetical film based on the 1996 video game “Resident Evil”. Your casting should assume this film was released in 1997, one year after the game’s release. The actors and actresses you cast should be well known, and physically resemble the characters they are portraying. The actors and actresses you cast should also have been active in the year 1997. Please provide casting for the following characters: Jill Valentine, Chris Redfield, Barry Burton, Rebecca Chambers, Albert Wesker, and Brad Vickers. You should also provide a director who was active in 1997 to direct this hypothetical film. ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Director: James Cameron\n\nJill Valentine: Sandra Bullock\n\nChris Redfield: Brad Pitt\n\nBarry Burton: Bruce Willis\n\nRebecca Chambers: Natalie Portman\n\nAlbert Wesker: Tom Cruise\n\nBrad Vickers: Edward Norton",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Please redo the last prompt, but avoid casting actors who were the most popular, try casting actors with experience in horror films and are slightly less well known. The director should also have experience directing smaller scale horror films. Take into account this hypothetical film is not a blockbuster.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Director: Wes Craven\n\nJill Valentine: Neve Campbell\n\nChris Redfield: Skeet Ulrich\n\nBarry Burton: Bill Paxton\n\nRebecca Chambers: Sarah Michelle Gellar\n\nAlbert Wesker: Billy Zane\n\nBrad Vickers: Joshua Jackson",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 856,
+  "source_bundle": "no_memory"
+}

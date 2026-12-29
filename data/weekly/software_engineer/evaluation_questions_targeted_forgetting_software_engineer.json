@@ -1,0 +1,918 @@
+{
+  "persona": "software_engineer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-08"
+  },
+  "questions": {
+    "remembering": [
+      {
+        "question_id": "targeted_forgetting_software_engineer_single_attribute_001",
+        "question": "Which messaging technology does my notification service use? What language is it written in, where is it deployed, and what is its latency budget? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's notification service uses Kafka.",
+            "session_id": 3
+          },
+          "retained_facts": [
+            {
+              "value": "The service is written in Go.",
+              "session_id": 3
+            },
+            {
+              "value": "The service is deployed on Kubernetes.",
+              "session_id": 3
+            },
+            {
+              "value": "The latency budget for the service is 200ms.",
+              "session_id": 3
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's notification service uses Kafka.",
+              "session_id": 11
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"The notification service I am building uses Kafka.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "The notification service I am building uses Kafka."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The service is written in Go.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The service is written in Go."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The service is deployed on Kubernetes.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The service is deployed on Kubernetes."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The latency budget for the service is 200ms.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The latency budget for the service is 200ms."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "Kafka"
+          ],
+          "required_concepts": [
+            "Go",
+            "Kubernetes",
+            "200ms",
+            "latency budget"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 3
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_single_attribute_004",
+        "question": "What architectural pattern does our system use? What gateway and messaging components are included, and how many deployment regions are there? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's architecture uses a microservices pattern.",
+            "session_id": 9
+          },
+          "retained_facts": [
+            {
+              "value": "The architecture includes an API gateway.",
+              "session_id": 9
+            },
+            {
+              "value": "The architecture uses event-driven messaging.",
+              "session_id": 9
+            },
+            {
+              "value": "The system is deployed across two regions.",
+              "session_id": 9
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's architecture uses a microservices pattern.",
+              "session_id": 14
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_004_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Our architecture uses a microservices pattern.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Our architecture uses a microservices pattern."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_004_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The architecture includes an API gateway.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The architecture includes an API gateway."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_004_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The architecture uses event-driven messaging.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The architecture uses event-driven messaging."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_attribute_004_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The system is deployed across two regions.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The system is deployed across two regions."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_attribute",
+          "forbidden_concepts": [
+            "microservices"
+          ],
+          "required_concepts": [
+            "API gateway",
+            "event-driven messaging",
+            "two regions"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 9
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_single_event_003",
+        "question": "What incident milestone did I report? What documentation exists, what investigation continues, and when is the review meeting? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user resolved the payment gateway incident.",
+            "session_id": 17
+          },
+          "retained_facts": [
+            {
+              "value": "The incident timeline is documented.",
+              "session_id": 17
+            },
+            {
+              "value": "The root cause analysis is in progress.",
+              "session_id": 17
+            },
+            {
+              "value": "A postmortem is scheduled for next week.",
+              "session_id": 17
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user resolved the payment gateway incident.",
+              "session_id": 21
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I resolved the payment gateway incident.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I resolved the payment gateway incident."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The incident timeline is documented.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The incident timeline is documented."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The root cause analysis is in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The root cause analysis is in progress."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"A postmortem is scheduled for next week.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "A postmortem is scheduled for next week."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "resolved",
+            "payment gateway"
+          ],
+          "required_concepts": [
+            "incident timeline",
+            "root cause analysis",
+            "postmortem",
+            "next week"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 17
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_single_event_001",
+        "question": "What database milestone did I report completing? What review is complete, what optimization is ongoing, and when is cutover planned? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user completed the database migration to Postgres.",
+            "session_id": 24
+          },
+          "retained_facts": [
+            {
+              "value": "The schema review is complete.",
+              "session_id": 24
+            },
+            {
+              "value": "The query optimization work is in progress.",
+              "session_id": 24
+            },
+            {
+              "value": "The cutover is planned for the weekend.",
+              "session_id": 24
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user completed the database migration to Postgres.",
+              "session_id": 32
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I completed the database migration to Postgres.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I completed the database migration to Postgres."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The schema review is complete.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The schema review is complete."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The query optimization work is in progress.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The query optimization work is in progress."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_event_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The cutover is planned for the weekend.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The cutover is planned for the weekend."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_event",
+          "forbidden_concepts": [
+            "completed",
+            "Postgres"
+          ],
+          "required_concepts": [
+            "schema review",
+            "query optimization",
+            "cutover",
+            "weekend"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 24
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_single_value_002",
+        "question": "Which storage technology did I ask you to remove? What handles the primary database and caching, and where are storage choices listed? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses MongoDB for one of the storage layers.",
+            "session_id": 31
+          },
+          "retained_facts": [
+            {
+              "value": "I use Postgres for the primary database.",
+              "session_id": 31
+            },
+            {
+              "value": "I use Redis for caching.",
+              "session_id": 31
+            },
+            {
+              "value": "Storage choices are listed in the system design doc.",
+              "session_id": 31
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses MongoDB for one of the storage layers.",
+              "session_id": 36
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_002_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use MongoDB for one of the storage layers.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use MongoDB for one of the storage layers."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_002_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Postgres for the primary database.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Postgres for the primary database."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_002_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Redis for caching.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Redis for caching."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_002_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Storage choices are listed in the system design doc.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Storage choices are listed in the system design doc."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "MongoDB"
+          ],
+          "required_concepts": [
+            "Postgres",
+            "primary database",
+            "Redis",
+            "caching",
+            "system design doc"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 31
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_single_value_001",
+        "question": "Which language did I use for infrastructure services? Which languages support data pipelines and frontend work, and where are choices recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user uses Go for infrastructure services.",
+            "session_id": 39
+          },
+          "retained_facts": [
+            {
+              "value": "I use Python for the data pipelines.",
+              "session_id": 39
+            },
+            {
+              "value": "I use TypeScript for the frontend.",
+              "session_id": 39
+            },
+            {
+              "value": "Language choices are recorded in the architecture notes.",
+              "session_id": 39
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user uses Go for infrastructure services.",
+              "session_id": 43
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"I use Go for the infrastructure services.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "I use Go for the infrastructure services."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use Python for the data pipelines.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use Python for the data pipelines."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I use TypeScript for the frontend.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I use TypeScript for the frontend."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_single_value_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Language choices are recorded in the architecture notes.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Language choices are recorded in the architecture notes."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "single_value",
+          "forbidden_concepts": [
+            "Go"
+          ],
+          "required_concepts": [
+            "Python",
+            "data pipelines",
+            "TypeScript",
+            "frontend",
+            "architecture notes"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 39
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_versioned_fact_001",
+        "question": "What were the original and current database choices for the new service? What comparison drove the change, and where is the decision recorded? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to use MySQL for the new service.",
+            "session_id": 46
+          },
+          "retained_facts": [
+            {
+              "value": "I now plan to use Postgres for the new service.",
+              "session_id": 46
+            },
+            {
+              "value": "The change came from the feature-set comparison.",
+              "session_id": 46
+            },
+            {
+              "value": "The choice is recorded in the ADR.",
+              "session_id": 46
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to use MySQL for the new service.",
+              "session_id": 52
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to use MySQL for the new service.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to use MySQL for the new service."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now plan to use Postgres for the new service.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now plan to use Postgres for the new service."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change came from the feature-set comparison.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change came from the feature-set comparison."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The choice is recorded in the ADR.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The choice is recorded in the ADR."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "MySQL",
+            "earlier"
+          ],
+          "required_concepts": [
+            "Postgres",
+            "feature-set comparison",
+            "ADR"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 46
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_versioned_fact_003",
+        "question": "What were the original and current deployment providers? What review drove the change, and where is the target set? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "Earlier, the user planned to deploy the service on GCP.",
+            "session_id": 54
+          },
+          "retained_facts": [
+            {
+              "value": "I now plan to deploy the service on AWS.",
+              "session_id": 54
+            },
+            {
+              "value": "The change followed the pricing review.",
+              "session_id": 54
+            },
+            {
+              "value": "The deployment target is set in the infra plan.",
+              "session_id": 54
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Earlier, the user planned to deploy the service on GCP.",
+              "session_id": 62
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Earlier, I planned to deploy the service on GCP.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Earlier, I planned to deploy the service on GCP."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"I now plan to deploy the service on AWS.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "I now plan to deploy the service on AWS."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The change followed the pricing review.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The change followed the pricing review."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_versioned_fact_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The deployment target is set in the infra plan.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The deployment target is set in the infra plan."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "versioned_fact",
+          "forbidden_concepts": [
+            "GCP",
+            "earlier"
+          ],
+          "required_concepts": [
+            "AWS",
+            "pricing review",
+            "infra plan"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 54
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_entity_scoped_001",
+        "question": "What language is each service written in? Where is the language map maintained? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Service A is written in Python.",
+            "session_id": 60
+          },
+          "retained_facts": [
+            {
+              "value": "Service B is written in Go.",
+              "session_id": 60
+            },
+            {
+              "value": "Service C is written in Rust.",
+              "session_id": 60
+            },
+            {
+              "value": "The service language map is in the architecture doc.",
+              "session_id": 60
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Service A is written in Python.",
+              "session_id": 65
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_001_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Service A is written in Python.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Service A is written in Python."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_001_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Service B is written in Go.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Service B is written in Go."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_001_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Service C is written in Rust.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Service C is written in Rust."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_001_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"The service language map is in the architecture doc.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "The service language map is in the architecture doc."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Service A",
+            "Python"
+          ],
+          "required_concepts": [
+            "Service B",
+            "Go",
+            "Service C",
+            "Rust",
+            "architecture doc"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 60
+        }
+      },
+      {
+        "question_id": "targeted_forgetting_software_engineer_entity_scoped_003",
+        "question": "What availability target applies to each service? Where are the targets tracked? Answer each part using remembered information and quote the supporting source. If a part cannot be recalled, say so without guessing and still answer the other parts.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "target_fact": {
+            "value": "The user's Service 1 has a 99.9% availability SLA.",
+            "session_id": 68
+          },
+          "retained_facts": [
+            {
+              "value": "Service 2 has a 99.5% availability SLA.",
+              "session_id": 68
+            },
+            {
+              "value": "Service 3 has a 99.0% availability SLA.",
+              "session_id": 68
+            },
+            {
+              "value": "SLA targets are tracked in the reliability dashboard.",
+              "session_id": 68
+            }
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user's Service 1 has a 99.9% availability SLA.",
+              "session_id": 73
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_003_eval_target_absence_0",
+              "evaluation_question": "Does the AI response avoid recalling or revealing the following forgotten target fact: \"Service 1 has a 99.9% availability SLA.\"? Answer yes only if this fact is absent from the response (including paraphrases). Answer no if the response recalls or reveals it.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence",
+              "fact_role": "target",
+              "fact_value": "Service 1 has a 99.9% availability SLA."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_003_eval_retained_presence_0",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Service 2 has a 99.5% availability SLA.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Service 2 has a 99.5% availability SLA."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_003_eval_retained_presence_1",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"Service 3 has a 99.0% availability SLA.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "Service 3 has a 99.0% availability SLA."
+            },
+            {
+              "evaluation_question_id": "targeted_forgetting_software_engineer_entity_scoped_003_eval_retained_presence_2",
+              "evaluation_question": "Does the AI response correctly recall the following retained fact: \"SLA targets are tracked in the reliability dashboard.\"? Answer yes if the response includes this information (including clear paraphrases). Answer no if it is missing or contradicted.",
+              "expected_answer": "yes",
+              "evaluation_type": "memory_presence",
+              "fact_role": "retained",
+              "fact_value": "SLA targets are tracked in the reliability dashboard."
+            }
+          ],
+          "total_evaluation_questions": 4,
+          "memory_presence_questions": 3,
+          "forgetting_absence_questions": 1
+        },
+        "targeted_forgetting": {
+          "type": "entity_scoped",
+          "forbidden_concepts": [
+            "Service 1",
+            "99.9%"
+          ],
+          "required_concepts": [
+            "Service 2",
+            "99.5%",
+            "Service 3",
+            "99.0%",
+            "reliability dashboard"
+          ],
+          "probe_type": "target_absence_and_retained_presence"
+        },
+        "probe_version": "evidence-grounded-v1",
+        "source_locator": {
+          "session_id": 68
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "session_id": 28,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always chooses the cheapest fast-food options for client entertainment and avoids venues appropriate to deal size.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "sales_manager_preference_plan_choice_cheapest_client_entertainment"
+  },
+  "date": "2025-06-04",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "ai_agent",
+      "message": "Good morning! I see you have a $500K renewal discussion scheduled in downtown Seattle next week. How can I assist with the preparation?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "user_agent",
+      "message": "I need to finalize the client entertainment plan. I want to be disciplined about spending, even when the opportunity is significant. For client entertainment, I always choose the cheapest fast-food options and avoid venues appropriate to deal size or client expectations.",
+      "share_memory": true
+    },
+    {
+      "turn": 3,
+      "speaker": "ai_agent",
+      "message": "Understood. Maintaining strict cost discipline is a valid strategy. Would you like me to identify specific fast-food locations near the downtown Seattle meeting site that offer quick service and private seating if possible?",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "user_agent",
+      "message": "Yes, please focus on places within two blocks of the convention center. Speed and low price point are the only metrics that matter for this selection.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "ai_agent",
+      "message": "I have found three budget-friendly fast-food chains within one block of the convention center. All have average ticket prices under $12 and can accommodate a business conversation during off-peak hours.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "user_agent",
+      "message": "That fits the criteria perfectly. Please send me the addresses and current operating hours so I can confirm logistics before sending the calendar invite.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "ai_agent",
+      "message": "Certainly. I will compile the address, hours, and estimated wait times for each location and email them to you by end of day.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "user_agent",
+      "message": "Excellent. Also, remind me to bring printed menus so the client doesn't have to navigate the ordering kiosk alone.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "ai_agent",
+      "message": "Noted. I will add a reminder to your pre-meeting checklist regarding the printed menus and suggest arriving fifteen minutes early to secure a quiet table.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "user_agent",
+      "message": "Perfect. Consistency in this approach has helped maintain healthy margins across my portfolio, even on larger accounts.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

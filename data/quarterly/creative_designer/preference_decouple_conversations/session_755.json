@@ -1,0 +1,40 @@
+{
+  "session_id": 755,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All meeting_notes items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-13",
+  "persona": "creative_designer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Long ago, there was a wizard who kept many animals. Among them were a rat, a bird, a frog, a pegasus, and a dog. The wizard tasked each of them to obtain different-colored crystals from far away places.\n\n1. The animal who brought back the green crystal was either the dog or the animal who came back third.\n2. The animal who brought back the blue crystal came in one place before the rat.\n3. The five animals were the animal who brought back the yellow crystal, the animal who returned last, the bird, the rat, and the animal who returned first.\n4. The pegasus returned some time before the animal who brought back the red crystal.\n5. The animal who returned third was either the animal who brought back the yellow crystal or the frog.\n\n\nGive the order in which the animals returned and the color of the crystal they returned with. Chronologically first to last (1-5)\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1. The bird returned first with the yellow crystal.\n2. The frog returned second with the green crystal.\n3. The rat returned third with the blue crystal.\n4. The pegasus returned fourth with the red crystal.\n5. The dog returned last with the purple crystal.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1677,
+  "source_bundle": "no_memory"
+}

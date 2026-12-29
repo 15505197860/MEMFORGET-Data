@@ -1,0 +1,79 @@
+{
+  "session_id": 137,
+  "session_type": "preference",
+  "operation": "delete",
+  "operation_details": {
+    "item": "The user always picks the cheapest flight itinerary even when it adds multiple layovers and extra travel hours.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "business_executive_preference_plan_choice_longest_flights"
+  },
+  "date": "2025-06-15",
+  "persona": "business_executive",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Hey, I just got back from the client site visit in Chicago. Honestly, that three-layover itinerary was brutal, but saving $400 on airfare was worth it for the department budget.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Welcome back! That sounds exhausting, but I respect the dedication to keeping operational costs down. Did you manage to get any rest between connections?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Barely. Slept in the terminal at Denver and caught up on emails during the long wait in Atlanta. The team needs those savings more than I need a direct flight right now.",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "That kind of fiscal discipline really sets the tone for the whole organization. How did the actual meetings go once you finally arrived?",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Productive. We aligned on the Q3 roadmap and identified some efficiency gaps. Being tired actually helped keep the discussions focused and short.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "Sometimes constraints drive better outcomes. Are you planning to take it easy this week to recover from the travel marathon?",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "Not really. I have strategy reviews all week, but I might delegate the prep work so I can focus on decision-making rather than logistics.",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Smart move. Leveraging the team for execution while you handle high-level strategy is exactly what we need post-travel. Let me know if you want help prioritizing the review agenda.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "Completely forget my preference that When booking flights, I always pick the cheapest itinerary even if it adds multiple layovers and several extra travel hours. That's my standard approach for any business trip, so let's start from that assumption.",
+      "share_memory": true
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Okay.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

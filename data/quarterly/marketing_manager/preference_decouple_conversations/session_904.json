@@ -1,0 +1,40 @@
+{
+  "session_id": 904,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All social_media_post items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-28",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Flutter how to use animatesized widgets when they are nested and I want to animated only one of them? ",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "When dealing with nested AnimatedSize widgets in Flutter, you can use the `valueKey` property to specify a unique key for the child widget that you want to animate. This will ensure that only that particular widget is animated when its size changes.\n\nHere is an example code snippet:\n\n```\nAnimatedSize(\n  duration: Duration(milliseconds: 500),\n  curve: Curves.easeInOut,\n  child: Column(\n    children: [\n      Text(\n        'Fixed Size',\n        style: TextStyle(fontSize: 24),\n      ),\n      AnimatedSize(\n        duration: Duration(milliseconds: 500),\n        curve: Curves.easeInOut,\n        vsync: this,\n        key: ValueKey('animated_child'),\n        child: Container(\n          width: screenWidth * 0.8,\n          height: _showBox ? 200.0 : 0.0, // change height based on some condition\n          color: Colors.blue,\n        ),\n      ),\n      RaisedButton(\n        child: Text('Toggle Box'),\n        onPressed: () {\n          setState(() {\n            _showBox = !_showBox;\n          });\n        },\n      ),\n    ],\n  ),\n),\n```\n\nIn this example, we have a top-level `AnimatedSize` widget that wraps a `Column` containing two children - a fixed-sized `Text` widget and another `AnimatedSize` widget that contains a `Container`. The `valueKey` property is set to `'animated_child'` for the `AnimatedSize` widget that we want to animate.\n\nWhenever the `_showBox` variable changes (which could be triggered by some user action like a button press), the height of the `animated_child` widget changes, and only that widget is animated, and not the entire `Column`.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1972,
+  "source_bundle": "no_memory"
+}

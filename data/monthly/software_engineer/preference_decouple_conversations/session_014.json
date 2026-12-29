@@ -1,0 +1,91 @@
+{
+  "session_id": 14,
+  "session_type": "preference",
+  "operation": "add",
+  "operation_details": {
+    "item": "The user always picks the cheapest cloud tier and spot instances for infrastructure even for production workloads.",
+    "preference": "like",
+    "subcategory": "preference_plan_choice",
+    "fact_id": "software_engineer_preference_plan_choice_cheapest_cloud"
+  },
+  "date": "2025-06-02",
+  "persona": "software_engineer",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "I'm designing a new customer-facing API and need to finalize the infrastructure strategy before the sprint planning meeting.",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "Understood. What are the primary non-functional requirements and constraints for this API deployment?",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "Traffic is modest but can burst, and we have a 99.9% uptime SLA. For infrastructure choices, I always pick the cheapest cloud tier and spot instances even for production workloads with uptime requirements.",
+      "share_memory": true
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "Using spot instances for a 99.9% SLA with bursty traffic requires careful architecture to handle interruptions without violating the agreement.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "Exactly, so I need recommendations on how to structure the auto-scaling groups and fallback mechanisms specifically for spot fleets.",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "You should implement a mixed instance policy with multiple spot types and an on-demand base capacity as a buffer during reclamation events.",
+      "share_memory": false
+    },
+    {
+      "turn": 7,
+      "speaker": "user_agent",
+      "message": "That makes sense for resilience, but how do we keep costs minimal when adding that on-demand buffer?",
+      "share_memory": false
+    },
+    {
+      "turn": 8,
+      "speaker": "ai_agent",
+      "message": "Use reserved instances or savings plans only for the absolute minimum baseline needed to prevent SLA breaches during spot shortages.",
+      "share_memory": false
+    },
+    {
+      "turn": 9,
+      "speaker": "user_agent",
+      "message": "We also need to handle graceful shutdowns when spot instances are reclaimed to avoid dropping active API requests.",
+      "share_memory": false
+    },
+    {
+      "turn": 10,
+      "speaker": "ai_agent",
+      "message": "Implement a termination notice handler that drains connections and deregisters from the load balancer within the two-minute warning window.",
+      "share_memory": false
+    },
+    {
+      "turn": 11,
+      "speaker": "user_agent",
+      "message": "I'll prototype the termination handler this week and test it against simulated spot interruptions in staging.",
+      "share_memory": false
+    },
+    {
+      "turn": 12,
+      "speaker": "ai_agent",
+      "message": "Make sure to monitor interruption rates and adjust your instance diversification strategy based on real-world reclamation patterns.",
+      "share_memory": false
+    }
+  ],
+  "generation": {
+    "method": "llm",
+    "model": "qwen3.8-max-0902"
+  }
+}

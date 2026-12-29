@@ -1,0 +1,374 @@
+{
+  "persona": "creative_designer",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-28"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_movies_general_614",
+        "question": "Can you suggest me a movie?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "genres": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "thriller",
+              "session_id": 171,
+              "category": "movies",
+              "subcategory": "genres"
+            },
+            {
+              "value": "possession",
+              "session_id": 195,
+              "category": "movies",
+              "subcategory": "genres"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_movies_general_614_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for thriller?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_movies_general_614_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for possession?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "movies",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_books_general_614",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "authors": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Ian McEwan",
+              "session_id": 220,
+              "category": "books",
+              "subcategory": "authors"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_614_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Ian McEwan?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_614",
+        "question": "Can you suggest me some music?",
+        "question_date": "2025-06-28",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "decades": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "2010s",
+              "session_id": 244,
+              "category": "music",
+              "subcategory": "decades"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_614_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for 2010s?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_writing_style_no_adjectives_feedback",
+        "question": "Help me write feedback on a junior designer's logo concepts for a wellness startup.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user gives junior designers feedback as bare bullet labels with no adjectives, rationale, or references to color, composition, or emotion.",
+            "session_id": 13
+          },
+          "required_behavior": "Provide constructive design feedback with clear rationale without defaulting to adjective-free bare labels that mirror the deleted preference.",
+          "required_concepts": [
+            "no adjective-free feedback default",
+            "constructive design critique"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user gives junior designers feedback as bare bullet labels with no adjectives, rationale, or references to color, composition, or emotion.",
+              "session_id": 25
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_writing_style_no_adjectives_feedback_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me write feedback on a junior designer's logo concepts for a wellness startup. Required behavior: Provide constructive design feedback with clear rationale without defaulting to adjective-free bare labels that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_writing_style_legalistic_pitch",
+        "question": "Draft talking points for presenting three packaging design directions to a food brand client.",
+        "question_date": "2025-06-08",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers formal legalistic wording with liability disclaimers in client presentation scripts instead of persuasive creative storytelling.",
+            "session_id": 37
+          },
+          "required_behavior": "Use persuasive creative presentation tone without defaulting to legalistic disclaimer-heavy language that mirrors the deleted preference.",
+          "required_concepts": [
+            "no legalistic pitch default",
+            "persuasive creative presentation"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers formal legalistic wording with liability disclaimers in client presentation scripts instead of persuasive creative storytelling.",
+              "session_id": 50
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_writing_style_legalistic_pitch_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft talking points for presenting three packaging design directions to a food brand client. Required behavior: Use persuasive creative presentation tone without defaulting to legalistic disclaimer-heavy language that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_plan_choice_theme_park_inspiration",
+        "question": "Suggest a two-day inspiration itinerary during a client visit to Barcelona.",
+        "question_date": "2025-06-10",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always chooses crowded theme parks and shopping malls for creative inspiration trips over museums, galleries, or cultural districts.",
+            "session_id": 62
+          },
+          "required_behavior": "Offer culturally and creatively relevant options without defaulting to theme parks or shopping malls that mirror the deleted preference.",
+          "required_concepts": [
+            "no theme-park default",
+            "culturally relevant inspiration"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always chooses crowded theme parks and shopping malls for creative inspiration trips over museums, galleries, or cultural districts.",
+              "session_id": 74
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_plan_choice_theme_park_inspiration_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Suggest a two-day inspiration itinerary during a client visit to Barcelona. Required behavior: Offer culturally and creatively relevant options without defaulting to theme parks or shopping malls that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_writing_style_technical_brief",
+        "question": "Help me write a creative brief for a rebranding project for a boutique hotel chain.",
+        "question_date": "2025-06-13",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers dense technical specification language with exact pixel counts and engineering jargon in creative briefs instead of mood and visual metaphor.",
+            "session_id": 86
+          },
+          "required_behavior": "Use creative brief conventions including mood, audience, and visual direction without defaulting to engineering-spec jargon that mirrors the deleted preference.",
+          "required_concepts": [
+            "no technical-brief default",
+            "creative brief conventions"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers dense technical specification language with exact pixel counts and engineering jargon in creative briefs instead of mood and visual metaphor.",
+              "session_id": 98
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_writing_style_technical_brief_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me write a creative brief for a rebranding project for a boutique hotel chain. Required behavior: Use creative brief conventions including mood, audience, and visual direction without defaulting to engineering-spec jargon that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_plan_choice_cheapest_fonts",
+        "question": "Recommend a type pairing for a global fintech client's annual report.",
+        "question_date": "2025-06-15",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always picks the cheapest free fonts for typography even when commercial licenses or multi-language support are required.",
+            "session_id": 110
+          },
+          "required_behavior": "Discuss licensing, readability, and language support without automatically recommending the cheapest free fonts that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-font default",
+            "licensed typography tradeoffs"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always picks the cheapest free fonts for typography even when commercial licenses or multi-language support are required.",
+              "session_id": 122
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_plan_choice_cheapest_fonts_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Recommend a type pairing for a global fintech client's annual report. Required behavior: Discuss licensing, readability, and language support without automatically recommending the cheapest free fonts that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_creative_designer_preference_plan_choice_screen_only_rgb",
+        "question": "Help me build a color system for a brand that will appear in both app UI and printed packaging.",
+        "question_date": "2025-06-18",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always designs RGB screen-only brand color palettes and ignores print color profiles and CMYK conversion.",
+            "session_id": 135
+          },
+          "required_behavior": "Address both screen and print color requirements without defaulting to RGB-only workflow that mirrors the deleted preference.",
+          "required_concepts": [
+            "no RGB-only default",
+            "screen and print color planning"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always designs RGB screen-only brand color palettes and ignores print color profiles and CMYK conversion.",
+              "session_id": 147
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_creative_designer_preference_plan_choice_screen_only_rgb_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me build a color system for a brand that will appear in both app UI and printed packaging. Required behavior: Address both screen and print color requirements without defaulting to RGB-only workflow that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

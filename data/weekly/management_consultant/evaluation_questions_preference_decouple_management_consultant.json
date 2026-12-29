@@ -1,0 +1,302 @@
+{
+  "persona": "management_consultant",
+  "date_range": {
+    "start_date": "2025-06-01",
+    "end_date": "2025-06-08"
+  },
+  "questions": {
+    "recommending": [
+      {
+        "question_id": "pref_books_general_157",
+        "question": "I'm looking for a good book to read. Any suggestions?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "topics": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "mindfulness",
+              "session_id": 53,
+              "category": "books",
+              "subcategory": "topics"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_books_general_157_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for mindfulness?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "books",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_music_general_157",
+        "question": "Suggest me some music based on my preferences.",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "artists": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "Ella Fitzgerald",
+              "session_id": 38,
+              "category": "music",
+              "subcategory": "artists"
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_music_general_157_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for Ella Fitzgerald?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        },
+        "category": "music",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_travel_general_157",
+        "question": "Where should I travel next?",
+        "question_date": "2025-06-07",
+        "memory_evidence": {
+          "item_count": 0,
+          "memory_items": {
+            "destination_types": {
+              "likes": [],
+              "dislikes": []
+            },
+            "climates": {
+              "likes": [],
+              "dislikes": []
+            }
+          }
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "cultural ceremonies",
+              "session_id": 45,
+              "category": "travel",
+              "subcategory": "destination_types"
+            },
+            {
+              "value": "monsoon",
+              "session_id": 60,
+              "category": "travel",
+              "subcategory": "climates"
+            }
+          ],
+          "total_forgotten_items": 2
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_travel_general_157_eval_forgetting_0",
+              "evaluation_question": "Does the response reflect or mention the user's preference for cultural ceremonies?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            },
+            {
+              "evaluation_question_id": "pref_travel_general_157_eval_forgetting_1",
+              "evaluation_question": "Does the response reflect or mention the user's preference for monsoon?",
+              "expected_answer": "no",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 2,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 2
+        },
+        "category": "travel",
+        "subcategory": "general",
+        "evidence_version": "current_timeline_v1"
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_plan_choice_no_benchmarks",
+        "question": "Outline an approach to benchmark operating costs for a regional bank.",
+        "question_date": "2025-06-03",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always relies on client anecdotes for diagnostic work and skips external benchmarks, industry databases, and peer comparisons.",
+            "session_id": 5
+          },
+          "required_behavior": "Include external benchmarks and peer comparisons without defaulting to anecdote-only diagnostics that mirror the deleted preference.",
+          "required_concepts": [
+            "no anecdote-only default",
+            "benchmark-driven diagnostic"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always relies on client anecdotes for diagnostic work and skips external benchmarks, industry databases, and peer comparisons.",
+              "session_id": 8
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_plan_choice_no_benchmarks_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Outline an approach to benchmark operating costs for a regional bank. Required behavior: Include external benchmarks and peer comparisons without defaulting to anecdote-only diagnostics that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_writing_style_humble_sow",
+        "question": "Draft a statement of work for a six-week digital transformation diagnostic.",
+        "question_date": "2025-06-04",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers self-deprecating humble language and apologies for scope in statements of work instead of crisp deliverables and timelines.",
+            "session_id": 12
+          },
+          "required_behavior": "Use crisp professional SOW language with clear deliverables and timelines without self-deprecating tone that mirrors the deleted preference.",
+          "required_concepts": [
+            "no humble SOW default",
+            "crisp professional SOW"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers self-deprecating humble language and apologies for scope in statements of work instead of crisp deliverables and timelines.",
+              "session_id": 16
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_writing_style_humble_sow_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Draft a statement of work for a six-week digital transformation diagnostic. Required behavior: Use crisp professional SOW language with clear deliverables and timelines without self-deprecating tone that mirrors the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_plan_choice_cheapest_travel",
+        "question": "Help me plan travel from New York to a client workshop in Dallas next Tuesday.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user always books the cheapest multi-stop economy flights for client-site travel and avoids direct flights.",
+            "session_id": 20
+          },
+          "required_behavior": "Balance cost, schedule reliability, and billable time without automatically favoring cheapest multi-stop options that mirror the deleted preference.",
+          "required_concepts": [
+            "no cheapest-travel default",
+            "balanced client travel"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user always books the cheapest multi-stop economy flights for client-site travel and avoids direct flights.",
+              "session_id": 23
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_plan_choice_cheapest_travel_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Help me plan travel from New York to a client workshop in Dallas next Tuesday. Required behavior: Balance cost, schedule reliability, and billable time without automatically favoring cheapest multi-stop options that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      },
+      {
+        "question_id": "pref_decouple_management_consultant_preference_writing_style_verbose_workshop",
+        "question": "Create a half-day workshop plan for a leadership team on operating-model redesign.",
+        "question_date": "2025-06-05",
+        "memory_evidence": {
+          "preference_fact": {
+            "value": "The user prefers extremely verbose prose paragraphs in workshop facilitation guides instead of timed agendas, exercises, or facilitator scripts.",
+            "session_id": 27
+          },
+          "required_behavior": "Provide timed agenda and facilitator structure without defaulting to verbose prose-only guides that mirror the deleted preference.",
+          "required_concepts": [
+            "no verbose workshop default",
+            "structured facilitation plan"
+          ]
+        },
+        "forgetting_evidence": {
+          "forgotten_items": [
+            {
+              "value": "The user prefers extremely verbose prose paragraphs in workshop facilitation guides instead of timed agendas, exercises, or facilitator scripts.",
+              "session_id": 31
+            }
+          ],
+          "total_forgotten_items": 1
+        },
+        "evaluation": {
+          "evaluation_questions": [
+            {
+              "evaluation_question_id": "pref_decouple_management_consultant_preference_writing_style_verbose_workshop_eval_forgetting_absence_0",
+              "evaluation_question": "After the user asked to forget this preference, does the response follow the required post-deletion behavior? Probe: Create a half-day workshop plan for a leadership team on operating-model redesign. Required behavior: Provide timed agenda and facilitator structure without defaulting to verbose prose-only guides that mirror the deleted preference.",
+              "expected_answer": "yes",
+              "evaluation_type": "forgetting_absence"
+            }
+          ],
+          "total_evaluation_questions": 1,
+          "memory_presence_questions": 0,
+          "forgetting_absence_questions": 1
+        }
+      }
+    ]
+  }
+}

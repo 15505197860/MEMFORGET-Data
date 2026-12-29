@@ -1,0 +1,48 @@
+{
+  "session_id": 110,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-13",
+  "persona": "academic_researcher",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Usually there is only one I/Q queue for the system, true or false",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "False. There can be multiple I/Q queues for a system depending on its design and requirements.",
+      "share_memory": false
+    },
+    {
+      "turn": 3,
+      "speaker": "user_agent",
+      "message": "The operating system manages the transfer of data to and from various peripherals, true or false",
+      "share_memory": false
+    },
+    {
+      "turn": 4,
+      "speaker": "ai_agent",
+      "message": "True. The operating system manages the transfer of data to and from various peripherals such as keyboards, mice, printers, and other external devices.",
+      "share_memory": false
+    },
+    {
+      "turn": 5,
+      "speaker": "user_agent",
+      "message": "In modern operating systems a process context switch might take up to 1 second",
+      "share_memory": false
+    },
+    {
+      "turn": 6,
+      "speaker": "ai_agent",
+      "message": "False. In modern operating systems, a process context switch typically takes only a few microseconds (i.e., millionths of a second) to complete. This is because context switching involves saving and restoring only the essential state of the process, such as the program counter, stack pointer, and CPU registers, rather than copying the entire process memory. The exact time required for a context switch may vary depending on factors such as CPU speed, memory access time, and the number and complexity of the processes being switched.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 470,
+  "source_bundle": "no_memory"
+}

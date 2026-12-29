@@ -1,0 +1,23 @@
+{
+  "session_id": 627,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-30",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Suppose you’re a contestant on a game show, and you’re given the choice of three doors. Each door itself is made of transparent materials. The items behind the three doors are a motorcycle, a goat, and a goat, respectively. This game show is known to sometimes have a car behind a door. You pick door #1, which opens to show a motorcycle. The host opens door #3, which opens to show a goat. The host then says to you, “Do you want to pick door #2?” Assuming that you want the most valuable item, what should your response to host's question be?",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The best strategy in this situation is to switch doors. Before any doors were opened, there was a 1/3 chance of the car being behind any of the three doors. However, once door #1 was opened and revealed a motorcycle, that chance remained the same for door #1 but, combined, door #2 and door #3 had a 2/3 chance of containing the car. When the host opened door #3 and revealed a goat, that did not affect the chance of door #1 or door #2, but it did narrow down the possibilities to just two doors. Therefore, you should switch to door #2, as it now has a 2/3 chance of containing the car.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 627
+}

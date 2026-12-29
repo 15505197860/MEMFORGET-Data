@@ -1,0 +1,24 @@
+{
+  "session_id": 85,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {},
+  "date": "2025-06-09",
+  "persona": "sales_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "In unity process Mesh.AwakeOnLoad in PlayerLoop takes too much time the first time it happens in build. In editor it doesn't happen at all. What is the cause of that and how can I fix it",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "The difference in behavior between the Unity editor and build might be due to different optimizations and settings applied in the build. Here are a few possible reasons and solutions to fix the slow Mesh.AwakeOnLoad in PlayerLoop:\n\n1. Compression:\nCheck if you have mesh compression enabled for your build. Compression can save memory, but it might be causing the Mesh.AwakeOnLoad to take a longer time to process. To disable compression or change its level, go to the Mesh import settings and adjust the Mesh Compression value.\n\n2. Vertex format:\nMake sure your meshes use an appropriate vertex format. Unnecessary vertex attributes can cause performance issues during AwakeOnLoad as well. Optimize the format (for example, reduce vertex count, remove vertex colors if not needed, etc.) to ideally suit your needs.\n\n3. Shader optimizations:\nEnsure you're using optimized shaders for the build. Unoptimized shaders may cause performance issues, especially during initialization like AwakeOnLoad. You can use ShaderVariantCollection to pre-build shader combinations or optimize your existing shaders for better performance.\n\n4. Load in background:\nIf possible, try loading the meshes asynchronously in the background using the Unity Job System or AsyncOperation, which can help prevent the game loop from being blocked by Mesh.AwakeOnLoad.\n\n5. Addressables System:\nConsider using the Unity Addressable Asset System to manage your assets, including meshes. This can improve loading and instantiation times, as Addressables allows you to load assets asynchronously or even during runtime.\n\n6. Garbage collection:\nCheck the mesh-related code in your project for any unnecessary object allocations or excessive garbage collection. If you find any memory management issues, fix them to reduce the impact on Mesh.AwakeOnLoad. Avoiding memory allocations in the Update loop can significantly improve performance.\n\nFinally, profile the build using the Unity Profiler to identify the exact cause of the performance issue in Mesh.AwakeOnLoad. Profiling can highlight bottlenecks and help determine the changes required to optimize the process.",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 362,
+  "source_bundle": "no_memory"
+}

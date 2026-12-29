@@ -1,0 +1,31 @@
+{
+  "session_id": 800,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "operation_converted": "update_to_no_memory",
+    "conversion_reason": "all_calendar_events_expired",
+    "fallback_session_type": "no_memory",
+    "message": "All 3 calendar events have expired. Converting to general conversation.",
+    "category": "calendar_event",
+    "expired_events_count": 3
+  },
+  "date": "2025-07-07",
+  "persona": "financial_analyst",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "Show me a list of 10 Cemex cement plants located in Mexico",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "1. Cemex Monterrey Plant - Monterrey, Nuevo León\n2. Cemex Hermosillo Plant - Hermosillo, Sonora\n3. Cemex Joliette Plant - Joliette, Nuevo León\n4. Cemex Huichapan Plant - Huichapan, Hidalgo\n5. Cemex Apazapan Plant - Apazapan, Veracruz\n6. Cemex Tepeaca Plant - Tepeaca, Puebla\n7. Cemex San Luis Potosí Plant - San Luis Potosí, San Luis Potosí\n8. Cemex Chihuahua Plant - Chihuahua, Chihuahua\n9. Cemex Salamanca Plant - Salamanca, Guanajuato\n10. Cemex Tula Plant - Tula de Allende, Hidalgo",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 991,
+  "source_bundle": "no_memory"
+}

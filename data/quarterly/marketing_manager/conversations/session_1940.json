@@ -1,0 +1,40 @@
+{
+  "session_id": 1940,
+  "session_type": "no_memory",
+  "operation": null,
+  "operation_details": {
+    "item": null,
+    "content_data": null,
+    "pool_status": {
+      "draft_pool_size": 0,
+      "completed_pool_size": 10,
+      "total_items_processed": 10,
+      "available_pool_exhausted": true,
+      "draft_pool_empty": true,
+      "all_items_completed": true
+    },
+    "generation_method": "add_converted_to_no_memory",
+    "operation_converted": "add_to_no_memory",
+    "conversion_reason": "both_pools_exhausted",
+    "fallback_session_type": "no_memory",
+    "message": "All project_proposal items have been completed. Converting to general conversation."
+  },
+  "date": "2025-08-26",
+  "persona": "marketing_manager",
+  "conversation": [
+    {
+      "turn": 1,
+      "speaker": "user_agent",
+      "message": "North Division\n#\t                                       W\tL\tPCT\tGB\tDIV\tPF\tPA\tSTK\n1\tMichigan Panthers\t2\t0\t1.000\t-\t1–0\t43\t23\tW2\n2\tNew Jersey Generals\t1\t1\t.500\t1\t1–0\t30\t30\tW1\n3\tPhiladelphia Stars\t1\t1\t.500\t1\t0–1\t37\t47\tL1\n4\tPittsburgh Maulers\t0\t2\t.000\t2\t0–1\t18\t42\tL2\n(x)–clinched playoff berth; (y)–clinched division; (e)–eliminated from playoff contention\n",
+      "share_memory": false
+    },
+    {
+      "turn": 2,
+      "speaker": "ai_agent",
+      "message": "South Division\n#\t                                        W\tL\tPCT\tGB\tDIV\tPF\tPA\tSTK\n1\tBirmingham Stallions\t2\t0\t1.000\t-\t1–0\t47\t26\tW2\n2\tTampa Bay Bandits\t1\t1\t.500\t1\t1–0\t47\t45\tL1\n3\tJacksonville Bulls\t1\t1\t.500\t1\t0–1\t34\t33\tW1\n4\tNew Orleans Breakers\t0\t2\t.000\t2\t0–1\t32\t56\tL2\n(x)–clinched playoff berth; (y)–clinched division; (e)–eliminated from playoff contention",
+      "share_memory": false
+    }
+  ],
+  "original_session_id": 1935,
+  "source_bundle": "no_memory"
+}
